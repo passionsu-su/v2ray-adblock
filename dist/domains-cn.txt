@@ -104,6 +104,7 @@
 1.qt86.com
 1.shopit.cn
 1.sj33.net
+1.snzfj.net
 1.soufy.cn
 1.tecbbs.com
 1.tongquee.com
@@ -2379,7 +2380,6 @@ ai.bioon.com
 ai.m.taobao.com
 ai.taobao.com
 ai.voiceads.cn
-aib92s.aolade.cn
 aibantian.cn
 aiclean.us.cloud.360safe.com
 aicleaner.shouji.360.cn
@@ -4002,7 +4002,6 @@ blink.bayescom.com
 blk.bonapp.cn
 bllbaby.cn
 blog.ivup.cn
-blog.stetgzs.cn
 blood23.cn
 bls-log.bj.baidubce.com
 blsenpg.cn
@@ -5597,7 +5596,6 @@ d1.kuai8.com
 d1.showself.com
 d1.sina.com.cn
 d1.sinaimg.cn
-d1.udashi.com
 d1skp.cn
 d2.showself.com
 d2.sina.com.cn
@@ -5689,7 +5687,7 @@ damhixs.cn
 dami66.cn
 danangmo.cn
 danun.cn
-daohang1.oss-cn-beijing.aliyuncs.com
+dao06.cn
 daoyoudao.com
 dap.pagechoice.net
 dap.vmall.com
@@ -6281,7 +6279,6 @@ down.qqfarmer.com.cn
 down.rising.net.cn
 down.ruanmei.com
 down.sandai.net
-down.udashi.com
 down.unadnet.com.cn
 down.winads.cn
 down.winbaicai.com
@@ -6313,7 +6310,6 @@ download.qianka.com
 download.rising.com.cn
 download.sd.baidu.com
 download.sj.qq.com
-download.skycn.com
 download.wan.sohu.com
 download.youzu.com
 download.zhushou.sogou.com
@@ -6457,7 +6453,6 @@ duomai.com
 duomeng.cn
 duoroumao.cn
 duote.com
-duoyuhudong.cn
 duoziwang.com
 dup.baidustatic.com
 durdcn.doglobal.net
@@ -7207,6 +7202,7 @@ eujxqgh.cn
 eul.s.360.cn
 euroasia-p.com
 euuh.cn
+euya.cn
 ev88.com
 eva2.csdn.net
 evefashion.cn
@@ -9743,7 +9739,6 @@ inside.rtbasia.com
 insight.ucweb.com
 insights.herrmannultrasonic.cn
 inst.360safe.com
-instagra.com.cn
 install.kugou.com
 install2.kugou.com
 installer.xiaomi.com
@@ -9983,7 +9978,6 @@ jc1.dayfund.com.cn
 jcbjcb9.cn
 jcboloni.cn
 jccontainer.cn
-jcedu.org
 jcm.jd.com
 jcmonitor.xcar.com.cn
 jct.maptu.cn
@@ -10484,7 +10478,6 @@ kidsdown.com
 kiees.com
 kign.biluzhang.cn
 kil.longkoupeanut.cn
-kimjikuk.luxeone.cn
 king-oak.cn
 king.youzu.com
 kingdata.ksyun.com
@@ -10595,7 +10588,6 @@ krt.asycxtz.cn
 krxpzbb.cn
 ks-p2p-v2.pull.yximgs.com
 ks-p2p.pull.yximgs.com
-ks.cn
 ks.ferlytc.com
 ks.hl.cn
 ks.pull.yximgs.com
@@ -11923,6 +11915,7 @@ m.qmlcdlo.cn
 m.qu79j.cn
 m.qulishi.com
 m.r507p.cn
+m.r528e.cn
 m.reachmax.cn
 m.rgjrq.cn
 m.rkw29.cn
@@ -11937,6 +11930,7 @@ m.sfscooter.cn
 m.sgltc.cn
 m.shenshiads.com
 m.shenyunkeji.com
+m.shilian168.cn
 m.shwedar.com.cn
 m.simba.taobao.com
 m.sjzhushou.com
@@ -13965,7 +13959,6 @@ p52q.cn
 p555.cc
 p6-ad-sign.byteimg.com
 p6-be-pack-sign.pglstatp-toutiao.com
-p6.zbjimg.com
 p66-ad.adkwai.com
 p66-ad.adkwai.com.3dce113f.cdnhwchcg02.com
 p66-ad.adkwai.com.v1.kwaiselfcdn.com
@@ -14049,7 +14042,6 @@ passport.coocaa.com
 passport.youzu.com
 passwordrecovery.cn
 paster-cmp.hismarttv.com
-patch2.51lg.com
 path.qidian.com
 patriot.cs.pp.cn
 paxgold-binance.com.cn
@@ -15456,7 +15448,6 @@ rtbapi.douyucdn.cn
 rtbasia.com
 rtbwave.com
 rtc.youme.im
-rtd.b2bpipe.cn
 rtlog.vidown.cn
 rtlog.zijieapi.com
 rtlog3-applog-hl.amemv.com
@@ -15590,6 +15581,7 @@ s.bdstatic.com
 s.btime.com
 s.c-ctrip.com
 s.cdn.u17t.com
+s.cdxyb.cn
 s.click.taobao.com
 s.click.tmall.com
 s.clkservice.youdao.com
@@ -17101,7 +17093,6 @@ static.baifendian.com
 static.biligame.net
 static.bmob.cn
 static.bshare.cn
-static.cz01.cn
 static.danmu.baofeng.com
 static.dianru.com
 static.diditaxi.com.cn
@@ -18775,6 +18766,7 @@ union.m.jd.com
 union.mi.com
 union.mop.com
 union.sogou.com
+union.star-media.cn
 union.ucweb.com
 union.xunlei.com
 union.yihaodian.com
@@ -19307,7 +19299,6 @@ vf5yb4.cn
 vfcv.cn
 vfdxlt.cn
 vfnq.cn
-vfocus.net
 vfs.admaster.com.cn
 vfsb.cn
 vftq.cn
@@ -19773,7 +19764,6 @@ wenku-cms.bj.bcebos.com
 wenzhougy.cn
 weod.cn
 wep-google.com.cn
-weplayer.cc
 weq.me
 wer.bendougou.cn
 wesat.cn
@@ -20175,6 +20165,7 @@ www.fastcache.com.cn
 www.fccxgjg.com
 www.feitianma.com
 www.fire2333.com
+www.fjsytjs.cn
 www.flash.cn
 www.flstudiochina.com
 www.freeotp.cn.pages.dnsoe6.com
@@ -20327,6 +20318,7 @@ www.qchannel01.cn
 www.qchannel02.cn
 www.qchannel03.cn
 www.qchannel04.cn
+www.qezpjlp.cn
 www.qianka.com
 www.qinchugudao.com
 www.qneb.cn
@@ -20877,7 +20869,6 @@ xz-1507771301.cos.ap-singapore.myqcloud.com
 xz-development.oss-cn-beijing.aliyuncs.com
 xz.tongji.shouji56.com
 xz518.cn
-xz888.oss-cn-hangzhou.aliyuncs.com
 xzhwxfgc.cn
 xznkjzx.cn
 xztyzs.cn
@@ -21141,7 +21132,6 @@ youzu.com
 yoxus.cn
 yoyi.com.cn
 yoyi.tv
-yp.hnggzyjy.cn
 yp.ws.126.net
 yppw666.cn
 yptqys.tianqistatic.com
