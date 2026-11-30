@@ -122,7 +122,11 @@ def main():
         if tag in per:
             (src / f"{name}.txt").write_text(plus(dedup_parents(per[tag])), encoding="utf-8")
     # 每个上游单独一份 mihomo 规则集：读取 main 分支 dist/sources/*.json（build.yml 已解析好的各源域名）
-    up_src = src / "up"; up_src.mkdir(exist_ok=True)
+    # 分两个分支 up-a / up-b 发布，各自 < 50MB，避开 jsDelivr 单包 50MB 限制
+    up_root = ROOT / "up-out"
+    for b in ("a", "b"):
+        (up_root / b / "src").mkdir(parents=True, exist_ok=True)
+    load = {"a": 0, "b": 0}
     up_index = []
     srep = {}
     try:
@@ -139,14 +143,15 @@ def main():
             if len(doms) < 50:
                 continue
             slug = f.stem.split("-", 1)[1] if f.stem[:2].isdigit() else f.stem
-            (up_src / f"{slug}.txt").write_text(plus(doms), encoding="utf-8")
+            txt = plus(doms)
+            b = min(load, key=load.get); load[b] += len(txt)
+            (up_root / b / "src" / f"{slug}.txt").write_text(txt, encoding="utf-8")
             meta = srep.get(f.name, {})
             name = meta.get("name") or (rules[0].get("remarks", slug).replace("AdBlock - ", "").rsplit(" (", 1)[0] if rules else slug)
-            up_index.append({"id": slug, "name": name, "domains": len(doms), "upstream": meta.get("url", ""), "file": f"up/{slug}.mrs"})
+            up_index.append({"id": slug, "name": name, "domains": len(doms), "upstream": meta.get("url", ""), "b": b})
         except Exception as exc:
             print(f"[WARN] per-source {f.name}: {exc}", file=sys.stderr)
-    (OUT / "up").mkdir(exist_ok=True)
-    (OUT / "up" / "index.json").write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(),
+    (up_root / "a" / "index.json").write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(),
         "sources": up_index}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (OUT / "geosite-report.json").write_text(json.dumps({
         "generated_at": datetime.now(timezone.utc).isoformat(),

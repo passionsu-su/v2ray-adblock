@@ -47,12 +47,14 @@ jobs:
             n=$(basename "$f" .txt)
             ./mihomo convert-ruleset domain text "$f" "geosite-out/$n.mrs"
           done
-          mkdir -p geosite-out/up
-          for f in geosite-out/mrs-src/up/*.txt; do
-            n=$(basename "$f" .txt)
-            ./mihomo convert-ruleset domain text "$f" "geosite-out/up/$n.mrs" || echo "skip $n"
+          for b in a b; do
+            for f in up-out/$b/src/*.txt; do
+              n=$(basename "$f" .txt)
+              ./mihomo convert-ruleset domain text "$f" "up-out/$b/$n.mrs" || echo "skip $n"
+            done
+            rm -rf up-out/$b/src
+            du -sh up-out/$b
           done
-          ls geosite-out/up | wc -l
           rm -rf geosite-out/mrs-src mihomo
           ls -l geosite-out/*.mrs
       - name: Verify with Xray
@@ -93,3 +95,11 @@ jobs:
           git commit -qm "geosite-adblock.dat $(date -u +%F)"
           rm -f ../sb.tgz
           git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" geosite
+          cd ..
+          for b in a b; do
+            (cd up-out/$b && git init -q -b up-$b && git config user.name "github-actions[bot]" \
+              && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" \
+              && git add -A && git commit -qm "per-source mihomo rule sets $(date -u +%F)" \
+              && git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" up-$b)
+            curl -s -m 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@up-$b/index.json" > /dev/null || true
+          done
