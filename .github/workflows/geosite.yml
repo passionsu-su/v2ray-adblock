@@ -9,6 +9,7 @@ on:
       - scripts/merge_xray_geosite.py
       - scripts/merge_singbox_geosite.py
       - custom/**
+      - dist/sources-report.json
       - .github/workflows/geosite.yml
   schedule:
     - cron: "41 */12 * * *"
@@ -46,6 +47,12 @@ jobs:
             n=$(basename "$f" .txt)
             ./mihomo convert-ruleset domain text "$f" "geosite-out/$n.mrs"
           done
+          mkdir -p geosite-out/up
+          for f in geosite-out/mrs-src/up/*.txt; do
+            n=$(basename "$f" .txt)
+            ./mihomo convert-ruleset domain text "$f" "geosite-out/up/$n.mrs" || echo "skip $n"
+          done
+          ls geosite-out/up | wc -l
           rm -rf geosite-out/mrs-src mihomo
           ls -l geosite-out/*.mrs
       - name: Verify with Xray

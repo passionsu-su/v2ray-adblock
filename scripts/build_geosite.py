@@ -121,6 +121,33 @@ def main():
     for tag, name in (("hagezi", "hagezi-pro"), ("217heidai", "heidai-adblockdns")):
         if tag in per:
             (src / f"{name}.txt").write_text(plus(dedup_parents(per[tag])), encoding="utf-8")
+    # 每个上游单独一份 mihomo 规则集：读取 main 分支 dist/sources/*.json（build.yml 已解析好的各源域名）
+    up_src = src / "up"; up_src.mkdir(exist_ok=True)
+    up_index = []
+    srep = {}
+    try:
+        for r in json.loads((ROOT / "dist" / "sources-report.json").read_text(encoding="utf-8")).get("sources", []):
+            if r.get("json_file"):
+                srep[r["json_file"].split("/")[-1]] = r
+    except Exception as exc:
+        print(f"[WARN] sources-report: {exc}", file=sys.stderr)
+    for f in sorted((ROOT / "dist" / "sources").glob("*.json")):
+        try:
+            rules = json.loads(f.read_text(encoding="utf-8"))
+            doms = [d[7:] if d.startswith("domain:") else d for r in rules for d in r.get("domain", [])]
+            doms = dedup_parents([d for d in doms if d and d not in allow])
+            if len(doms) < 50:
+                continue
+            slug = f.stem.split("-", 1)[1] if f.stem[:2].isdigit() else f.stem
+            (up_src / f"{slug}.txt").write_text(plus(doms), encoding="utf-8")
+            meta = srep.get(f.name, {})
+            name = meta.get("name") or (rules[0].get("remarks", slug).replace("AdBlock - ", "").rsplit(" (", 1)[0] if rules else slug)
+            up_index.append({"id": slug, "name": name, "domains": len(doms), "upstream": meta.get("url", ""), "file": f"up/{slug}.mrs"})
+        except Exception as exc:
+            print(f"[WARN] per-source {f.name}: {exc}", file=sys.stderr)
+    (OUT / "up").mkdir(exist_ok=True)
+    (OUT / "up" / "index.json").write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(),
+        "sources": up_index}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (OUT / "geosite-report.json").write_text(json.dumps({
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "ads_domains": len(ads),
