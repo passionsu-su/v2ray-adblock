@@ -3,12 +3,11 @@
     "port": "",
     "outboundTag": "block",
     "domain": [
-      "domain:7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
+      "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
       "domain:adincube.com",
       "domain:adtech.redventures.io",
       "domain:advertising.com",
       "domain:aedns.weixin.qq.com",
-      "domain:amplitude.com",
       "domain:api-js.mixpanel.com",
       "domain:api.bz",
       "domain:api.iterable.com",
@@ -165,6 +164,6 @@
       "domain:zon-networks.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka Shadowrocket non-IP reject (160 domains)"
+    "remarks": "AdBlock - Sukka Shadowrocket non-IP reject (159 domains)"
   }
 ]
