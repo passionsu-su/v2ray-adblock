@@ -665,7 +665,6 @@
       "domain:p2pupgrade.gamedl.qq.com",
       "domain:p3-be-pack-sign.pglstatp-toutiao.com",
       "domain:p3-lm.adkwai.com",
-      "domain:p3-tt.byteimg.com",
       "domain:p4-be-pack-sign.pglstatp-toutiao.com",
       "domain:p5-be-pack-sign.pglstatp-toutiao.com",
       "domain:p6-be-pack-sign.pglstatp-toutiao.com",
@@ -983,6 +982,6 @@
       "domain:zxid-m.mobileservice.cn"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AWAvenue Ads Rule (978 domains)"
+    "remarks": "AdBlock - AWAvenue Ads Rule (977 domains)"
   }
 ]
