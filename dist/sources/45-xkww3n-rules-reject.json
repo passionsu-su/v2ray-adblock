@@ -669,7 +669,6 @@
       "domain:service-ad-image-ga.prd.pluto.tv",
       "domain:service-ad-impression-proxy-use1-1.prd.pluto.tv",
       "domain:sfp.safe.baidu.com",
-      "domain:sg.log.ulivetv.net",
       "domain:shaquevip.oss-cn-zhangjiakou.aliyuncs.com",
       "domain:shepherd.ff.avast.com",
       "domain:show.kc.taotaosou.com",
@@ -891,6 +890,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (886 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (885 domains)"
   }
 ]
