@@ -794,8 +794,6 @@
       "domain:p.l.qq.com",
       "domain:p.store.qq.com",
       "domain:p2.l.qq.com",
-      "domain:p2pupdate.gamedl.qq.com",
-      "domain:p2pupgrade.gamedl.qq.com",
       "domain:paopao-monitor.iqiyi.com",
       "domain:paopao.iqiyi.com",
       "domain:pb.hd.sohu.com.cn",
@@ -1152,6 +1150,6 @@
       "domain:zuimeitianqi.inveno.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka domainset reject (1147 domains)"
+    "remarks": "AdBlock - Sukka domainset reject (1145 domains)"
   }
 ]

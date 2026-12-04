@@ -5097,6 +5097,7 @@
       "domain:embed.name",
       "domain:embedx.name",
       "domain:ember-cf-netlify.cdn-x.net",
+      "domain:ember-static.xyz",
       "domain:emember.southjersey.goaserv.com",
       "domain:emgthroposit.org",
       "domain:emilfrey.goaserv.com",
@@ -14286,6 +14287,6 @@
       "domain:zzyqkeniw.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Base filter (14281 domains)"
+    "remarks": "AdBlock - AdGuard Base filter (14282 domains)"
   }
 ]

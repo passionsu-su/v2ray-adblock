@@ -1443,6 +1443,7 @@ ad.e.waimai.sankuai.com
 ad.egou.com
 ad.etnetchina.cn
 ad.eu.xiaomi.com
+ad.fandiankeji.com
 ad.fanxingnet.cn
 ad.foxitreader.cn
 ad.funshion.org.cn
@@ -5419,6 +5420,7 @@ csbase-sentry-aws-online.intsig.net
 cse.avlyun.sec.miui.com
 csh253.cn
 cshwhy.cn
+csi-new-console.cloud.hropenai.cn
 csjplatform.com
 cslpf.cn
 cspb1.5w5w.com
@@ -5942,7 +5944,6 @@ dhfs-my.heytapimage.com
 dhfs-ph.heytapimage.com
 dhfs-th.oppomobile.com
 dhfs-vn.oppomobile.com
-dhfsf.oppomobile.com
 dhgdp.cn
 dhl-closeariu.kaixuankio.cn
 dhlpolska.edgeone.cool
@@ -7251,6 +7252,9 @@ expendablekmrcdn.kugou.com
 expendablekmrcdnretry.kugou.com
 expensive-red-8ukousxj.edgeone.app
 experiment.appadhoc.com
+express-org.com.cn
+expressevpn.com.cn
+expresvpn.com.cn
 ext.baidu.com
 extlog.snssdk.com
 extmoney.i1608.com
@@ -8235,7 +8239,6 @@ googleadservices.com.cn
 googleadsserving.cn
 googlealiyun.cn
 googlechrom.hl.cn
-googlee.sc.cn
 googleminiapps.cn
 googlepay.cn
 googlesapis.com.cn
@@ -8252,7 +8255,6 @@ goto.stnts.com
 goto.www.iciba.com
 gotoip55.com
 gotonav.com
-gotowww.72.chat
 gou-sogou.com.cn
 gou.wps.cn
 goulanmeng.cn
@@ -11141,6 +11143,7 @@ log.klook.cn
 log.kookapp.cn
 log.kuaigeng.com
 log.kuwo.cn
+log.kyread.cn
 log.liepin.com
 log.ltype.baofeng.com
 log.m.sm.cn
@@ -11851,7 +11854,6 @@ m.mxguan.com
 m.mz39d.cn
 m.n83v0h.cn
 m.nabeghlavi.com.cn
-m.nanyangqiaoxiang.cn
 m.nimenzaina.cn
 m.nkjfzq43034.cn
 m.nmmdzq.cn
@@ -11874,7 +11876,6 @@ m.q047i.cn
 m.q0uz4c.cn
 m.q671e.cn
 m.qh70wg.cn
-m.qhxcdmfj.cn
 m.qianka.com
 m.qiuwu.net
 m.qj10b.cn
@@ -12908,7 +12909,6 @@ msujd.cn
 msxf.com
 msync-im1-vip6-std.easemob.com
 msz3.destinia.cn
-mt5-1.oss-cn-hongkong.aliyuncs.com
 mta.qq.com
 mtadvert.com
 mtcat.cn
@@ -13492,7 +13492,6 @@ ofkqiy.knowfashionstyle.com
 ofloc.map.baidu.com
 ofooe.cn
 ofwq.cn
-og.zyzjpx.cn
 ognujxj.cn
 ogouawc.cn
 ohchehw.cn
@@ -13650,6 +13649,7 @@ openclawai.org.cn
 openclawbot.org.cn
 opencloud.wostore.cn
 openedv.com
+openinstall.com
 openinstall.io
 openjmacs.m.taobao.com
 openlocation-drcn-platform-dbankcloud-com-drcn.appacc.dbankedge.cn
@@ -14496,6 +14496,8 @@ promotionad.nvcam.net
 protect.dev.sec.intl.miui.com
 protect.dev.sec.miui.com
 protection.hnpolice.com
+protoned.com.cn
+protonpa.com.cn
 protonv.com.cn
 protostats.bigo.sg
 proxy-mob-cld.alicdn.com
@@ -15145,7 +15147,6 @@ recv-bak-wd.gridsumdissector.com
 recv-vd.gridsumdissector.cn
 recv-vd.gridsumdissector.com
 recv-wd.gridsumdissector.com
-reddcewy-dp3b659qrun4.edgeone.app
 redir.wggames.cn
 redirect.pandora.xiaomi.com
 redirect.shunchangzhixing.com
@@ -16185,6 +16186,7 @@ sentry.cvtapi.com
 sentry.d.mi.com
 sentry.d.xiaomi.net
 sentry.deemos.com
+sentry.deepturing.cn
 sentry.deyecloud.com
 sentry.douyucdn.cn
 sentry.dreambig.work
@@ -19451,7 +19453,6 @@ vstlog.17usoft.com
 vt.ipinyou.com
 vt863.cn
 vtbe.cn
-vtnsth.xx039009.cn
 vtoshop.com
 vtqifk86868.cn
 vtyqy.admaster.com.cn
@@ -19718,6 +19719,7 @@ wenku-cms.bj.bcebos.com
 wenzhougy.cn
 weod.cn
 wep-google.com.cn
+weplayer.cc
 weq.me
 wer.bendougou.cn
 wesat.cn
@@ -20178,7 +20180,6 @@ www.lehaitv.com
 www.linezing.com
 www.logoshejishi.com
 www.lx167.com
-www.lycjsix.cn
 www.lyf.com
 www.madhouse.cn
 www.mail.reedexport.com.cn
@@ -20250,7 +20251,6 @@ www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
 www.touclick.com
-www.trackingio.com
 www.ttyyuuoo.com
 www.ujian.cc
 www.umeng.com
@@ -20279,6 +20279,7 @@ www.wowostar.cn
 www.wps-com.com.cn
 www.wzaigo.com
 www.xiaohui2.cn
+www.xinbo-lora.cn
 www.xingpingmaoyi.cn
 www.xiniuz.com
 www.xn--czru2dx3eszw3lat53b.com
@@ -20299,7 +20300,6 @@ www.yuanchengxiezuo.com
 www.yuyue008.cn
 www.z8o.cn
 www.zamplus.com
-www.ze5.com
 www.zhaohainan.cn
 www.zhidian3g.cn
 www.zhongmin.cn
@@ -20904,7 +20904,6 @@ yiqitiao.chushoushijian.cn
 yiqiwin.com
 yiran686.cn
 yiranxian.cn
-yirujs.com
 yitongwl.cn
 yiwk.com
 yixiu-abtest.alicdn.com
@@ -21366,6 +21365,7 @@ znwzcmd.cn
 znxblom.cn
 zoly.tech
 zonst.com
+zoom-zoom.cn
 zoosnet.net
 zoossoft.cn
 zoossoft.net

@@ -133,7 +133,6 @@
       "domain:omtrdc.net",
       "domain:openx.net",
       "domain:optmd.com",
-      "domain:p2ptun.qq.com",
       "domain:pgi.com",
       "domain:proxy-review.com",
       "domain:proxyway.com",
@@ -151,7 +150,6 @@
       "domain:telemetry.mozilla.org",
       "domain:thecodeil.com",
       "domain:topvpn.io",
-      "domain:tp2p.kg.qq.com",
       "domain:ttnet-dig.feishu.cn",
       "domain:ttnet-dig.larksuite.com",
       "domain:ttnet-doh.feishu.cn",
@@ -164,6 +162,6 @@
       "domain:zon-networks.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka Shadowrocket non-IP reject (159 domains)"
+    "remarks": "AdBlock - Sukka Shadowrocket non-IP reject (157 domains)"
   }
 ]
