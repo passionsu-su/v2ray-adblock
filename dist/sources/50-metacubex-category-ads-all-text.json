@@ -103,6 +103,8 @@
       "domain:metrics.21-school.ru",
       "domain:metrika.kontur.ru",
       "domain:new-adv.ozon.ru",
+      "domain:o207216.ingest.sentry.io",
+      "domain:o207216.ingest.us.sentry.io",
       "domain:o33249.ingest.sentry.io",
       "domain:o33249.ingest.us.sentry.io",
       "domain:o4504926511693824.ingest.sentry.io",
@@ -164,6 +166,6 @@
       "domain:xray.mail.ru"
     ],
     "enabled": true,
-    "remarks": "AdBlock - MetaCubeX category-ads-all text (159 domains)"
+    "remarks": "AdBlock - MetaCubeX category-ads-all text (161 domains)"
   }
 ]

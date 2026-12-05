@@ -2520,6 +2520,7 @@ amvecurt.cn
 amwm.cn
 an-tonghuashun.com.cn
 an.biocoop.cn
+an.cnba-binance.com.cn
 an.m.liebao.cn
 an1.hfyy120.cn
 ana.masky.biddingx.com
@@ -3124,6 +3125,7 @@ app.aflink.com
 app.aplus.pptv.com
 app.chat.xiaomi.net
 app.clickmobi.cn
+app.cnba-binance.com.cn
 app.coocent.net
 app.fdwdqc.cn
 app.fota.digitimetech.com
@@ -3487,6 +3489,7 @@ b.appjiagu.com
 b.bshare.cn
 b.bst.126.net
 b.clkservice.youdao.com
+b.cnba-binance.com.cn
 b.code.tanwanyx.com
 b.cyone.com.cn
 b.diyifanwen.com
@@ -3865,7 +3868,6 @@ bill.agent.56.com
 bill.agent.v-56.com
 billionfocus.com
 biluzhang.cn
-bima-mobile-aktivasi-pemulihan.edgeone.app
 bima.weathercn.com
 binance-dns.com.cn
 binance-dv.hl.cn
@@ -3879,6 +3881,7 @@ binancevk.hl.cn
 binancevu.hl.cn
 binanceyj.hl.cn
 binanceyz.hl.cn
+binancezhongwenguanwangdd.org.cn
 binancezx.hl.cn
 bing-google.hl.cn
 bing.hk.cn
@@ -4681,6 +4684,7 @@ chinayms.com
 chinazddos.sinaapp.com
 chinazmob.com
 chinemiss.com
+chinese.cnba-binance.com.cn
 chiq-cloud.com
 chiuhua.com.cn
 chjxzk.1555110.cn
@@ -4700,6 +4704,7 @@ chrome.sungyun.cn
 chromegoogle.cn
 chromeqg.com.cn
 chromes-google.com.cn
+chromesex64.oss-cn-hongkong.aliyuncs.com
 chromiumx-360.cn
 chromle-google.com.cn
 chromle-google.hl.cn
@@ -5019,6 +5024,7 @@ cn-zhangjiakou.dualstack.log.usd.alibabadns.com
 cn-zhgoogle.hl.cn
 cn.app.chat.xiaomi.net
 cn.chroomee-google.hl.cn
+cn.cnba-binance.com.cn
 cn.obs.cn-north-1.myhuaweicloud.com
 cn4-rum-openway.guance.com
 cnaa123.com
@@ -5033,6 +5039,7 @@ cname-in-apport-stsdk.vivoglobal.com
 cname-in-bom01-nginxpool03.vivoglobal.com
 cname-in-ctdbonrt-stsdk.vivoglobal.com
 cname-sin01-stsdk09.vivoglobal.com
+cnba-binance.com.cn
 cnbanbao.com
 cnbd1.appmobile.cn
 cnbj1.fds.api.xiaomi.com
@@ -5047,6 +5054,7 @@ cnlogs.umeng.com
 cnlogs.umengcloud.com
 cnn-wps.com.cn
 cnpc.infzm.com
+cns.cnba-binance.com.cn
 cns.wxdal.cn
 cnt.zhaopin.com
 cntingyun.com
@@ -5420,7 +5428,6 @@ csbase-sentry-aws-online.intsig.net
 cse.avlyun.sec.miui.com
 csh253.cn
 cshwhy.cn
-csi-new-console.cloud.hropenai.cn
 csjplatform.com
 cslpf.cn
 cspb1.5w5w.com
@@ -6062,6 +6069,7 @@ dlads.cn
 dldir2.qq.com
 dldir3.qq.com
 dldir5.qq.com
+dleoxp.tos-cn-beijing.volces.com
 dlied6.bytes.tcdnos.com
 dlied6.qq.com
 dlied6.yz.tcdnos.com
@@ -8043,6 +8051,7 @@ ggic.cmvideo.cn
 ggic03.miguvideo.com
 ggjs.d17.cc
 ggkbnotnox.cn
+gglchrome.com.cn
 ggle.lywf.me
 ggmk.miguvideo.com
 ggmm777.com
@@ -8240,8 +8249,6 @@ googleadsserving.cn
 googlealiyun.cn
 googlechrom.hl.cn
 googleminiapps.cn
-googlepay.cn
-googlesapis.com.cn
 googlespider1.cn
 gooleweb.com.cn
 gooogel.cn
@@ -8577,6 +8584,7 @@ hanhooo.cn
 hanlanad.com
 hanlinzhijia.net
 hans-okx.hl.cn
+hans.cnba-binance.com.cn
 hanyingmall.cn
 hao.315hyw.com
 hao.360.cn
@@ -8836,6 +8844,7 @@ hologramid.cn
 holor0701.cn
 holor0804.cn
 holor857.cn
+home.cnba-binance.com.cn
 home.edm.globalsources.com
 home.jatxh.cn
 home.moboage.com
@@ -9641,6 +9650,8 @@ in-pnrt-stsdk.vivoglobal.com
 in-protect-dev.sec.intl.miui.com
 in-prt-stsdk.vivoglobal.com
 in-rt-stsdk.vivoglobal.com
+in-st-exappupgrade.vivoglobal.com
+in-stsdk.vivoglobal.com
 in-third-appstore.vivoglobal.com
 in-timesync.vivoglobal.com
 in-vcode-api.vivoglobal.com
@@ -9749,6 +9760,7 @@ ios-pclog.i4.cn
 ios.426g.com
 ios.bugly.qq.com
 ios.bugly.tencent.com
+ios.cnba-binance.com.cn
 ios.qnios.cn
 ios.video.mpush.qq.com
 iosipa.b0.upaiyun.com
@@ -10994,6 +11006,9 @@ lkwj.cn
 ll-sentry.lianlianpay.com
 ll.hudong.com
 ll.songlaoban.cn
+ll16542899.cn
+ll59456699.cn
+ll86618788.cn
 llanotextiles.cn
 lldkidm.cn
 lletd.cn
@@ -12055,6 +12070,7 @@ m43ocq1uoj.com
 m4ztka.cn
 m5.66077.cn
 m5.apk.67mo.com
+m62.sldjdjjlb.cn
 m652a.cn
 m72r.cn
 ma-adx.ctrip.com
@@ -14445,6 +14461,7 @@ pqjprom.cn
 pqnlorg.cn
 pr.da.netease.com
 pr.nss.netease.com
+pr.sldjdjjlb.cn
 pr33.cn
 prazpf.cn
 prd-collect-llm.xverse.cn
@@ -14838,7 +14855,6 @@ qishuide.com.cn
 qishuimusic-cn.hl.cn
 qishuiq.com.cn
 qishuui.com.cn
-qiumiba.cn
 qiuxl11.cn
 qiwo.cc
 qixiu88.com
@@ -15179,6 +15195,7 @@ render-web.11222.cn
 renwoxingcap.cn
 renzhen8.cn
 reply.lomark.cn
+repo.huaweicloud.com
 report-stats.ad.jiguang.cn
 report-uri.baidu.com
 report.adview.cn
@@ -15472,7 +15489,6 @@ ru-pnrt-stsdk.vivoglobal.com
 ru-prt-stsdk.vivoglobal.com
 ru-register.xmpush.global.xiaomi.com
 ru-romsp-unifyconfig.vivoglobal.com
-ru-rt-stsdk.vivoglobal.com
 ru-st-exappupgrade.vivoglobal.com
 ru-st-sl.vivoglobal.com
 ru-stsdk.vivoglobal.com
@@ -16172,6 +16188,7 @@ sentry-sg.insta360.com
 sentry-us.cs.pudutech.com
 sentry-us.didiglobal.com
 sentry-v2.coros.com
+sentry-v2.wiredcraft.cn
 sentry.123u.com
 sentry.aihelp.net
 sentry.amflowbikes.com
@@ -16379,7 +16396,6 @@ sharele.cn
 sharesdk.cn
 sharetrace.com
 shark.dianping.com
-shazizhang.cn
 shbywsd.cn
 shchaoneng.cn
 she-ke.cn
@@ -19075,6 +19091,7 @@ v2.uyan.cc
 v26-reading-ad.qznovelvod.com
 v2html.atm.youku.com
 v2mi.gdt.qq.com
+v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 v3-ad.ixigua.com
 v3-ad.video.yximgs.com
 v3-be-pack.pglstatp-toutiao.com
@@ -19350,6 +19367,7 @@ visvn.com
 viva.api.xiaoying.co
 vivaylien.com
 viyouhui.com
+vj.tianji520.cn
 vjie.com
 vjml.cn
 vjoz.lu.sogou.com
@@ -20113,6 +20131,7 @@ www.funshion.net.cn
 www.fwtd.cn
 www.gaoshouyou.com
 www.gentags.com
+www.ghsnhjk.cn
 www.gome.com.cn
 www.gouzhibao.cn
 www.govchengdu.cn
@@ -20229,7 +20248,6 @@ www.qianka.com
 www.qinchugudao.com
 www.qulishi.com
 www.qumi.com
-www.rabuagc.cn
 www.rdbousn.cn
 www.s3d4.cn
 www.sailesi.cn
@@ -20730,6 +20748,7 @@ xy-log.tagtic.cn
 xy-log2.tagtic.cn
 xy.com
 xy.hl.cn
+xy2-1469461062.cos.ap-jakarta.myqcloud.com
 xycdn.com
 xyimg.net
 xyizgh.cn
@@ -21365,7 +21384,6 @@ znwzcmd.cn
 znxblom.cn
 zoly.tech
 zonst.com
-zoom-zoom.cn
 zoosnet.net
 zoossoft.cn
 zoossoft.net
