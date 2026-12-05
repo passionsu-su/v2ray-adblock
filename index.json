@@ -1,0 +1,313 @@
+{
+ "generated_at": "2026-12-05T08:22:45.493253+00:00",
+ "sources": [
+  {
+   "id": "217heidai-dns-full",
+   "name": "217heidai DNS Full",
+   "domains": 241646,
+   "upstream": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt",
+   "b": "a"
+  },
+  {
+   "id": "217heidai-dns-lite",
+   "name": "217heidai DNS Lite",
+   "domains": 8480,
+   "upstream": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt",
+   "b": "b"
+  },
+  {
+   "id": "anti-ad-adguard",
+   "name": "anti-AD AdGuard",
+   "domains": 100560,
+   "upstream": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt",
+   "b": "b"
+  },
+  {
+   "id": "anti-ad-easylist",
+   "name": "anti-AD EasyList",
+   "domains": 94886,
+   "upstream": "https://anti-ad.net/easylist.txt",
+   "b": "b"
+  },
+  {
+   "id": "hagezi-pro",
+   "name": "HaGeZi Pro",
+   "domains": 229754,
+   "upstream": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
+   "b": "b"
+  },
+  {
+   "id": "oisd-big",
+   "name": "OISD Big",
+   "domains": 213846,
+   "upstream": "https://big.oisd.nl",
+   "b": "a"
+  },
+  {
+   "id": "adguard-dns-filter",
+   "name": "AdGuard DNS filter",
+   "domains": 198994,
+   "upstream": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+   "b": "b"
+  },
+  {
+   "id": "adguard-chinese-filter",
+   "name": "AdGuard Chinese filter",
+   "domains": 5830,
+   "upstream": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
+   "b": "a"
+  },
+  {
+   "id": "adguard-base-filter",
+   "name": "AdGuard Base filter",
+   "domains": 14274,
+   "upstream": "https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt",
+   "b": "a"
+  },
+  {
+   "id": "stevenblack-hosts",
+   "name": "StevenBlack hosts",
+   "domains": 43028,
+   "upstream": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+   "b": "a"
+  },
+  {
+   "id": "blackmatrix7-advertising-adguard",
+   "name": "blackmatrix7 Advertising AdGuard",
+   "domains": 289003,
+   "upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt",
+   "b": "a"
+  },
+  {
+   "id": "cats-team-adrules-dns",
+   "name": "Cats-Team AdRules DNS",
+   "domains": 220621,
+   "upstream": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
+   "b": "b"
+  },
+  {
+   "id": "cats-team-adrules-abp",
+   "name": "Cats-Team AdRules ABP",
+   "domains": 203021,
+   "upstream": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_plus.txt",
+   "b": "a"
+  },
+  {
+   "id": "cats-team-adrules-surge",
+   "name": "Cats-Team AdRules Surge",
+   "domains": 220621,
+   "upstream": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
+   "b": "b"
+  },
+  {
+   "id": "goodbyeads-dns",
+   "name": "GOODBYEADS DNS",
+   "domains": 116743,
+   "upstream": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt",
+   "b": "a"
+  },
+  {
+   "id": "goodbyeads-abp",
+   "name": "GOODBYEADS ABP",
+   "domains": 117987,
+   "upstream": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/adblock.txt",
+   "b": "b"
+  },
+  {
+   "id": "neo-dev-host",
+   "name": "NEO DEV HOST",
+   "domains": 247815,
+   "upstream": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/adblocker",
+   "b": "a"
+  },
+  {
+   "id": "1hosts-lite",
+   "name": "1Hosts Lite",
+   "domains": 102241,
+   "upstream": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt",
+   "b": "b"
+  },
+  {
+   "id": "hblock-hosts",
+   "name": "hBlock hosts",
+   "domains": 424885,
+   "upstream": "https://hblock.molinero.dev/hosts_adblock.txt",
+   "b": "b"
+  },
+  {
+   "id": "yhosts",
+   "name": "yhosts",
+   "domains": 5995,
+   "upstream": "https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts.txt",
+   "b": "a"
+  },
+  {
+   "id": "awavenue-ads-rule",
+   "name": "AWAvenue Ads Rule",
+   "domains": 917,
+   "upstream": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
+   "b": "a"
+  },
+  {
+   "id": "reiji007-dns-lite",
+   "name": "REIJI007 DNS Lite",
+   "domains": 623036,
+   "upstream": "https://raw.githubusercontent.com/REIJI007/AdBlock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_DNS_Lite.txt",
+   "b": "a"
+  },
+  {
+   "id": "dandelionsprout-anti-malware",
+   "name": "DandelionSprout Anti-Malware",
+   "domains": 11487,
+   "upstream": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuardHome.txt",
+   "b": "b"
+  },
+  {
+   "id": "nocoin",
+   "name": "NoCoin",
+   "domains": 58,
+   "upstream": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/nocoin.txt",
+   "b": "b"
+  },
+  {
+   "id": "easylist-china-easylist",
+   "name": "EasyList China + EasyList",
+   "domains": 53452,
+   "upstream": "https://easylist-downloads.adblockplus.org/easylistchina+easylist.txt",
+   "b": "b"
+  },
+  {
+   "id": "cjx-annoyance-list",
+   "name": "CJX Annoyance List",
+   "domains": 115,
+   "upstream": "https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt",
+   "b": "b"
+  },
+  {
+   "id": "adblock-plus-rule",
+   "name": "乘风 Adblock Plus Rule",
+   "domains": 129,
+   "upstream": "https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt",
+   "b": "b"
+  },
+  {
+   "id": "loyalsoldier-reject-list",
+   "name": "Loyalsoldier reject list",
+   "domains": 208802,
+   "upstream": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
+   "b": "b"
+  },
+  {
+   "id": "loyalsoldier-surge-reject",
+   "name": "Loyalsoldier Surge reject",
+   "domains": 208460,
+   "upstream": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/reject.txt",
+   "b": "b"
+  },
+  {
+   "id": "sukka-non-ip-reject",
+   "name": "Sukka non-IP reject",
+   "domains": 157,
+   "upstream": "https://ruleset.skk.moe/Clash/non_ip/reject.txt",
+   "b": "a"
+  },
+  {
+   "id": "sukka-domainset-reject",
+   "name": "Sukka domainset reject",
+   "domains": 1110,
+   "upstream": "https://ruleset.skk.moe/Clash/domainset/reject.txt",
+   "b": "a"
+  },
+  {
+   "id": "sukka-shadowrocket-domainset",
+   "name": "Sukka Shadowrocket domainset",
+   "domains": 149175,
+   "upstream": "https://ruleset.skk.moe/List/domainset/reject.conf",
+   "b": "a"
+  },
+  {
+   "id": "sukka-shadowrocket-non-ip-reject",
+   "name": "Sukka Shadowrocket non-IP reject",
+   "domains": 157,
+   "upstream": "https://ruleset.skk.moe/List/non_ip/reject.conf",
+   "b": "b"
+  },
+  {
+   "id": "acl4ssr-banad",
+   "name": "ACL4SSR BanAD",
+   "domains": 565,
+   "upstream": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list",
+   "b": "b"
+  },
+  {
+   "id": "acl4ssr-banprogramad",
+   "name": "ACL4SSR BanProgramAD",
+   "domains": 973,
+   "upstream": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list",
+   "b": "b"
+  },
+  {
+   "id": "acl4ssr-baneasylistchina",
+   "name": "ACL4SSR BanEasyListChina",
+   "domains": 5571,
+   "upstream": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list",
+   "b": "b"
+  },
+  {
+   "id": "surfboard-adblock",
+   "name": "Surfboard AdBlock",
+   "domains": 20668,
+   "upstream": "https://getsurfboard.com/adblock.txt",
+   "b": "b"
+  },
+  {
+   "id": "xkww3n-rules-reject",
+   "name": "xkww3n Rules reject",
+   "domains": 877,
+   "upstream": "https://rules.xkww3n.cyou/yaml/reject.yaml",
+   "b": "b"
+  },
+  {
+   "id": "neodevpro-clash",
+   "name": "neodevpro Clash",
+   "domains": 247815,
+   "upstream": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/clash",
+   "b": "b"
+  },
+  {
+   "id": "metacubex-category-ads-all-text",
+   "name": "MetaCubeX category-ads-all text",
+   "domains": 161,
+   "upstream": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.yaml",
+   "b": "a"
+  },
+  {
+   "id": "217heidai-full-adguard-abp",
+   "name": "217heidai Full AdGuard/ABP",
+   "domains": 722,
+   "upstream": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt",
+   "b": "a"
+  },
+  {
+   "id": "217heidai-surge-full",
+   "name": "217heidai Surge Full",
+   "domains": 241646,
+   "upstream": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksurge.list",
+   "b": "a"
+  },
+  {
+   "id": "anti-ad-surge-domain-set",
+   "name": "anti-AD Surge Domain Set",
+   "domains": 101197,
+   "upstream": "https://anti-ad.net/surge2.txt",
+   "b": "b"
+  },
+  {
+   "id": "anti-ad-surge-rules",
+   "name": "anti-AD Surge Rules",
+   "domains": 101197,
+   "upstream": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt",
+   "b": "a"
+  }
+ ]
+}
