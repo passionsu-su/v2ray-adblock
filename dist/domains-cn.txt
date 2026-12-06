@@ -82,7 +82,6 @@
 1.chcx.cn
 1.cjcp.cn
 1.codesdq.com
-1.doudouditu.com
 1.feeddsp.cn
 1.feihua.com
 1.feihua.net.cn
@@ -433,7 +432,6 @@
 382.cn
 38ursg.cn
 38zu.cn
-3917.com
 395131115419474531.002.sh.cn
 3975.com
 397c0.admaster.com.cn
@@ -692,7 +690,6 @@
 6nzev.cn
 6o87d.cn
 6ou47b.cn
-6pctuhriw.com
 6pdd2.cn
 6u2h.cn
 6uzxtlv.cn
@@ -889,7 +886,6 @@
 8t5vd.cn
 8v1.cn
 8v61j.cn
-8x5vviy4r2.com
 8xly.cn
 8y3j.cn
 8y7th.cn
@@ -1548,7 +1544,6 @@ ad.tom.com
 ad.toutiao.com
 ad.track.66mobi.com
 ad.track.jihuoniao.com
-ad.truerun.com
 ad.us.sinaimg.cn
 ad.v3mh.com
 ad.v6.kuaishou.cn
@@ -1985,12 +1980,14 @@ ads5-normal-gl2.zijieapi.com
 ads5-normal-hj.zijieapi.com
 ads5-normal-hl.zijieapi.com
 ads5-normal-hl.zijieapi.com.c.dsa.cdnbuild.net
+ads5-normal-jj.zijieapi.com
 ads5-normal-lf.zijieapi.com
 ads5-normal-lf.zijieapi.com.c.dsa.cdnbuild.net
 ads5-normal-lq.zijieapi.com
 ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net
 ads5-normal-xh.zijieapi.com
 ads5-normal-zb.zijieapi.com
+ads5-normal-zjg.zijieapi.com
 ads5-normal.zijieapi.com
 ads5-normal.zijieapi.com.c.dsa.cdnbuild.net
 ads8.com
@@ -3111,7 +3108,6 @@ app-log-oversea.immomo.com
 app-log.dewu.com
 app-log.immomo.com
 app-monitor.ele.me
-app-posthog.bi-sage.site
 app-push.2q10.com
 app-sentry.taou.com
 app-sougou.hl.cn
@@ -3864,7 +3860,6 @@ bigdata.downza.com
 bigdata.xiaomi.com
 bigtopescorts.cn
 bigwww.com
-bihaipack.com
 bilezdq.cn
 bilibili.cn
 bill.agent.56.com
@@ -4637,7 +4632,6 @@ chat.z.ai
 chat1.jd.com
 chatnos.com
 che.com
-che0.com
 check.engine.miui.com
 cheer.cjoy.com.cn
 chemdraw.com.cn
@@ -4911,7 +4905,6 @@ cloud.email.gitlab.cn
 cloud.globalbuyer.alibaba.com
 cloud.tgpa.qq.com
 cloud.xdrig.com
-cloud.zyiis.net
 cloudauth.aliyuncs.com
 cloudcdn.dopa.com
 cloudcdn.dopa.com.cn
@@ -5160,7 +5153,6 @@ common-sentry-api.mihoyo.com
 commondata.oss-cn-hangzhou.aliyuncs.com
 community.xw.qq.com
 comp.360os.com
-compose99.com
 conde.adsame.com
 conf-cn.dc.heytapmobi.com
 conf-darwin.xycdn.com
@@ -5222,7 +5214,6 @@ connect-drru.dbankcloud.cn
 connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
 connperf.immomo.com
-considerice.com
 console.admin.xmpush.xiaomi.com
 console.bce.baidu.com
 contact.d5render.com
@@ -5599,7 +5590,6 @@ d7.sina.com.cn
 d7.sinaimg.cn
 d7b.cn
 d7s3muv.cn
-d7ytrv7yxa.com
 d8.sina.com.cn
 d8.sinaimg.cn
 d9.sina.com.cn
@@ -6727,7 +6717,6 @@ easynews.adsame.com
 easyrecoverychina.com
 eatuo.com
 eavs02.eqifa.com
-eaxwwyr.cn
 ebcf.cn
 ebjvu.cn
 eblnzoq.cn
@@ -7128,7 +7117,6 @@ esuzm.cn
 et.emarbox.com
 et.tanx.com
 et.w.inmobi.cn
-et363.com
 etbh.cn
 etdcezc.cn
 ete.cn
@@ -7489,7 +7477,6 @@ ff.xue63.com
 ffa9.cn
 ffawfa.cn
 ffb.feihuo.com
-ffbook.cc
 ffmehcg.cn
 ffmobi.com
 ffnvhig.cn
@@ -8061,7 +8048,6 @@ gglchrome.com.cn
 ggle.lywf.me
 ggmk.miguvideo.com
 ggmm777.com
-ggo10150lq.com
 ggooglle-chrrome.com.cn
 ggpht.cn
 ggr.yxdown.com
@@ -8786,7 +8772,6 @@ hl-feishu.com.cn
 hl-img.peco.uodoo.com
 hl.dyq.cn
 hl.kuzu.com
-hlj10031ip.com
 hljdnserror1.wo.com.cn
 hljdnserror2.wo.com.cn
 hljdnserror3.wo.com.cn
@@ -9358,7 +9343,6 @@ ihtqqws.cn
 ii.gdt.qq.com
 ii.hl.cn
 ii.joqtfa.cn
-iia1.pikacn.com
 iiid.bluescream.cn
 iimedia.cn
 iis1.deliver.ifeng.com
@@ -10210,7 +10194,6 @@ js.fanglinwang.cn
 js.fengniao.com
 js.firefang.cn
 js.govbaidu.cn
-js.hkslg520.com
 js.icast.cn
 js.idgdmg.com.cn
 js.idgdmgroup.com.cn
@@ -12067,7 +12050,6 @@ m19ud.cn
 m2.da.mgtv.com
 m2.qinsx.cn
 m216j.cn
-m3cqjc3og6.com
 m43ocq1uoj.com
 m4ztka.cn
 m5.66077.cn
@@ -13401,7 +13383,6 @@ nyhpyq.com
 nyyxyx.com.cn
 nzfc.2zm4.cn
 nzht.cn
-nzl09250oa.com
 nzoj.cn
 o-google.hl.cn
 o.027eat.com
@@ -13773,7 +13754,6 @@ oubqzcg.cn
 ouegw.org.cn
 oul78c.cn
 oumax.oupeng.com
-ounion.openadx.com
 oupeng.com
 ouplog.umeng.com
 ourl.cn
@@ -14282,7 +14262,6 @@ pigazine.mysinablog.com
 pigewang.com.cn
 pigvideo.cn
 pigvideo.com.cn
-pikacn.com
 piliangzhuce.cn
 piln.cn
 pimg1.126.net
@@ -14349,7 +14328,6 @@ playlog.youku.com
 playstats.v.duowan.com
 plbslog.umeng.com
 pldsd.cn
-plex2.com
 ploy.baofeng.net
 plt.data.pplive.com
 plugin-check.egret.com
@@ -14832,7 +14810,6 @@ qilao.net.cn
 qiluceo001.cn
 qilungroup.cn
 qimacdg.cn
-qinchugudao.com
 qingcdn.com
 qingdian12999.cn
 qinghua.cc
@@ -15058,7 +15035,6 @@ r2001.oss-cn-shanghai.aliyuncs.com
 r3.adwo.com
 r39-g003-h8ig0w-u8f0we8-fgw0rgf-0we880e-rhgth.obs.ap-southeast-2.myhuaweicloud.com
 r528e.cn
-r5g.cc
 r6.mo.baidu.com
 r75tia.cn
 r7988-8t7jb6-u-1324992141.cos.ap-jakarta.myqcloud.com
@@ -16258,7 +16234,6 @@ sentry.shoplazza.com
 sentry.tapsvc.com
 sentry.todesk.com
 sentry.trademessenger.com
-sentry.udesk.cn
 sentry.waterdropfilter.com
 sentry.xiaopeng.com
 sentry.xiaoyuzhoufm.com
@@ -17351,7 +17326,6 @@ sxltfj.cn
 sxm-wps.com.cn
 sxtracking.com
 sxundrh.cn
-sxxjdz.com
 sxybjjz.cn
 sxyunyou.cn
 sxzmj.cn
@@ -18848,7 +18822,6 @@ uqz.com
 uranus.jd.com
 uranus.sogou.com
 uranus.sohu.com
-urbanfind.club
 urchin.5173.com
 urchin.lstat.youku.com
 urd103.analysys.cn
@@ -19737,6 +19710,7 @@ wenku-cms.bj.bcebos.com
 wenzhougy.cn
 weod.cn
 wep-google.com.cn
+weplayer.cc
 weq.me
 wer.bendougou.cn
 wesat.cn
@@ -20009,7 +19983,6 @@ www.17kxgame.com
 www.1y888.cn
 www.20171117.com
 www.202m.com
-www.2093hd.com
 www.2144.cn
 www.2345.com
 www.2345at.com
@@ -20228,7 +20201,6 @@ www.papapa.tv
 www.pdfexpert.cc
 www.peiyou.com
 www.pgzs.com
-www.pikacn.com
 www.pn36.cn
 www.poke88.com
 www.pro.cn
@@ -20237,7 +20209,6 @@ www.qchannel02.cn
 www.qchannel03.cn
 www.qchannel04.cn
 www.qianka.com
-www.qinchugudao.com
 www.qulishi.com
 www.qumi.com
 www.s3d4.cn
@@ -20624,11 +20595,9 @@ xn--49s928hlshoya.cn
 xn--521-x72fh66s.cn
 xn--bqro42frpg5up.cn
 xn--czru2dx3eszw3lat53b.com
-xn--gmq238c5fy.com
 xn--jor0b302fdhgwnccw8g.com
 xn--m7r781dz66a.cn
 xn--tlqz3aj77agil76ww4ni2k.com
-xn--w9q675dm1p7em.net
 xn--wgvp78a61swpe6zdozj.cn
 xn--wxtr9fwyxk9c.xn--fiqs8s
 xn--wxtr9fwyxk9co4hbua.xn--fiqs8s
@@ -20685,7 +20654,6 @@ xtsk.6yush.cn
 xtwjx.cn
 xtyizilaijx.cn
 xuan5.com
-xuanhk.com
 xue.zbyw.cn
 xueaaaw.cn
 xuefenxi.com
@@ -20764,7 +20732,6 @@ y05zw.cn
 y0764.cn
 y0o1g.cn
 y1.junshitt.com
-y1.spreton.com
 y2wj8.cn
 y3.ifengimg.com
 y4n.cn
@@ -20785,7 +20752,6 @@ yandui.com
 yangdasen.cn
 yangshengzu.cn
 yanjiapi.antutu.net
-yanjunbo.com
 yaodaipeishi.cn
 yaolan.adsame.com
 yaolu.mh.163.com
@@ -21215,7 +21181,6 @@ zchvyet.cn
 zconfig.alibabausercontent.com
 zcpap.cn
 zcpnq.cn
-zdh10230lo.com
 zdh11040lo.com
 zdjby.cn
 zdq004.cn
@@ -21470,7 +21435,6 @@ zygehty.cn
 zygkzytb.cn
 zygscl.cn
 zyifk.cn
-zyiis.net
 zykwnj.cn
 zymbrlgu.cn
 zymo.mps.weibo.com

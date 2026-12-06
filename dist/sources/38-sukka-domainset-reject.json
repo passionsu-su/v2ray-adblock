@@ -44,6 +44,7 @@
       "domain:ad.api.moji.com",
       "domain:ad.bayescom.com",
       "domain:ad.bn.netease.com",
+      "domain:ad.broadstreetads.com",
       "domain:ad.cacafly.com",
       "domain:ad.caiyunapp.com",
       "domain:ad.cyapi.cn",
@@ -1150,6 +1151,6 @@
       "domain:zuimeitianqi.inveno.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka domainset reject (1145 domains)"
+    "remarks": "AdBlock - Sukka domainset reject (1146 domains)"
   }
 ]
