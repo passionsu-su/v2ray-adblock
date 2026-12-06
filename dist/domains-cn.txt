@@ -2400,6 +2400,7 @@ aisi.nx.cn
 aisiaine.com.cn
 aisiapp.com.cn
 aisishua.com.cn
+aisizhushouaisl.oss-cn-hongkong.aliyuncs.com
 aisizs-app.com.cn
 aisizzhushou.com.cn
 aisnj.cn
@@ -3271,6 +3272,7 @@ as1.m.hao123.com
 as1.wenku.baidu.com
 asa2.cn
 asap.ad7.com
+asd123456-1511914515.cos.ap-shanghai.myqcloud.com
 asdkd.tutuapp.com
 asdyui16.cn
 ase.aidcgroup.net
@@ -6718,12 +6720,14 @@ eap.enorth.com.cn
 earmasterchina.cn
 easou.com
 eastmoney.allyes.com
+easy-chat-168.oss-cn-hongkong.aliyuncs.com
 easyclean.fun
 easyliao.com
 easynews.adsame.com
 easyrecoverychina.com
 eatuo.com
 eavs02.eqifa.com
+eaxwwyr.cn
 ebcf.cn
 ebjvu.cn
 eblnzoq.cn
@@ -11007,9 +11011,6 @@ lkwj.cn
 ll-sentry.lianlianpay.com
 ll.hudong.com
 ll.songlaoban.cn
-ll16542899.cn
-ll59456699.cn
-ll86618788.cn
 llanotextiles.cn
 lldkidm.cn
 lletd.cn
@@ -12071,7 +12072,6 @@ m43ocq1uoj.com
 m4ztka.cn
 m5.66077.cn
 m5.apk.67mo.com
-m62.sldjdjjlb.cn
 m652a.cn
 m72r.cn
 ma-adx.ctrip.com
@@ -13770,6 +13770,7 @@ ott3.da.mgtv.com
 ottl7-l2.pandora.xiaomi.com
 ou15r.cn
 oubqzcg.cn
+ouegw.org.cn
 oul78c.cn
 oumax.oupeng.com
 ounion.openadx.com
@@ -14462,7 +14463,6 @@ pqjprom.cn
 pqnlorg.cn
 pr.da.netease.com
 pr.nss.netease.com
-pr.sldjdjjlb.cn
 pr33.cn
 prazpf.cn
 prd-collect-llm.xverse.cn
@@ -16684,7 +16684,6 @@ smvip8.cn
 smzdm.soboten.com
 snbnhngl.ifeng.com
 sngapm.qq.com
-sngdia.imtmp.net
 sngmta.qq.com
 sniffer.dreport.meituan.net
 snmi.cn
@@ -17748,7 +17747,6 @@ tgbrfv.cn
 tgd.a1eg07.cn
 tgfyq.cn
 tgjkbx.cn
-tgpa.imtmp.net
 tgw-masdk.3g.qq.com
 tgw-pmir.3g.qq.com
 tgw-sasdk.3g.qq.com
@@ -19739,7 +19737,6 @@ wenku-cms.bj.bcebos.com
 wenzhougy.cn
 weod.cn
 wep-google.com.cn
-weplayer.cc
 weq.me
 wer.bendougou.cn
 wesat.cn
@@ -20115,7 +20112,6 @@ www.dianru.com
 www.doumob.com
 www.duiba.com.cn
 www.easyrecoverychina.com
-www.eaxwwyr.cn
 www.ediuschina.com
 www.ejynyf.cn
 www.emar.com.cn
@@ -20172,7 +20168,6 @@ www.ijinshan.com
 www.ili100.cn
 www.ilkwork.com
 www.imindmap.cc
-www.imtmp.net
 www.insuf.cn
 www.ipinyou.com
 www.ipinyou.com.cn
@@ -20232,8 +20227,6 @@ www.pagechoice.net
 www.papapa.tv
 www.pdfexpert.cc
 www.peiyou.com
-www.pepnsnq.cn
-www.pfqwbqs.cn
 www.pgzs.com
 www.pikacn.com
 www.pn36.cn
@@ -20243,7 +20236,6 @@ www.qchannel01.cn
 www.qchannel02.cn
 www.qchannel03.cn
 www.qchannel04.cn
-www.qezpjlp.cn
 www.qianka.com
 www.qinchugudao.com
 www.qulishi.com
@@ -20256,7 +20248,6 @@ www.shuqw.com
 www.shuzilm.cn
 www.smucdn.com
 www.sobot.com
-www.sooyun-yun.com.cn
 www.soperson.com
 www.soua.com
 www.souid.com
@@ -20294,7 +20285,6 @@ www.wowjs.1www.cn
 www.wowostar.cn
 www.wzaigo.com
 www.xiaohui2.cn
-www.xinbo-lora.cn
 www.xingpingmaoyi.cn
 www.xiniuz.com
 www.xpdyqax.cn
