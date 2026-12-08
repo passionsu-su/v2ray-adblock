@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T01:58:16.953222+00:00",
-  "unique_domains": 1429826,
-  "cn_domains": 21389,
-  "global_domains": 1408437,
-  "source_success": 44,
+  "generated_at": "2026-12-08T23:33:41.296269+00:00",
+  "unique_domains": 1462711,
+  "cn_domains": 21348,
+  "global_domains": 1441363,
+  "source_success": 43,
   "source_total": 65,
   "allowlist_entries": 0,
   "custom_block_entries": 15,
@@ -29,7 +29,7 @@
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 100563,
+      "domains": 101816,
       "json_file": "sources/03-anti-ad-adguard.json"
     },
     {
@@ -37,7 +37,7 @@
       "url": "https://anti-ad.net/easylist.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 94889,
+      "domains": 96141,
       "json_file": "sources/04-anti-ad-easylist.json"
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 219319,
+      "domains": 231081,
       "json_file": "sources/05-hagezi-pro.json"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://big.oisd.nl",
       "format": "adguard",
       "status": "ok",
-      "domains": 215800,
+      "domains": 217390,
       "json_file": "sources/07-oisd-big.json"
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 201065,
+      "domains": 201420,
       "json_file": "sources/09-adguard-dns-filter.json"
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 5860,
+      "domains": 5871,
       "json_file": "sources/10-adguard-chinese-filter.json"
     },
     {
@@ -127,23 +127,22 @@
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 221689,
+      "domains": 223197,
       "json_file": "sources/16-cats-team-adrules-dns.json"
     },
     {
       "name": "Cats-Team AdRules ABP",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_plus.txt",
       "format": "adguard",
-      "status": "ok",
-      "domains": 213948,
-      "json_file": "sources/17-cats-team-adrules-abp.json"
+      "status": "error",
+      "error": "ValueError: exceeds 30 MiB safety cap"
     },
     {
       "name": "Cats-Team AdRules Surge",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
       "format": "surge",
       "status": "ok",
-      "domains": 221689,
+      "domains": 223197,
       "json_file": "sources/18-cats-team-adrules-surge.json"
     },
     {
@@ -167,7 +166,7 @@
       "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/adblocker",
       "format": "hosts",
       "status": "ok",
-      "domains": 247869,
+      "domains": 248418,
       "json_file": "sources/21-neo-dev-host.json"
     },
     {
@@ -213,7 +212,7 @@
       "url": "https://raw.githubusercontent.com/REIJI007/AdBlock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_DNS_Lite.txt",
       "format": "dns",
       "status": "ok",
-      "domains": 808241,
+      "domains": 840390,
       "json_file": "sources/27-reiji007-dns-lite.json"
     },
     {
@@ -244,7 +243,7 @@
       "url": "https://easylist-downloads.adblockplus.org/easylistchina+easylist.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 54439,
+      "domains": 54760,
       "json_file": "sources/31-easylist-china-easylist.json"
     },
     {
@@ -275,7 +274,7 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
       "format": "plain",
       "status": "ok",
-      "domains": 210950,
+      "domains": 211341,
       "json_file": "sources/35-loyalsoldier-reject-list.json"
     },
     {
@@ -283,7 +282,7 @@
       "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/reject.txt",
       "format": "surge",
       "status": "ok",
-      "domains": 209513,
+      "domains": 211341,
       "json_file": "sources/36-loyalsoldier-surge-reject.json"
     },
     {
@@ -307,7 +306,7 @@
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf",
       "format": "plain",
       "status": "ok",
-      "domains": 149817,
+      "domains": 147968,
       "json_file": "sources/39-sukka-shadowrocket-domainset.json"
     },
     {
@@ -355,7 +354,7 @@
       "url": "https://rules.xkww3n.cyou/yaml/reject.yaml",
       "format": "clash",
       "status": "ok",
-      "domains": 886,
+      "domains": 885,
       "json_file": "sources/45-xkww3n-rules-reject.json"
     },
     {
@@ -363,7 +362,7 @@
       "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/clash",
       "format": "clash",
       "status": "ok",
-      "domains": 247869,
+      "domains": 248418,
       "json_file": "sources/46-neodevpro-clash.json"
     },
     {
@@ -422,7 +421,7 @@
       "url": "https://anti-ad.net/surge2.txt",
       "format": "surge",
       "status": "ok",
-      "domains": 101200,
+      "domains": 102453,
       "json_file": "sources/54-anti-ad-surge-domain-set.json"
     },
     {
@@ -430,7 +429,7 @@
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt",
       "format": "surge",
       "status": "ok",
-      "domains": 101200,
+      "domains": 102453,
       "json_file": "sources/55-anti-ad-surge-rules.json"
     },
     {
