@@ -205,6 +205,7 @@
       "domain:bannerwall.s3.appcnt.com",
       "domain:bats.video.yahoo.com",
       "domain:beacon.cdn.qq.com",
+      "domain:beacon.logging.zozo.com",
       "domain:beacon.search.yahoo.com",
       "domain:beacon.tws.toyota.jp",
       "domain:beacon.watch.impress.co.jp",
@@ -890,6 +891,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (885 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (886 domains)"
   }
 ]
