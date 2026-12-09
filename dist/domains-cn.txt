@@ -1249,7 +1249,6 @@ access.open.uc.cn
 access.pangolin-sdk-toutiao-b.com
 access.toggle.qq.com
 accio.ai
-accoun.ouglwnl.cn
 accscdn.m.taobao.com
 accwww9.53kf.com
 acfun-log-sdk.ksapisrv.com
@@ -3977,6 +3976,7 @@ bny3.cn
 bny6.cn
 bny9.cn
 bnz9.cn
+bnzcfs.cn
 boardx.huanqiu.com
 boardy.huanqiu.com
 bobo.163.com
@@ -5375,7 +5375,6 @@ credits3.bz.mgtv.com
 crf999.cn
 crhabkd.cn
 crm-eve.b2b.alibaba-inc.com
-crmeb.icloudstart.cn
 crossoverchina.com
 crosspromotion.weplayer.cc
 crpvoxl.cn
@@ -8217,8 +8216,10 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
+goto1.72.chat
 gotoip55.com
 gotonav.com
+gotowww.72.chat
 gou-sogou.com.cn
 gou.wps.cn
 goulanmeng.cn
@@ -11323,7 +11324,6 @@ lookup.api.bsb.baidu.com
 looyu.com
 lop.lamimi.cn
 losslesscut.cn
-lottery.icloudstart.cn
 lottery.kuaiya.cn
 lotuseed.com
 louisan.cn
@@ -11812,7 +11812,6 @@ m.o5vm6c.cn
 m.o89ia.cn
 m.oikqfwv.cn
 m.omztf.cn
-m.online-bet365.com.cn
 m.pc6.com
 m.pkbrxja.cn
 m.pmshy.cn
@@ -19955,6 +19954,7 @@ www.biddingx.com
 www.billionfocus.com
 www.bingdianhuanyuan.cn
 www.biqubao.com
+www.bnzcfs.cn
 www.bshare.cn
 www.cc4008001935.cn
 www.cdn.ad.xiaomi.com

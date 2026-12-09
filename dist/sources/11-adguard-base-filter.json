@@ -6955,6 +6955,7 @@
       "domain:insightjs.org",
       "domain:inspiradonapalavra.go-static.info",
       "domain:instaread-ads.s3.amazonaws.com",
+      "domain:intel.thehub.ca",
       "domain:interlinecustomroofingllc.com",
       "domain:internal-api.tbllreg.com",
       "domain:internal-ui.central.go-static.info",
@@ -14393,6 +14394,6 @@
       "domain:zzyqkeniw.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Base filter (14388 domains)"
+    "remarks": "AdBlock - AdGuard Base filter (14389 domains)"
   }
 ]
