@@ -14108,7 +14108,6 @@
       "domain:ph-miuilog.sms.intl.xiaomi.com",
       "domain:ph5.ynuf.aliapp.org",
       "domain:ph5t.adups.com",
-      "domain:pharmacy-tools-image.yxj.org.cn",
       "domain:phjml.cn",
       "domain:photo.0234408.cn",
       "domain:photo.188kc.cn",
@@ -16113,6 +16112,7 @@
       "domain:sentry.douyucdn.cn",
       "domain:sentry.dreambig.work",
       "domain:sentry.duozhuayu.net",
+      "domain:sentry.dvdfab.cn",
       "domain:sentry.eks.hoyoverse.com",
       "domain:sentry.epay.163.com",
       "domain:sentry.epay.ntes53.netease.com",
@@ -19604,7 +19604,6 @@
       "domain:wenzhougy.cn",
       "domain:weod.cn",
       "domain:wep-google.com.cn",
-      "domain:weplayer.cc",
       "domain:weq.me",
       "domain:wer.bendougou.cn",
       "domain:wesat.cn",
@@ -19933,7 +19932,6 @@
       "domain:www.ad-survey.com",
       "domain:www.ad7.com",
       "domain:www.admaster.com.cn",
-      "domain:www.ads8.com",
       "domain:www.adsage.cn",
       "domain:www.adsame.com",
       "domain:www.adsmogo.net",
@@ -21353,6 +21351,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21348 domains)"
+    "remarks": "AdBlock 国内 (21346 domains)"
   }
 ]

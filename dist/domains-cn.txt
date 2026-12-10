@@ -14103,7 +14103,6 @@ ph-google.com.cn
 ph-miuilog.sms.intl.xiaomi.com
 ph5.ynuf.aliapp.org
 ph5t.adups.com
-pharmacy-tools-image.yxj.org.cn
 phjml.cn
 photo.0234408.cn
 photo.188kc.cn
@@ -16108,6 +16107,7 @@ sentry.deyecloud.com
 sentry.douyucdn.cn
 sentry.dreambig.work
 sentry.duozhuayu.net
+sentry.dvdfab.cn
 sentry.eks.hoyoverse.com
 sentry.epay.163.com
 sentry.epay.ntes53.netease.com
@@ -19599,7 +19599,6 @@ wenku-cms.bj.bcebos.com
 wenzhougy.cn
 weod.cn
 wep-google.com.cn
-weplayer.cc
 weq.me
 wer.bendougou.cn
 wesat.cn
@@ -19928,7 +19927,6 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
-www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net
