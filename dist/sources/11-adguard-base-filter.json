@@ -11030,6 +11030,7 @@
       "domain:sudoku25.rumbleapp.gg",
       "domain:sudoku30.rumbleapp.gg",
       "domain:sudoku34.rumbleapp.gg",
+      "domain:sufae.com",
       "domain:suita-kyokai.goaserv.com",
       "domain:sunnyreception.com",
       "domain:sup.srvtax.com",
@@ -14394,6 +14395,6 @@
       "domain:zzyqkeniw.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Base filter (14389 domains)"
+    "remarks": "AdBlock - AdGuard Base filter (14390 domains)"
   }
 ]

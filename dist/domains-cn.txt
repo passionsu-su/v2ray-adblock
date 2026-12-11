@@ -1120,7 +1120,6 @@ a2.img.static.youmi.net
 a2.openxt.cn
 a2.rabbitpre.com
 a2.xinhuanet.com
-a2.zhanzhang.net
 a2061.oadz.com
 a23.ninebox.cn
 a2430.oadz.com
@@ -1776,7 +1775,6 @@ admaster.com.cn
 admate.cn
 admatex.cn
 admgr.qingting.fm
-admile.offerstrack.net
 admile.xyz
 admin.e.mi.com
 admin.ninebox.cn
@@ -1906,7 +1904,6 @@ ads.cup.com.cn
 ads.data.pplive.com
 ads.daydaycook.com.cn
 ads.deepzero.com
-ads.dh.duba.com
 ads.didiglobal.com
 ads.doit.com.cn
 ads.games.laohu.com
@@ -2632,7 +2629,6 @@ android.bugly.tencent.com
 android.crashsight.qq.com
 android.push.126.net
 android.rqd.qq.com
-androiden.duapp.com
 androidgo.duapp.com
 androidlog.shouji.baofeng.com
 andrqd.play.aiseet.atianqi.com
@@ -2983,7 +2979,6 @@ api1.tuisong.baidu.com
 api2.analysys.cn
 api2.e.kuaishou.com
 api2.play.cn
-api2.sharesdk.cn
 api2.tuisong.baidu.com
 api3.ksapisrv.com
 api3.tuisong.baidu.com
@@ -3261,7 +3256,6 @@ asdyui16.cn
 ase.aidcgroup.net
 asearch.alicdn.com
 ashow.pcpop.com
-ashownew.pcpop.com
 asia-abeacdataonrt-stsdk.vivoglobal.com
 asia-abeacdataort-stsdk.vivoglobal.com
 asia-ad-mkt-vivofs.vivoglobal.com
@@ -3465,7 +3459,6 @@ azdiqsb.cn
 azdxypf.cn
 azukgee.cn
 b-eu.rtbwave.com
-b-gi.getui.net
 b-google.hl.cn
 b-gtc.getui.net
 b.19869.com
@@ -3803,7 +3796,6 @@ betterzipcn.com
 beyondcompare.cc
 bfgu.cn
 bfshan.cn
-bft.zoosnet.net
 bga100.cn
 bgcse.cn
 bgg.baidu.com
@@ -4187,7 +4179,6 @@ c.51y5.net
 c.acgshenshicha.cn
 c.adbxb.cn
 c.admaster.com.cn
-c.adx.2345.com
 c.agrant.cn
 c.agrantsem.com
 c.alimama.com
@@ -5002,6 +4993,7 @@ cn-zhangjiakou.dualstack.log.usd.alibabadns.com
 cn-zhgoogle.hl.cn
 cn.app.chat.xiaomi.net
 cn.chroomee-google.hl.cn
+cn.doubleeagle-group.com
 cn.obs.cn-north-1.myhuaweicloud.com
 cn4-rum-openway.guance.com
 cnaa123.com
@@ -5866,7 +5858,6 @@ dev.oadz.com
 dev.tg.wan.360.cn
 dev.tg.youxi.com
 dev.umeng.com
-dev.voicecloud.cn
 dev.wifi8.com
 dev.youmi.net
 develenv.com
@@ -5989,7 +5980,6 @@ display.itmemo.cn
 displink.com
 distf.kankan.com
 distf.stat.kankan.com
-diyijs.duapp.com
 dj.1688.com
 dj.renren.com
 dj09j5u.cn
@@ -6830,7 +6820,6 @@ ehd.baike.com
 ehdj.njguluyu.cn
 eheb8.cn
 ei.cnzz.com
-ei2v.amaumxx.cn
 ei4f.cn
 einsuran.com.cn
 eiv.baidu.cn
@@ -7036,7 +7025,6 @@ eo.4s5n.cn
 eo.dongdm.cn
 eo.eeo1h1.cn
 eo.elevenmedia.cn
-eo.erkesi.cn
 eo.jinzpeng.cn
 eo.llqd5.cn
 eo.nftqkq.cn
@@ -7602,7 +7590,6 @@ fp.fengkongcloud.com
 fp.fraudmetrix.cn
 fp.jj59.com
 fp.nanrenwo.net
-fp.tongdun.net
 fpag.w48ge.cn
 fpb.docin.com
 fpb.sohu.com
@@ -7656,6 +7643,7 @@ ftrp4.cn
 ftwo-feedback.autohome.com.cn
 ftwo-receiver.autohome.com.cn
 fuckdd.8800.org
+fuckmm.8800.org
 fucnm.com
 fugetech.com
 fumiad.dxys.pro
@@ -7977,7 +7965,6 @@ gg.huolinhe.com
 gg.kugou.com
 gg.meitu.com
 gg.miued.com
-gg.pcpop.com
 gg.ptfish.com
 gg.sonhoo.com
 gg.stargame.com
@@ -8038,7 +8025,6 @@ ghosttty.cn
 ghrs.cn
 ghsnhjk.cn
 gi.cn
-gi.getui.net
 gia.jd.com
 gicp.net
 gid-gdi-external.meitustat.com
@@ -9353,7 +9339,6 @@ image.gentags.com
 image.hh010.com
 image.hpplay.cn
 image.p4p.sogou.com
-image.ptmind.com
 image.pushauction.com
 image.qj175.com
 image.ttyouma.cn
@@ -10982,7 +10967,6 @@ lng.xiaohongshu.com
 lningcity.com.cn
 lnk0.com
 lnk8.cn
-lnme1q1qa.com
 lnsbhzy.cn
 lnwe.cn
 load.data.chcnav.com
@@ -11631,6 +11615,7 @@ m.cdfdfq.cn
 m.cdntlz.cn
 m.cdxtny.cn
 m.cepga.cn
+m.chaoliangyun.cn
 m.chinasuteng.cn
 m.chshsc.cn
 m.cjjcby.cn
@@ -12591,7 +12576,6 @@ mo.bsxr.com.cn
 mo.drzd9.cn
 mo.eeo1h1.cn
 mo.elevenmedia.cn
-mo.erkesi.cn
 mo.grqf.com.cn
 mo.gsasqa.cn
 mo.gushiji.cc
@@ -12862,6 +12846,7 @@ mtrace.play.cp81.ott.cibntv.net
 mtrace.qq.com
 mtrace.wetvinfo.com
 mtrace.ysp.cctv.cn
+mtsx.com.cn
 mtt.eve.mdt.qq.com
 mtt.str.mdt.qq.com
 mtty.com
@@ -12975,6 +12960,7 @@ n-st.vip.com
 n.35kds.com
 n.3g.163.com
 n.baminw.com.cn
+n.chaoliangyun.cn
 n.cosbot.cn
 n.juhuasuanguanwang.cn
 n.mark.letv.com
@@ -13225,7 +13211,6 @@ nnocsin.cn
 nnuc.cn
 nnvx.cn
 noahos.cn
-nochange.ggsafe.com
 node.cdntxt.com
 nongshengyi.cn
 nongzhifu.cn
@@ -14600,7 +14585,6 @@ px-itrace.xuexi.cn
 px.effirst.com
 px.ucweb.com
 px.wpk.quark.cn
-px.xiaomifood.cn
 px69z.cn
 pxene.com
 pxid-whatsapp.hl.cn
@@ -15281,7 +15265,6 @@ rongdingwl.cn
 rongnav.com
 rongnews.com
 rosjksbvhlzdh.cn
-rosklun.cn
 route-stats.dreport.meituan.net
 router.gamersky.com
 router.gwdang.com
@@ -15854,7 +15837,6 @@ sclick.baidu.com
 sclog.moviebox.baofeng.com
 scollect.17173.com
 sconf.f.360.cn
-scorpio8.cn
 scqaaf.cn
 scqajt.cn
 screenshot.ninebox.cn
@@ -16102,7 +16084,6 @@ sentry.cvtapi.com
 sentry.d.mi.com
 sentry.d.xiaomi.net
 sentry.deemos.com
-sentry.deepturing.cn
 sentry.deyecloud.com
 sentry.douyucdn.cn
 sentry.dreambig.work
@@ -16619,6 +16600,7 @@ softdl2.360tpcdn.com
 softdl4.360.cn
 softfile.3g.qq.com
 softstart.kugou.com
+softtube.cn
 sogo-download.oss-cn-hongkong.aliyuncs.com
 sogou-browsre.hl.cn
 sogou-th.com.cn
@@ -16638,6 +16620,7 @@ song.fanxing.kugou.com
 songlaoban.cn
 sonsang.cn
 soorbka.cn
+sooyun-hongkong.com.cn
 sooyun-yun.com.cn
 soperson.com
 sopqvhe.cn
@@ -17226,7 +17209,6 @@ sxdnserror3.wo.com.cn
 sxdnserror4.wo.com.cn
 sxdnserror5.wo.com.cn
 sxdnserror6.wo.com.cn
-sxehny.cn
 sxhhyy.com
 sxjcjdc.cn
 sxjkc.cn
@@ -17429,7 +17411,6 @@ tajs.qq.com
 takjttz.cn
 talk.igexin.com
 talk.nz.igexin.com
-talk.nz4.getui.net
 talk99.cn
 talkingdata.cn
 talkingdata.com
@@ -17456,7 +17437,6 @@ taobc.com
 taobeike.com
 taojike.com.cn
 taojingu.cn
-taomike.com
 taou.cn
 tapas.net
 tapdb.com
@@ -17477,7 +17457,6 @@ tatrack.thinkyeah.com
 tb.code.twyxi.com
 tb060x.corp.youdao.com
 tb104x.corp.youdao.com
-tb4gv2cp5z.com
 tbax.woyvk.cn
 tbk-app.com
 tbl1.cn
@@ -18112,7 +18091,6 @@ tradplusad.com
 traffic.mogujie.com
 traffic.uusee.com
 trafficjam.cn
-traffok.cn
 trafstore.com
 trail.53kf.com
 trail.71baomu.com
@@ -19730,7 +19708,6 @@ wo-x.cn
 wo.hl.cn
 wo.iuni.com.cn
 wo1818.cn
-woai117.cn
 wodeai.cn
 wof.hnltcw.com
 wofan.net
@@ -20115,7 +20092,6 @@ www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
 www.touclick.com
-www.trackingio.com
 www.ttyyuuoo.com
 www.ujian.cc
 www.umeng.com
@@ -20344,7 +20320,6 @@ xiangtatech.com
 xiansenmeng.cn
 xianshangzixun.com
 xianshangzixun.net
-xianzhice.com
 xiaoangel.com
 xiaobaixitong.com
 xiaobeier.cn
@@ -20482,7 +20457,6 @@ xn--521-x72fh66s.cn
 xn--bqro42frpg5up.cn
 xn--czru2dx3eszw3lat53b.com
 xn--m7r781dz66a.cn
-xn--tlqz3aj77agil76ww4ni2k.com
 xn--wgvp78a61swpe6zdozj.cn
 xn--wxtr9fwyxk9c.xn--fiqs8s
 xn--wxtr9fwyxk9co4hbua.xn--fiqs8s
