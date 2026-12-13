@@ -2582,6 +2582,7 @@ analytics.meituan.net
 analytics.metro.cn
 analytics.mpay.netease.com
 analytics.myshoptago.com
+analytics.nike.com.cn
 analytics.oceanengine.com
 analytics.oceanengine.com.bytedns1.com
 analytics.oceanengine.com.queniuiq.com
@@ -2607,6 +2608,7 @@ analytics.webproxy.idc.chinamobile.com
 analytics.wondershare.cc
 analytics.woozooo.com
 analytics.ws.126.net
+analytics.www.nike.com.cn
 analytics.xdiarys.com
 analytics.xgimi.com
 analytics.yicai.com
@@ -3449,7 +3451,6 @@ axsrq.cn
 axulj.cn
 axzav.cn
 ay.eastmoney.com
-ayayzx.cn
 aykibra.cn
 aymtdcg.cn
 ayybzhd.cn
@@ -3562,6 +3563,7 @@ bans-whatsapp.hl.cn
 baobaoshiye.com.cn
 baodaozhan.cn
 baofeng.m.cn.miaozhen.com
+baojingtextile.cn
 baolic.com
 baolongwes.oss-ap-southeast-1.aliyuncs.com
 baolutongwuye.cn
@@ -8206,7 +8208,6 @@ goto.www.iciba.com
 goto1.72.chat
 gotoip55.com
 gotonav.com
-gotowww.72.chat
 gou-sogou.com.cn
 gou.wps.cn
 goulanmeng.cn
@@ -9852,7 +9853,6 @@ j.sdqoi2d.com
 j.wan.liebao.cn
 j.wit.qq.com
 j.xingshangnet.com
-j1.piaobing.com
 j17.shangc.net
 j17.xiumu.cn
 j200d3.cn
@@ -10780,7 +10780,6 @@ lf-headquarters-speed.yhgfb-cn-static.com.1046296236066394.queniubg.com
 lf3-ad-union-sdk.pglstatp-toutiao.com
 lf3-ad.searchpstatp.com
 lf3-analytics.bytescm.com.queniuuf.com
-lf3-analytics.bytescm.com.w.kunluncan.com
 lf6-ad-union-sdk.pglstatp-toutiao.com
 lf9-cdn-tos.bytegecko.com
 lfcepgb.cn
@@ -13293,7 +13292,6 @@ ntp.ynuf.aliapp.org
 nuaaad.cn
 nubao.lsdys.cn
 nuclandary.qnfbfs.cn
-nuesk3s.cn
 nuffnang.com.cn
 nuheoub.cn
 nuxyz.cn
@@ -15091,7 +15089,6 @@ render-web.11222.cn
 renwoxingcap.cn
 renzhen8.cn
 reply.lomark.cn
-repo.huaweicloud.com
 report-stats.ad.jiguang.cn
 report-uri.baidu.com
 report.adview.cn
@@ -15742,6 +15739,7 @@ safe1.shouji.sogou.com
 safebrowsing.urlsec.qq.com
 safeguards-360.cn
 safeurl.maxthon.cn
+safew-go.com.cn
 sagou.com.cn
 saitef.cn
 salesdish.com
@@ -16120,7 +16118,6 @@ sentry.kookapp.cn
 sentry.kuaishou.com
 sentry.ldplayer.net
 sentry.lkcoffee.com
-sentry.lovart.ai
 sentry.maimemo.com
 sentry.manmanbuy.com
 sentry.meitu-int.com
@@ -17742,7 +17739,6 @@ tl.oneway.mobi
 tl.zcsfs.cn
 tl875f.cn
 tlauncher.cn
-tliveapp.com
 tlmybj.cn
 tlog.hiido.com
 tls.dxsvr.com
@@ -19910,6 +19906,7 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
+www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net
@@ -20143,6 +20140,7 @@ www.yuanchengxiezuo.com
 www.yuyue008.cn
 www.z8o.cn
 www.zamplus.com
+www.ze5.com
 www.zhaohainan.cn
 www.zhidian3g.cn
 www.zhongmin.cn

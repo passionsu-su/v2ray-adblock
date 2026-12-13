@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T05:52:05.515989+00:00",
-  "unique_domains": 1466133,
-  "cn_domains": 21326,
-  "global_domains": 1444807,
+  "generated_at": "2026-12-13T04:23:29.589163+00:00",
+  "unique_domains": 1466392,
+  "cn_domains": 21324,
+  "global_domains": 1445068,
   "source_success": 43,
   "source_total": 65,
   "allowlist_entries": 0,
@@ -45,7 +45,7 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 234969,
+      "domains": 233781,
       "json_file": "sources/05-hagezi-pro.json"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://big.oisd.nl",
       "format": "adguard",
       "status": "ok",
-      "domains": 213737,
+      "domains": 213637,
       "json_file": "sources/07-oisd-big.json"
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 202645,
+      "domains": 202976,
       "json_file": "sources/09-adguard-dns-filter.json"
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 5892,
+      "domains": 5898,
       "json_file": "sources/10-adguard-chinese-filter.json"
     },
     {
@@ -127,7 +127,7 @@
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 224204,
+      "domains": 224750,
       "json_file": "sources/16-cats-team-adrules-dns.json"
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
       "format": "surge",
       "status": "ok",
-      "domains": 224204,
+      "domains": 224750,
       "json_file": "sources/18-cats-team-adrules-surge.json"
     },
     {
@@ -166,7 +166,7 @@
       "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/adblocker",
       "format": "hosts",
       "status": "ok",
-      "domains": 248688,
+      "domains": 248565,
       "json_file": "sources/21-neo-dev-host.json"
     },
     {
@@ -212,7 +212,7 @@
       "url": "https://raw.githubusercontent.com/REIJI007/AdBlock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_DNS_Lite.txt",
       "format": "dns",
       "status": "ok",
-      "domains": 841393,
+      "domains": 841693,
       "json_file": "sources/27-reiji007-dns-lite.json"
     },
     {
@@ -243,7 +243,7 @@
       "url": "https://easylist-downloads.adblockplus.org/easylistchina+easylist.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 55958,
+      "domains": 56259,
       "json_file": "sources/31-easylist-china-easylist.json"
     },
     {
@@ -274,7 +274,7 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
       "format": "plain",
       "status": "ok",
-      "domains": 212490,
+      "domains": 212797,
       "json_file": "sources/35-loyalsoldier-reject-list.json"
     },
     {
@@ -282,7 +282,7 @@
       "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/reject.txt",
       "format": "surge",
       "status": "ok",
-      "domains": 212490,
+      "domains": 212797,
       "json_file": "sources/36-loyalsoldier-surge-reject.json"
     },
     {
@@ -306,7 +306,7 @@
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf",
       "format": "plain",
       "status": "ok",
-      "domains": 148709,
+      "domains": 148745,
       "json_file": "sources/39-sukka-shadowrocket-domainset.json"
     },
     {
@@ -354,7 +354,7 @@
       "url": "https://rules.xkww3n.cyou/yaml/reject.yaml",
       "format": "clash",
       "status": "ok",
-      "domains": 885,
+      "domains": 886,
       "json_file": "sources/45-xkww3n-rules-reject.json"
     },
     {
@@ -362,7 +362,7 @@
       "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/clash",
       "format": "clash",
       "status": "ok",
-      "domains": 248688,
+      "domains": 248565,
       "json_file": "sources/46-neodevpro-clash.json"
     },
     {

@@ -590,6 +590,7 @@
       "domain:prod-clientlog.fastly.newssuite.sinfony.ne.jp",
       "domain:prod-sponsoredads.mkt.zappos.com",
       "domain:prod.event.mwm-asset-manager.mwmwebapis.com",
+      "domain:prod.events.mwm-publishing-platform.mwmwebapis.com",
       "domain:prod.fennec.atp.fox",
       "domain:prod.otel.kaizen.nvidia.com",
       "domain:prod.report.nacustomerexperience.citi.com",
@@ -890,6 +891,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (885 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (886 domains)"
   }
 ]
