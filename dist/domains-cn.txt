@@ -7218,7 +7218,6 @@ exp.3g.ifeng.com
 expendablekmr.kugou.com
 expendablekmrcdn.kugou.com
 expendablekmrcdnretry.kugou.com
-expensive-red-8ukousxj.edgeone.app
 experiment.appadhoc.com
 express-org.com.cn
 expressevpn.com.cn
@@ -8205,7 +8204,6 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
-goto1.72.chat
 gotoip55.com
 gotonav.com
 gou-sogou.com.cn
@@ -9817,6 +9815,7 @@ ixav-cse.avlyun.com
 ixelrsd.cn
 ixjtpbj.cn
 ixlv.cn
+ixm.xmjkbd.com
 ixnj.8j24h.cn
 ixoe.cn
 ixpub.net
@@ -10335,7 +10334,6 @@ kbd1.kpns.ijinshan.com
 kc.gouchezj.com
 kc.hl.cn
 kc9.cn
-kca-binance.com.cn
 kcart.alipay.com
 kcc.g31hc.cn
 kcnnrj.cn
@@ -10938,8 +10936,6 @@ lkwj.cn
 ll-sentry.lianlianpay.com
 ll.hudong.com
 ll.songlaoban.cn
-ll19275883.cn
-ll87477069.cn
 llanotextiles.cn
 lldkidm.cn
 lletd.cn
@@ -13065,6 +13061,7 @@ net.haier.com
 net.obs.cn-north-1.myhuaweicloud.com
 netapm.music.163.com
 netcheck.pandora.xiaomi.com
+netflixapp.com.cn
 netor.net
 netsop.cn
 netstat.yunnan.cn
@@ -13933,7 +13930,6 @@ pay.mobile.sina.cn
 pay.sboot.cn
 pay.youzu.com
 paybank.annovmc.cn
-paybank.tvujzxv.cn
 payment.yodo1api.com
 paypay-card.gjqrczf.cn
 paypay-card.xbygjtd.cn
@@ -14090,6 +14086,7 @@ ph-google.com.cn
 ph-miuilog.sms.intl.xiaomi.com
 ph5.ynuf.aliapp.org
 ph5t.adups.com
+pharmacy-tools-image.yxj.org.cn
 phjml.cn
 photo.0234408.cn
 photo.188kc.cn
@@ -15207,7 +15204,6 @@ richmanrules.jxedt.com
 richmanrules.ksedt.com
 richmob.cn
 rickysblast.cn
-rid-binance.com.cn
 rigel.baidustatic.com
 riht.cn
 rinl.cn
@@ -19579,6 +19575,7 @@ wenku-cms.bj.bcebos.com
 wenzhougy.cn
 weod.cn
 wep-google.com.cn
+weplayer.cc
 weq.me
 wer.bendougou.cn
 wesat.cn
@@ -20140,7 +20137,6 @@ www.yuanchengxiezuo.com
 www.yuyue008.cn
 www.z8o.cn
 www.zamplus.com
-www.ze5.com
 www.zhaohainan.cn
 www.zhidian3g.cn
 www.zhongmin.cn
