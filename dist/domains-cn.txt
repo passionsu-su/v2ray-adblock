@@ -205,6 +205,8 @@
 17173.com
 173e.cn
 178bx.cn
+17cld15.uxcqclm.cn
+17cld15.xeqykuw.cn
 17gouwuba.com
 17kxgame.com
 17u.cn
@@ -367,7 +369,6 @@
 324.com
 32414.com
 3245dsfsd.cdgongfang.cn
-325497.cn
 33.autohome.com.cn
 33.pcpop.com
 331qka.cn
@@ -437,6 +438,7 @@
 395131115419474531.002.sh.cn
 3975.com
 397c0.admaster.com.cn
+39921455.cn
 39d83s.com
 39jz.com
 39mob.com
@@ -644,6 +646,7 @@
 5yv2e.cn
 5yw4n.cn
 603ka.cn
+605yuym.ddqhnjb.cn
 60608787.com
 606w.cn
 6071.com
@@ -937,6 +940,7 @@
 986qka.cn
 9898c.com
 98hx.cn
+991ykld15.uxcqclm.cn
 9966.org
 996f3d.cn
 9991.com
@@ -1251,6 +1255,7 @@ access.toggle.qq.com
 accio.ai
 accscdn.m.taobao.com
 accwww9.53kf.com
+acdeka.cn
 acfun-log-sdk.ksapisrv.com
 acgshenshicha.cn
 achicih.gitee.io
@@ -1491,6 +1496,7 @@ ad.mi.com
 ad.missionhillschina.com
 ad.miui.com
 ad.mobile.youku.com
+ad.mobstazinc.cn
 ad.molitv.cn
 ad.moonton.cn
 ad.neoimaging.cn
@@ -1601,6 +1607,7 @@ ad5.sina.com.cn
 ad7.com
 ad7.tagphi.net
 ad77.com
+ad996.cn
 ada.baidu.com
 adabdapi.ldmnq.com
 adaccount.csdn.net
@@ -2592,6 +2599,7 @@ analytics.partnerboost.com
 analytics.qiqiuyun.net
 analytics.rwkv.cn
 analytics.selfboot.cn
+analytics.send2boox.com
 analytics.shop.hisense.com
 analytics.sixt.cn
 analytics.skywt.cn
@@ -3785,7 +3793,6 @@ beizi.biz
 bekd.cn
 bench.uc.cn
 bengbeng.com
-bengchivv.cn
 benniuluntai.cn
 bes-mtj.baidu.com
 besc.baidustatic.com
@@ -4230,7 +4237,6 @@ c.lovame.com.cn
 c.m.163.com
 c.mininini.cn
 c.minisplat.cn
-c.mk6n4ym.cn
 c.mnjkw.cn
 c.mse.360.cn
 c.msn.com.cn
@@ -4258,6 +4264,7 @@ c.sixiuwl.cn
 c.sm.cn
 c.ssp.qq.com
 c.tctyb.cn
+c.tr31t.cn
 c.uaa.iqiyi.com
 c.uqjflmw.cn
 c.v4dwkcv.com
@@ -4279,7 +4286,6 @@ c.yes.youku.com
 c.ylist.cn
 c.youdao.com
 c.youzu.com
-c.zbwnzb.cn
 c.zhidian3g.cn
 c.zlongad.com
 c.zoepb.cn
@@ -5077,6 +5083,7 @@ codenew.kanshuhai.com
 codenow.cn
 codesoftchina.com
 codeym.dictall.com
+codfod.cn
 coemergency.com.cn
 cogitoai.cn
 col.pagechoice.net
@@ -5426,6 +5433,7 @@ cu.hl.cn
 cudaojia.com
 cued-whatsapp.hl.cn
 cui.m.1688.com
+cuic7w5.ddqhnjb.cn
 cul.awwlrd.cn
 cupfox.hl.cn
 cupid.iqiyi.com
@@ -6354,6 +6362,7 @@ dtdn.cn
 dtlog.szy.cn
 dtm-dre.platform.dbankcloud.cn
 dtnaximya.360doc.cn
+dtptnl.cn
 dtsxn.cn
 dtths.cn
 du-app.cn-hangzhou.log.aliyuncs.com
@@ -6665,7 +6674,6 @@ e0yp21.cn
 e1.feather.ifeng.com
 e1eb.cn
 e647ob.cn
-e810.cn
 e818.com.cn
 e9emh.cn
 eagb.cn
@@ -6848,6 +6856,7 @@ elq.mouser.cn
 elqtrk.intel.cn
 em.baidu.com
 email-ap.joneslanglasalle.com.cn
+email-cn.stage-ap.jll.cn
 email-em.joneslanglasalle.com.cn
 email.4.cn
 email.admin.shoplazza.com
@@ -7084,6 +7093,7 @@ et.emarbox.com
 et.tanx.com
 et.w.inmobi.cn
 etbh.cn
+etcher.com.cn
 etdcezc.cn
 ete.cn
 eteun.cn
@@ -7222,6 +7232,7 @@ experiment.appadhoc.com
 express-org.com.cn
 expressevpn.com.cn
 expresvpn.com.cn
+expzqk.cn
 ext.baidu.com
 extlog.snssdk.com
 extmoney.i1608.com
@@ -8648,7 +8659,6 @@ helpinfo.cn
 helps.live
 hen360.com
 henanlinyu.cn
-hepengshan.cn
 hermes.hupu.com
 hermes.jd.com
 heroclick.cn
@@ -8944,7 +8954,6 @@ hub5pnc.sandai.net
 hub5u.sandai.net
 hubble.netease.com
 hubcloud.com.cn
-hubiazhi.com
 hubpd.com
 hubstat.sandai.net
 hudong.alicdn.com
@@ -9815,7 +9824,6 @@ ixav-cse.avlyun.com
 ixelrsd.cn
 ixjtpbj.cn
 ixlv.cn
-ixm.xmjkbd.com
 ixnj.8j24h.cn
 ixoe.cn
 ixpub.net
@@ -10276,7 +10284,6 @@ jxdown.com
 jxeyhgw.cn
 jxqfu.cn
 jy.ggweb.net
-jy.zhongxues.com
 jy135.com
 jyfght.cn
 jyhengyi.cn
@@ -10316,6 +10323,7 @@ ka5188.com
 kacq.cn
 kad.gotokeep.com
 kaihutai.cn
+kaikai168.cn
 kaimaohong20.cn
 kainlian.com.cn
 kaixinjiehun.com
@@ -10374,6 +10382,7 @@ kf.yeyou.com
 kf3msfm.com
 kfd3sm2c.com
 kfejnjs.cn
+kfnkkng.cn
 kfqizu.cn
 kfuih.cn
 kfvq.cn
@@ -10937,7 +10946,6 @@ ll-sentry.lianlianpay.com
 ll.hudong.com
 ll.songlaoban.cn
 llanotextiles.cn
-lldkidm.cn
 lletd.cn
 lletsvpn.hl.cn
 lline.com.cn
@@ -14332,6 +14340,7 @@ posthog.casinoplus.top.eo.dnse3.com
 posthog.ikuai8.com
 postreport.meituan.com
 postut.cn
+pottdu.cn
 povbdf.cn
 poyang.cn
 poyang.com
@@ -14598,6 +14607,7 @@ py.qlogo.cn
 py2.qlogo.cn
 pygokay.cn
 pyk.in-neo.cn
+pyld15.uxcqclm.cn
 pylon.micstatic.com
 pypwxvo.cn
 pz.hl.cn
@@ -14607,6 +14617,7 @@ pzkrgcp.cn
 pzuth.cn
 pzvlnh.cn
 pzykrcq.cn
+q-bittorrent.cn
 q-telegram.hl.cn
 q.baminw.com.cn
 q.cnzz.com
@@ -14737,8 +14748,10 @@ qishui-com.hl.cn
 qishui-douyln.com.cn
 qishui-eom.com.cn
 qishui-gf.com.cn
+qishui-music.com.cn
 qishui-vip.com.cn
 qishui-yinle.hl.cn
+qishui-yinyue.com.cn
 qishui-zn.hl.cn
 qishui.bj.cn
 qishuide.com.cn
@@ -16141,7 +16154,6 @@ sentry.xiaoyuzhoufm.com
 sentry.xindong.com
 sentry.xunlei.com
 sentry.youdao.com
-sentry.zhaopin.com
 sentry.zhuanzhuan.com
 sentry.zwoastro.cn
 sentry1.lingkou.xyz
@@ -16853,6 +16865,7 @@ stat.img-space.com
 stat.it168.com
 stat.iteye.com
 stat.jc001.cn
+stat.joinf.com
 stat.kankan.com
 stat.kugou.com
 stat.le.com
@@ -17735,7 +17748,6 @@ tl.oneway.mobi
 tl.zcsfs.cn
 tl875f.cn
 tlauncher.cn
-tlmybj.cn
 tlog.hiido.com
 tls.dxsvr.com
 tlsgq.cn
@@ -17832,6 +17844,7 @@ tongji.linezing.com
 tongji.mafengwo.cn
 tongji.meizu.com
 tongji.miercn.com
+tongji.miibt.cn
 tongji.qd8.cn
 tongji.qidian.com
 tongji.southmoney.com
@@ -18496,8 +18509,10 @@ umami.huexef.cn
 umami.ihuyi.com
 umami.ikxin.com.a1.initdd.com
 umami.ioiox.net
+umami.kevinliu.cn
 umami.kiz.ac.cn
 umami.mao.fan
+umami.mybizbuddy.cn
 umami.qingflow.com
 umami.swanlab.cn
 umami.uhzcdn.com
@@ -18713,6 +18728,7 @@ us.api.micloud.xiaomi.net
 us.hl.cn
 us.l.qq.com
 us.log.slb.avlyun.com
+us.log.xcthings.com
 us.statusapi.micloud.xiaomi.net
 us.tv.global.mi.com
 us.ynuf.alipay.com
@@ -18849,7 +18865,6 @@ v.lelangegg.cn
 v.lovame.com.cn
 v.miguvideo.com
 v.mininini.cn
-v.mk6n4ym.cn
 v.mugogfy.cn
 v.originz.cn
 v.oumaite168.com.cn
@@ -18872,7 +18887,6 @@ v.wyykxyp.cn
 v.xbjcgs.cn
 v.xinshide.cn
 v.xiuzhenjewelry.cn
-v.zbwnzb.cn
 v.zoepb.cn
 v0.img.360kuai.com
 v02u9.cn
@@ -19903,7 +19917,6 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
-www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net
@@ -19987,6 +20000,7 @@ www.growingio.com
 www.guanggao369.cn
 www.guaranty.com.cn
 www.guitarpro.cc
+www.h45pmx1.cn
 www.haier.com
 www.haixiutv.com
 www.hao123.com
@@ -20091,6 +20105,7 @@ www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
 www.touclick.com
+www.trackingio.com
 www.ttyyuuoo.com
 www.ujian.cc
 www.umeng.com
@@ -20402,6 +20417,7 @@ xj-n-tax.gov.cn
 xj.gdt.qq.com
 xjhjtz.cn
 xjkugh.waterdropfilter.com
+xjld15.xeqykuw.cn
 xjp-jmacs.m.taobao.com
 xjp-msgacs.m.taobao.com
 xjuneuud.cn
@@ -20956,6 +20972,8 @@ yystzl.cn
 yyutfzv.com
 yywridi.cn
 yyylg.cn
+yyyxld15.uxcqclm.cn
+yyyxld15.xeqykuw.cn
 yz-sl.cn
 yz.hl.cn
 yzgid.cn
@@ -21041,7 +21059,6 @@ zconfig.alibabausercontent.com
 zcpap.cn
 zcpnq.cn
 zdjby.cn
-zdq004.cn
 zdw.w8.com.cn
 ze5.com
 zencu.com.cn
@@ -21310,6 +21327,8 @@ zzhc.vnet.cn
 zzhssy.cn
 zzisnvb.cn
 zzjs2.firefang.cn
+zzkoo.cn
+zzkuu.cn
 zzm.cn
 zzpush.58.com
 zzpxw.cn

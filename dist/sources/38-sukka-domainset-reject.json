@@ -979,7 +979,6 @@
       "domain:statis.api.3g.youku.com",
       "domain:stats.adityathebe.com",
       "domain:stats.crdroid.net",
-      "domain:stats.ext.v35.us",
       "domain:stats.ipinyou.com",
       "domain:stats.leavemealone.com",
       "domain:stats.via.moe",
@@ -1151,6 +1150,6 @@
       "domain:zuimeitianqi.inveno.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka domainset reject (1146 domains)"
+    "remarks": "AdBlock - Sukka domainset reject (1145 domains)"
   }
 ]
