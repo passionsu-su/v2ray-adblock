@@ -205,8 +205,6 @@
 17173.com
 173e.cn
 178bx.cn
-17cld15.uxcqclm.cn
-17cld15.xeqykuw.cn
 17gouwuba.com
 17kxgame.com
 17u.cn
@@ -940,7 +938,7 @@
 986qka.cn
 9898c.com
 98hx.cn
-991ykld15.uxcqclm.cn
+991ykld15.mtiuak.cn
 9966.org
 996f3d.cn
 9991.com
@@ -3023,6 +3021,7 @@ apipool.youzu.com
 apiquic.ksapisrv.com
 apis.alenable.com
 apis2.ksapisrv.com
+apisandbox-whatsapp.com.cn
 apisgame.iqiyi.com
 apishow.babybus.com
 apishowstats.babybus.com
@@ -3153,6 +3152,7 @@ app02.nodes.gslb.mi-idc.com
 appadapi.ihuman.com
 appadhoc.com
 apparest.com
+appbuffer-whatsapp.com.cn
 appc.baidu.cn
 appc.baidu.com
 appcdn.wapx.cn
@@ -3217,6 +3217,7 @@ appstore.qzone.qq.com
 appsupport.qq.com
 appsupport.stargame.com
 appswitch.adups.cn
+appthread-whatsapp.com.cn
 appupdates.189.cn
 appuu.cn
 appversion.115.com
@@ -4678,6 +4679,7 @@ chraome-google.hl.cn
 chrlome-google.hl.cn
 chroame-google.hl.cn
 chrome-chrome-cn.hl.cn
+chrome.polamus.com
 chrome.sungyun.cn
 chromegoogle.cn
 chromeqg.com.cn
@@ -6858,6 +6860,7 @@ em.baidu.com
 email-ap.joneslanglasalle.com.cn
 email-cn.stage-ap.jll.cn
 email-em.joneslanglasalle.com.cn
+email.36kr.com
 email.4.cn
 email.admin.shoplazza.com
 email.aioexpress.com
@@ -6987,6 +6990,7 @@ email.tracking.orolay.com
 email.ulightcn.yidianmail.com
 email.us.minisforum.com
 email.verycd.com
+email.xd.com
 email.xmail.joinf.com
 email.xsale.cn
 email.zb.icoi.com.cn
@@ -8143,7 +8147,6 @@ go.fescoadecco.com.cn
 go.fibocom.com
 go.hangzhou.com.cn
 go.hl.cn
-go.jae-s.com.cn
 go.lexisnexis.com.cn
 go.magnaflux.cn
 go.maxhub.com
@@ -8152,6 +8155,7 @@ go.mobile-industrial-robots.com.cn
 go.nottingham.edu.cn
 go.openmind-technologies.com.cn
 go.pardot.wondershare.com
+go.precitech.cn
 go.railfreight.cn
 go.sohu.com
 go.soprema.cn
@@ -8821,7 +8825,6 @@ houyi.baofeng.net
 houyi.kkmh.com
 houyi.logger.baofeng.com
 hoverfly.winchdesign.cn
-hoverming.cn
 how5.cn
 hpco.6fai2.cn
 hpd.baidu.cn
@@ -13592,7 +13595,6 @@ opensdk.wlanbanlv.com
 openspeech.cn
 openstorage.ad.cmvideo.cn
 openxt.cn
-operae.com.cn
 opgirl-tmp.adbxb.cn
 ophwrh.cn
 oppo.yidianzixun.com
@@ -14094,7 +14096,6 @@ ph-google.com.cn
 ph-miuilog.sms.intl.xiaomi.com
 ph5.ynuf.aliapp.org
 ph5t.adups.com
-pharmacy-tools-image.yxj.org.cn
 phjml.cn
 photo.0234408.cn
 photo.188kc.cn
@@ -14295,7 +14296,6 @@ pofang.com
 pogwua.cn
 poke.hhslbz.cn
 poke88.com
-polamus.com
 polaris.zijieapi.com
 polaris3-normal-gl2.zijieapi.com
 polaris3-normal-hl.zijieapi.com
@@ -14607,7 +14607,7 @@ py.qlogo.cn
 py2.qlogo.cn
 pygokay.cn
 pyk.in-neo.cn
-pyld15.uxcqclm.cn
+pyld15.mtiuak.cn
 pylon.micstatic.com
 pypwxvo.cn
 pz.hl.cn
@@ -14952,6 +14952,7 @@ r.mail.163.com
 r.ow.0.0.0.0.cn
 r.sax.sina.com.cn
 r.sg.sec.miui.com
+r.updf.com
 r.zlongad.com
 r01.3dwwwgame.com
 r01.g1c5.com
@@ -17090,6 +17091,7 @@ stdown.dinju.com
 stdst.cn
 stdz.ksapisrv.com
 stdznew.ksapisrv.com
+steam-store.two.proxy.gamesauce.cn
 steamcommunity.cn
 steamgift.site
 steamproxy.net
@@ -18711,7 +18713,6 @@ urd345.analysys.cn
 urhu.cn
 uri6.com
 urkt.cn
-url-binance.com.cn
 url.222bz.com
 urlat.cn
 urlaw.cn
@@ -18882,7 +18883,6 @@ v.vl665.cn
 v.vlion.cn
 v.wdgrtug.cn
 v.wdmdejd.cn
-v.wifiwin.cn
 v.wyykxyp.cn
 v.xbjcgs.cn
 v.xinshide.cn
@@ -19529,6 +19529,7 @@ webanalytics.logitechg.com.cn
 webapp.skysrt.com
 webcert.cnmstl.net
 webcollects.kugou.com
+webcommit-whatsapp.com.cn
 webd.home.news.cn
 webdissector.com
 webfile.adview.cn
@@ -19730,7 +19731,6 @@ wooboo.com.cn
 woocall.sina.com.cn
 woodpecker.uc.cn
 worldh5.gamehz.cn
-worldtk-whatsapp.com.cn
 worldwide.sogou.com
 wosms.cn
 wostore.cn
@@ -20417,7 +20417,7 @@ xj-n-tax.gov.cn
 xj.gdt.qq.com
 xjhjtz.cn
 xjkugh.waterdropfilter.com
-xjld15.xeqykuw.cn
+xjld15.mtiuak.cn
 xjp-jmacs.m.taobao.com
 xjp-msgacs.m.taobao.com
 xjuneuud.cn
@@ -20972,8 +20972,7 @@ yystzl.cn
 yyutfzv.com
 yywridi.cn
 yyylg.cn
-yyyxld15.uxcqclm.cn
-yyyxld15.xeqykuw.cn
+yyyxld15.mtiuak.cn
 yz-sl.cn
 yz.hl.cn
 yzgid.cn
