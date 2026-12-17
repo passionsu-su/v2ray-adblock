@@ -3223,6 +3223,7 @@
       "domain:broadlyjukeboxunrevised.com",
       "domain:bronx.goasrv.com",
       "domain:browoo.goasrv.com",
+      "domain:bruisedpollution.com",
       "domain:brunettemattersrefused.com",
       "domain:brushbeater.goasrv.com",
       "domain:brutus.clicknplay.to",
@@ -11805,6 +11806,7 @@
       "domain:trundleads.rtb.gsrv.dev",
       "domain:trustkiwi.com",
       "domain:trustsuite.goasrv.com",
+      "domain:truthful-game.com",
       "domain:truthfulsensor.com",
       "domain:truthjihad.go-static.info",
       "domain:truthjustice.goasrv.com",
@@ -14493,6 +14495,6 @@
       "domain:zzyqkeniw.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Base filter (14488 domains)"
+    "remarks": "AdBlock - AdGuard Base filter (14490 domains)"
   }
 ]

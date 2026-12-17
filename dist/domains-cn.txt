@@ -938,7 +938,6 @@
 986qka.cn
 9898c.com
 98hx.cn
-991ykld15.mtiuak.cn
 9966.org
 996f3d.cn
 9991.com
@@ -3022,7 +3021,6 @@ apipool.youzu.com
 apiquic.ksapisrv.com
 apis.alenable.com
 apis2.ksapisrv.com
-apisandbox-whatsapp.com.cn
 apisgame.iqiyi.com
 apishow.babybus.com
 apishowstats.babybus.com
@@ -3153,7 +3151,6 @@ app02.nodes.gslb.mi-idc.com
 appadapi.ihuman.com
 appadhoc.com
 apparest.com
-appbuffer-whatsapp.com.cn
 appc.baidu.cn
 appc.baidu.com
 appcdn.wapx.cn
@@ -3196,6 +3193,7 @@ apppush-sh5.xiaohongshu.com
 apppv.zol.com.cn
 apprds.lizhifm.com
 appres.camera360.com
+approtonvpn.com.cn
 apps-chrome-zh.hl.cn
 apps-feishu.com.cn
 apps-google-hl.hl.cn
@@ -3218,7 +3216,6 @@ appstore.qzone.qq.com
 appsupport.qq.com
 appsupport.stargame.com
 appswitch.adups.cn
-appthread-whatsapp.com.cn
 appupdates.189.cn
 appuu.cn
 appversion.115.com
@@ -12036,7 +12033,6 @@ mahao1.cn
 maicaoren.cn
 maifile.cn
 maihehd.com
-mail-service.edgeone.app
 mail.adsame.com
 mail.issas.ac.cn
 mail.ksapisrv.com
@@ -14426,7 +14422,11 @@ promotionad.nvcam.net
 protect.dev.sec.intl.miui.com
 protect.dev.sec.miui.com
 protection.hnpolice.com
+proton-en.com.cn
+protonap.com.cn
+protondm.com.cn
 protoned.com.cn
+protonin.com.cn
 protontuvpn.com.cn
 protonv.com.cn
 protostats.bigo.sg
@@ -14615,7 +14615,6 @@ py.qlogo.cn
 py2.qlogo.cn
 pygokay.cn
 pyk.in-neo.cn
-pyld15.mtiuak.cn
 pylon.micstatic.com
 pypwxvo.cn
 pz.hl.cn
@@ -17099,7 +17098,6 @@ stdown.dinju.com
 stdst.cn
 stdz.ksapisrv.com
 stdznew.ksapisrv.com
-steam-store.two.proxy.gamesauce.cn
 steamcommunity.cn
 steamgift.site
 steamproxy.net
@@ -19538,7 +19536,6 @@ webanalytics.logitechg.com.cn
 webapp.skysrt.com
 webcert.cnmstl.net
 webcollects.kugou.com
-webcommit-whatsapp.com.cn
 webd.home.news.cn
 webdissector.com
 webfile.adview.cn
@@ -20426,7 +20423,6 @@ xj-n-tax.gov.cn
 xj.gdt.qq.com
 xjhjtz.cn
 xjkugh.waterdropfilter.com
-xjld15.mtiuak.cn
 xjp-jmacs.m.taobao.com
 xjp-msgacs.m.taobao.com
 xjuneuud.cn
@@ -20981,7 +20977,6 @@ yystzl.cn
 yyutfzv.com
 yywridi.cn
 yyylg.cn
-yyyxld15.mtiuak.cn
 yz-sl.cn
 yz.hl.cn
 yzgid.cn
@@ -21251,6 +21246,7 @@ zs3.cnzz.com
 zs4.cnzz.com
 zs5.cnzz.com
 zs6.cnzz.com
+zs67.cn
 zs7.cnzz.com
 zs8.cnzz.com
 zs9.cnzz.com
