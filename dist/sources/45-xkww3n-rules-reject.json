@@ -513,6 +513,7 @@
       "domain:mediation-tracking.prd.mz.internal.unity3d.com",
       "domain:mercury-gateway.ixiaochuan.cn",
       "domain:message-hub-svc.usw2.cordial.com",
+      "domain:meta.rtb.hurelax.com",
       "domain:metok.sys.miui.com",
       "domain:metrics-broker.prod.p.tf1.fr",
       "domain:metrics-cbslocal-com.cdn.ampproject.org",
@@ -770,6 +771,7 @@
       "domain:tenant-content.apm.appfolio-analytics.com",
       "domain:tfpodf.ars.appsflyersdk.com",
       "domain:thind-gke-euw.prd.data.corp.unity3d.com",
+      "domain:tivan.video.yahoo.com",
       "domain:tj3rql9siwef.www.freecodecamp.org",
       "domain:tm-gta5-prod.ros.rockstargames.com",
       "domain:tmea116.oss-cn-beijing.aliyuncs.com",
@@ -915,6 +917,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (910 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (912 domains)"
   }
 ]

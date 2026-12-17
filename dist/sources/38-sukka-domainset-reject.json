@@ -6,7 +6,6 @@
       "domain:1oavsblobprodcus350.blob.core.windows.net",
       "domain:2016.sina.cn",
       "domain:37bvsblobprodcus311.blob.core.windows.net",
-      "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
       "domain:80vn.cn",
       "domain:9ibbcq2d.sina.cn",
       "domain:a.alimama.cn",
@@ -1150,6 +1149,6 @@
       "domain:zuimeitianqi.inveno.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka domainset reject (1145 domains)"
+    "remarks": "AdBlock - Sukka domainset reject (1144 domains)"
   }
 ]

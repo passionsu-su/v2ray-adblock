@@ -543,7 +543,6 @@
       "domain:519332da.rtc.youme.im",
       "domain:519397.com",
       "domain:51ads.com",
-      "domain:51bots.cn",
       "domain:51dengshan.cn",
       "domain:51experience.cn",
       "domain:51fuliwang.cn",
@@ -16713,7 +16712,6 @@
       "domain:srbzw.cn",
       "domain:src.duanxin520.com",
       "domain:src.leju.com",
-      "domain:src1.minibai.com",
       "domain:srd.simba.taobao.com",
       "domain:sregfle.cn",
       "domain:srfo.cn",
@@ -19629,6 +19627,7 @@
       "domain:whalecpan.cn",
       "domain:whalememory.cn",
       "domain:whaleprotect.cn",
+      "domain:whatsapp.my.canvasite.cn",
       "domain:whdwydt.cn",
       "domain:whfpbc.99.com.cn",
       "domain:whhxnz.com",
@@ -21348,6 +21347,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21343 domains)"
+    "remarks": "AdBlock 国内 (21342 domains)"
   }
 ]

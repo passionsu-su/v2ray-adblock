@@ -3,7 +3,6 @@
     "port": "",
     "outboundTag": "block",
     "domain": [
-      "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
       "domain:adincube.com",
       "domain:adtech.redventures.io",
       "domain:advertising.com",
@@ -162,6 +161,6 @@
       "domain:zon-networks.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka Shadowrocket non-IP reject (157 domains)"
+    "remarks": "AdBlock - Sukka Shadowrocket non-IP reject (156 domains)"
   }
 ]

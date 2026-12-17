@@ -538,7 +538,6 @@
 519332da.rtc.youme.im
 519397.com
 51ads.com
-51bots.cn
 51dengshan.cn
 51experience.cn
 51fuliwang.cn
@@ -16708,7 +16707,6 @@ sqtpks3.1391.com
 srbzw.cn
 src.duanxin520.com
 src.leju.com
-src1.minibai.com
 srd.simba.taobao.com
 sregfle.cn
 srfo.cn
@@ -19624,6 +19622,7 @@ whalecloud.com
 whalecpan.cn
 whalememory.cn
 whaleprotect.cn
+whatsapp.my.canvasite.cn
 whdwydt.cn
 whfpbc.99.com.cn
 whhxnz.com
