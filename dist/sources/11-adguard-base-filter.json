@@ -2259,6 +2259,7 @@
       "domain:abc.cda-hd.co",
       "domain:abc.notifysrv.com",
       "domain:abdalminhag.com",
+      "domain:abimagecdn.com",
       "domain:abjectionfreedpaying.com",
       "domain:aboveaveragefinallycast.com",
       "domain:aboveboardcomplicate.com",
@@ -4613,6 +4614,7 @@
       "domain:d7796e8499.bf608c30c9.com",
       "domain:d7c422bada.514df5b14c.com",
       "domain:d7db11a718.7246ae5b07.com",
+      "domain:d7oc8z3lu6svo.cloudfront.net",
       "domain:d8d0bc1aa3.fec98ad2c4.com",
       "domain:d8fabfdde3.3f849b392f.com",
       "domain:d983f679b7.d285ff9533.com",
@@ -14503,6 +14505,6 @@
       "domain:zzyqkeniw.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Base filter (14498 domains)"
+    "remarks": "AdBlock - AdGuard Base filter (14500 domains)"
   }
 ]

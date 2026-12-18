@@ -3091,6 +3091,7 @@ app-analytics.zepp.com
 app-artifacts-1305923417.cos.ap-guangzhou.myqcloud.com
 app-cdn.2q10.com
 app-deepseekcn.com.cn
+app-download.cn-wlcb.ufileos.com
 app-facade.youmi.net
 app-g.39.net
 app-google-zh.hl.cn
@@ -11449,6 +11450,7 @@ lzzht.googlespider1.cn
 m-adash.m.taobao.com
 m-adnet.hiaiabc.com
 m-feishu.com.cn
+m-file-us.oss-us-west-1.aliyuncs.com
 m-game.book.qq.com
 m-i4.cn
 m-vali.cp31.ott.cibntv.net
@@ -18349,6 +18351,7 @@ uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
 ubibibi.com
 ubixioe.com
+ubkt1x.oss-us-west-1.aliyuncs.com
 ubmcmm.baidustatic.com
 ubmcvideo.baidustatic.com
 ubt.tripcdn.com
@@ -19504,6 +19507,7 @@ weather-community-drcn.weather.dbankcloud.cn
 weather2db.cmcm.com
 web-analytics.huami.com
 web-chrom.hl.cn
+web-dingjiantiyu-iqiyi.cn
 web-google.nm.cn
 web-openclaw.com.cn
 web-rabbit.meitustat.com
@@ -19922,6 +19926,7 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
+www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net

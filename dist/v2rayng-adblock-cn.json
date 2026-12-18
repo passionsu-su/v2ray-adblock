@@ -3096,6 +3096,7 @@
       "domain:app-artifacts-1305923417.cos.ap-guangzhou.myqcloud.com",
       "domain:app-cdn.2q10.com",
       "domain:app-deepseekcn.com.cn",
+      "domain:app-download.cn-wlcb.ufileos.com",
       "domain:app-facade.youmi.net",
       "domain:app-g.39.net",
       "domain:app-google-zh.hl.cn",
@@ -11454,6 +11455,7 @@
       "domain:m-adash.m.taobao.com",
       "domain:m-adnet.hiaiabc.com",
       "domain:m-feishu.com.cn",
+      "domain:m-file-us.oss-us-west-1.aliyuncs.com",
       "domain:m-game.book.qq.com",
       "domain:m-i4.cn",
       "domain:m-vali.cp31.ott.cibntv.net",
@@ -18354,6 +18356,7 @@
       "domain:ubacollect-drcn.cloud.dbankcloud.cn",
       "domain:ubibibi.com",
       "domain:ubixioe.com",
+      "domain:ubkt1x.oss-us-west-1.aliyuncs.com",
       "domain:ubmcmm.baidustatic.com",
       "domain:ubmcvideo.baidustatic.com",
       "domain:ubt.tripcdn.com",
@@ -19509,6 +19512,7 @@
       "domain:weather2db.cmcm.com",
       "domain:web-analytics.huami.com",
       "domain:web-chrom.hl.cn",
+      "domain:web-dingjiantiyu-iqiyi.cn",
       "domain:web-google.nm.cn",
       "domain:web-openclaw.com.cn",
       "domain:web-rabbit.meitustat.com",
@@ -19927,6 +19931,7 @@
       "domain:www.ad-survey.com",
       "domain:www.ad7.com",
       "domain:www.admaster.com.cn",
+      "domain:www.ads8.com",
       "domain:www.adsage.cn",
       "domain:www.adsame.com",
       "domain:www.adsmogo.net",
@@ -21345,6 +21350,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21340 domains)"
+    "remarks": "AdBlock 国内 (21345 domains)"
   }
 ]
