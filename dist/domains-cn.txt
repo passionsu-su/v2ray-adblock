@@ -3957,6 +3957,7 @@ blk.bonapp.cn
 bllbaby.cn
 blog.ivup.cn
 blood23.cn
+blossomfx.cn
 bls-log.bj.baidubce.com
 blsenpg.cn
 bm.alimama.cn
@@ -16712,6 +16713,7 @@ sqtpks3.1391.com
 srbzw.cn
 src.duanxin520.com
 src.leju.com
+src1.minibai.com
 srd.simba.taobao.com
 sregfle.cn
 srfo.cn
@@ -19926,7 +19928,6 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
-www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net
