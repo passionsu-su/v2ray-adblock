@@ -59,6 +59,7 @@
 0pj1f.cn
 0qkc.cn
 0uk9e.cn
+0utpusetup.tos-cn-shanghai.volces.com
 0x5.me
 0yq00i.cn
 0z5jn.cn
@@ -307,7 +308,6 @@
 2529.com
 253.com
 25662zubo23739.com
-2585429d.he11.cn
 258580w.cn
 258zw.com
 25c8e.admaster.com.cn
@@ -1094,7 +1094,6 @@ a1.bajiu.cn
 a1.bookapka.com
 a1.cyyangqiguan.com
 a1.firefoxchina.cn
-a1.gexing.me
 a1.ikafan.com
 a1.img.static.youmi.net
 a1.itc.cn
@@ -3634,7 +3633,6 @@ bd.pull.yximgs.com
 bd.scw98.com
 bd.watu.cn
 bd.wayqq.cn
-bd01.daqiso.com
 bd1-china.xsfaya.com
 bd1.52che.com
 bd1.99danji.com
@@ -5926,6 +5924,7 @@ dhfs-vn.oppomobile.com
 dhgdp.cn
 dhl-closeariu.kaixuankio.cn
 dhlpolska.edgeone.cool
+dhs9eoh.cn
 dhsz.cn
 dhuhui.cn
 dhuryx.www.hcacsz.com.cn
@@ -8218,6 +8217,7 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
+goto1.72.chat
 gotoip55.com
 gotonav.com
 gou-sogou.com.cn
@@ -10372,6 +10372,7 @@ kdms-whatsapp.hl.cn
 kdow.cn
 kdqnaec.cn
 ke.hl.cn
+keepassxc.cn
 kefuzixun.cn
 kefuzixun.net
 kehuduan.com
@@ -14984,6 +14985,7 @@ rabuagc.cn
 raddus.bayescom.com
 raeqqe.cn
 raffle-entry.info.smart.com
+ragbear.com
 rajf.cn
 ralliant.com.cn
 ranfenghd.com
@@ -19507,7 +19509,6 @@ weather-community-drcn.weather.dbankcloud.cn
 weather2db.cmcm.com
 web-analytics.huami.com
 web-chrom.hl.cn
-web-dingjiantiyu-iqiyi.cn
 web-google.nm.cn
 web-openclaw.com.cn
 web-rabbit.meitustat.com
@@ -19626,7 +19627,6 @@ whalecloud.com
 whalecpan.cn
 whalememory.cn
 whaleprotect.cn
-whatsapp.my.canvasite.cn
 whdwydt.cn
 whfpbc.99.com.cn
 whhxnz.com
@@ -19945,7 +19945,6 @@ www.banmamedia.com
 www.bartender.cc
 www.beautydates.cn
 www.behe.com
-www.bengbeng.com
 www.betterzip.net
 www.betterzipcn.com
 www.beyondcompare.cc

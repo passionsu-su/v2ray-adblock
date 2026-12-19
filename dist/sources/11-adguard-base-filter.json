@@ -2989,6 +2989,7 @@
       "domain:beetle.enlacepermanente.es",
       "domain:beetlejuice.go-static.info",
       "domain:beixisys.com",
+      "domain:belatedexternal.com",
       "domain:bellelin752.goaserv.com",
       "domain:bellnewyork.org",
       "domain:benchcrafted.go-static.info",
@@ -11969,6 +11970,7 @@
       "domain:uncch.pure.goaserv.com",
       "domain:uncle-johns-room.at.goasrv.com",
       "domain:undertale-underfell.go-static.info",
+      "domain:unfolded-uncle.com",
       "domain:unfoldedtrade.com",
       "domain:unissonsnostalents.go-static.info",
       "domain:unitedfinancial.goaserv.com",
@@ -14505,6 +14507,6 @@
       "domain:zzyqkeniw.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Base filter (14500 domains)"
+    "remarks": "AdBlock - AdGuard Base filter (14502 domains)"
   }
 ]
