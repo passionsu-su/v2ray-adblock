@@ -1064,7 +1064,6 @@ a.union.xiaomi.com
 a.v.duowan.com
 a.vlion.cn
 a.waczt.cn
-a.wifi33.com
 a.xigua110.com
 a.xizi.com
 a.xnimg.cn
@@ -6779,7 +6778,6 @@ ee.t3j6a.cn
 ee.u0r9.cn
 ee.u4q2.cn
 ee.uh64b.cn
-ee.uo69l.cn
 ee.w82ph.cn
 ee.wh723.cn
 ee.wv26d.cn
@@ -6823,7 +6821,6 @@ eghyahl.cn
 egjq.com.cn
 eglglh.cn
 eglizqf.cn
-egooad.com
 egou.com
 egrent.cn
 egsxdp.cn
@@ -8176,7 +8173,6 @@ go2021-1955280580.bceapp.com
 go2yd.com
 gobali.cn
 goblin.hupu.com
-gocye.com
 godloveme.cn
 goe.edm.globalsources.com
 goforandroid.com
@@ -11442,6 +11438,7 @@ lylog.1391.com
 lymxj.com
 lyraik.cn
 lyshengtu.cn
+lyslz.cn
 lyszsz.cn
 lytrjx.cn
 lyua.cn
@@ -12319,6 +12316,7 @@ metrics.lululemon.cn
 metrics.mathworks.cn
 metrics.rolex.cn
 metrics.teamviewer.cn
+metrics.vmall.com
 metrics.yy.com
 metrics1-data-hicloud-com.ge.dbankedge.cn
 metrics1-data-hicloud-com.gere.dbankedge.cn
@@ -13086,7 +13084,6 @@ net.haier.com
 net.obs.cn-north-1.myhuaweicloud.com
 netapm.music.163.com
 netcheck.pandora.xiaomi.com
-netflixapp.com.cn
 netor.net
 netsop.cn
 netstat.yunnan.cn
@@ -14843,7 +14840,6 @@ qq.kuaipai666.cn
 qq.m.cn.miaozhen.com
 qq.wrating.com
 qq0au.cn
-qq2tdd0xx.com
 qq4g.cn
 qq937.com
 qqdata.ab.qq.com
@@ -19660,7 +19656,6 @@ widget.weibo.com
 widnd.dajiadou6.com
 wifi.ads.oppomobile.com
 wifi.com
-wifi33.com
 wifiapidd.51y5.net
 wifidown.com
 wifishow.ggsafe.com
@@ -20128,7 +20123,6 @@ www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
 www.touclick.com
-www.trackingio.com
 www.ttyyuuoo.com
 www.ujian.cc
 www.umeng.com
@@ -20175,6 +20169,7 @@ www.yuanchengxiezuo.com
 www.yuyue008.cn
 www.z8o.cn
 www.zamplus.com
+www.ze5.com
 www.zhaohainan.cn
 www.zhidian3g.cn
 www.zhongmin.cn
@@ -20975,7 +20970,6 @@ yxhd.hori-gz.com
 yxmspx.com
 yxrp.lianfuhuang.cn
 yxsnf.cn
-yxwg21lyyn.com
 yy-1511015798.cos.ap-guangzhou.myqcloud.com
 yy.hl.cn
 yy17173.dtime.com
