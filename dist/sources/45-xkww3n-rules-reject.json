@@ -264,6 +264,7 @@
       "domain:collector.cdp.cnn.com",
       "domain:collector.pi.spectrum.net",
       "domain:collector.prod.expedia.com",
+      "domain:collector.pulse-internal-pre.schibsted.io",
       "domain:collector.snowplow.supercell.com",
       "domain:commercial.shouji.360.cn",
       "domain:conf.international.baidu.com",
@@ -917,6 +918,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (912 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (913 domains)"
   }
 ]

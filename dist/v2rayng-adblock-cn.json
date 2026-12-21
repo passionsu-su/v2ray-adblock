@@ -133,6 +133,7 @@
       "domain:100.pncdn.cn",
       "domain:10000xing.cn",
       "domain:1000su.com",
+      "domain:1000uc.com",
       "domain:100669.com",
       "domain:1008691.com",
       "domain:100fenlm.cn",
@@ -1254,7 +1255,6 @@
       "domain:accio.ai",
       "domain:accscdn.m.taobao.com",
       "domain:accwww9.53kf.com",
-      "domain:acdeka.cn",
       "domain:acfun-log-sdk.ksapisrv.com",
       "domain:acgshenshicha.cn",
       "domain:achicih.gitee.io",
@@ -6717,6 +6717,7 @@
       "domain:eclick.360doc.com",
       "domain:eclick.baidu.cn",
       "domain:eclick.baidu.com",
+      "domain:eclicktech.com.cn",
       "domain:ecma.bdimg.com",
       "domain:ecmb.bdimg.com",
       "domain:ecmc.bdimg.com",
@@ -12325,7 +12326,6 @@
       "domain:metrics.mathworks.cn",
       "domain:metrics.rolex.cn",
       "domain:metrics.teamviewer.cn",
-      "domain:metrics.vmall.com",
       "domain:metrics.yy.com",
       "domain:metrics1-data-hicloud-com.ge.dbankedge.cn",
       "domain:metrics1-data-hicloud-com.gere.dbankedge.cn",
@@ -13547,6 +13547,7 @@
       "domain:online.hsrexpo.com",
       "domain:online.rwdls.com",
       "domain:online.sh.cn",
+      "domain:onlinedown.net",
       "domain:onlinetips.baofeng5.baofeng.net",
       "domain:onlyfang.cn",
       "domain:onrt-stsdk.vivo.com.cn",
@@ -20392,6 +20393,7 @@
       "domain:xiazai.downok.com",
       "domain:xiazai.pdfexpert.cc",
       "domain:xiazai.xiaomi.com",
+      "domain:xiazairj.oss-cn-qingdao.aliyuncs.com",
       "domain:xibao100.com",
       "domain:xicigroup.cn",
       "domain:xicp.net",
@@ -20849,6 +20851,7 @@
       "domain:youdaofanyi.hl.cn",
       "domain:youdaotranslate.com.cn",
       "domain:youday.cn",
+      "domain:youdm.cn",
       "domain:youhm.cn",
       "domain:youhuiguan.com",
       "domain:youkewangluo.cn",
@@ -21363,6 +21366,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21358 domains)"
+    "remarks": "AdBlock 国内 (21361 domains)"
   }
 ]
