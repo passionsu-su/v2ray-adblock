@@ -3137,6 +3137,7 @@ app.storage.yunvm.com
 app.tanwan.com
 app.uc.cn
 app.uu.cc
+app.wap-bianance.cn
 app.waps.cn
 app.wapx.cn
 app.wpsmail.net
@@ -7642,7 +7643,6 @@ freeotp.cn.pages.dnsoe6.com
 frhopo.cn
 frjxdv.cn
 frog.yuanfudao.com
-from.eve-whatsapp.com.cn
 frontend-perf-service.e.kuaishou.com
 frontier-aweme-hl.snssdk.com
 frontier100-toutiao-lf.fqnovel.com
@@ -8398,6 +8398,7 @@ gxam.cn
 gxb.mmstat.com
 gxbnp.cn
 gxbr.cnzz.com
+gxd.bgplay.cn
 gxdowell.cn
 gxe.husky.sogou.com
 gxgbvmg.cn
@@ -9709,6 +9710,7 @@ invoice.netroam.mihome.xiaomi.net
 io-sm-log.tantanapp.com
 ioiksw.cn
 ionjkcj.cn
+ios-binance.cn
 ios-informationplatform.wps.cn
 ios-pclog.3u.com
 ios-pclog.i4.cn
@@ -10486,6 +10488,7 @@ knet.cn
 knicks.jd.com
 knliylh.cn
 knlk2md.cn
+knock.soul-whatsapp-8.com.cn
 knowsafe.cn
 knowsafe.com
 knuaxfv.cn
@@ -11742,6 +11745,7 @@ m.ienkdago.cn
 m.ik20nd.cn
 m.inqra.cn
 m.io019p.cn
+m.ios-binance.cn
 m.iqiyipic.com
 m.irs01.com
 m.ishangtong.com
@@ -13903,6 +13907,7 @@ panda.kdnet.net
 pandora.mi.com
 pandora.xiaomi.com
 panel-cn.com
+panel.straw-whatsapp-8.com.cn
 pangle.cn
 pangolin-dsp-toutiao-b.com
 pangolin-dsp-toutiao.com
@@ -14107,6 +14112,7 @@ ph-google.com.cn
 ph-miuilog.sms.intl.xiaomi.com
 ph5.ynuf.aliapp.org
 ph5t.adups.com
+pharmacy-tools-image.yxj.org.cn
 phjml.cn
 photo.0234408.cn
 photo.188kc.cn
@@ -14875,7 +14881,6 @@ qt002x.corp.youdao.com
 qtad.qingting.fm
 qtber2017.2liang.cn
 qtbo.cn
-qtds1979.gicp.net
 qtmdzsj.cn
 qtmojo.cn
 qtmojo.com
@@ -15038,7 +15043,6 @@ rd.da.netease.com
 rd.e.sogou.com
 rd.kuaigames.com
 rd.wan.360.cn
-rd568.cn
 rd596n.jomodns.com
 rdbousn.cn
 rdelivery.qq.com
@@ -18140,6 +18144,7 @@ transplantation.org.cn
 tranyasy.com.cn
 travel-together.cn
 trcakingapp.trnox.com
+treat.hat-whatsapp-8.com.cn
 trends.mobile.sina.cn
 trk-cdpetl.emdlz.com.cn
 trk-esa-ob-sgp-gs-trickcal.bilibiligame.net
@@ -18359,7 +18364,6 @@ uapi.ads.heytapmobi.com
 uaqe.cn
 uat1.bfsspadserver.8le8le.com
 uauwkfk.cn
-uawj.moqhixoz.cn
 ub1.job592.com
 uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
