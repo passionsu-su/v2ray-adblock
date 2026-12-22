@@ -562,7 +562,6 @@
       "domain:51xuex.com.cn",
       "domain:51xvc.cn",
       "domain:51y5.net",
-      "domain:51yhzp.com",
       "domain:51yycm.cn",
       "domain:51zhanzhuang.cn",
       "domain:52112.com",
@@ -3138,6 +3137,7 @@
       "domain:app.oadz.com",
       "domain:app.partnerboost.com",
       "domain:app.rumt-zh.com",
+      "domain:app.snipastekn.cn",
       "domain:app.starschina.com",
       "domain:app.storage.yunvm.com",
       "domain:app.tanwan.com",
@@ -9336,7 +9336,6 @@
       "domain:ikcode.baidu.com",
       "domain:iklda.cn",
       "domain:ikuailian.com",
-      "domain:ikujy.cn",
       "domain:il-api-stsdk.vivoglobal.com",
       "domain:il-onrt-stsdk.vivoglobal.com",
       "domain:il-pnrt-stsdk.vivoglobal.com",
@@ -10004,6 +10003,7 @@
       "domain:jiejiemimu.cn",
       "domain:jieku.com",
       "domain:jielou.net",
+      "domain:jietu212.oss-cn-hongkong.aliyuncs.com",
       "domain:jiezoiq.cn",
       "domain:jifen.2345.cn",
       "domain:jifen.2345.com",
@@ -11443,7 +11443,6 @@
       "domain:lyjk.1391.com",
       "domain:lylfj.cn",
       "domain:lylog.1391.com",
-      "domain:lymxj.com",
       "domain:lyraik.cn",
       "domain:lyshengtu.cn",
       "domain:lyslz.cn",
@@ -14115,6 +14114,7 @@
       "domain:ph-miuilog.sms.intl.xiaomi.com",
       "domain:ph5.ynuf.aliapp.org",
       "domain:ph5t.adups.com",
+      "domain:pharmacy-tools-image.yxj.org.cn",
       "domain:phjml.cn",
       "domain:photo.0234408.cn",
       "domain:photo.188kc.cn",
@@ -16724,7 +16724,6 @@
       "domain:srbzw.cn",
       "domain:src.duanxin520.com",
       "domain:src.leju.com",
-      "domain:src1.minibai.com",
       "domain:srd.simba.taobao.com",
       "domain:sregfle.cn",
       "domain:srfo.cn",
@@ -21355,6 +21354,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21350 domains)"
+    "remarks": "AdBlock 国内 (21349 domains)"
   }
 ]

@@ -617,6 +617,7 @@
       "domain:push.zhanzhang.baidu.com",
       "domain:pv.hd.sohu.com",
       "domain:px.dmp.zaloapp.com",
+      "domain:px.srvcs.tumblr.com",
       "domain:px.wpk.quark.cn",
       "domain:qzs.qq.com",
       "domain:r.browser.miui.com",
@@ -695,6 +696,7 @@
       "domain:sp.data.funkedigital.de",
       "domain:spoods.rce.veeseo.com",
       "domain:sq.bls.mdt.qq.com",
+      "domain:sqm.telemetry.microsoft.com",
       "domain:ssdsp.smt.docomo.ne.jp",
       "domain:ssl-google-analytics.l.google.com",
       "domain:ssp.mediation.trnox.com",
@@ -918,6 +920,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (913 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (915 domains)"
   }
 ]

@@ -557,7 +557,6 @@
 51xuex.com.cn
 51xvc.cn
 51y5.net
-51yhzp.com
 51yycm.cn
 51zhanzhuang.cn
 52112.com
@@ -3133,6 +3132,7 @@ app.moji001.com
 app.oadz.com
 app.partnerboost.com
 app.rumt-zh.com
+app.snipastekn.cn
 app.starschina.com
 app.storage.yunvm.com
 app.tanwan.com
@@ -9331,7 +9331,6 @@ ijyj.cn
 ikcode.baidu.com
 iklda.cn
 ikuailian.com
-ikujy.cn
 il-api-stsdk.vivoglobal.com
 il-onrt-stsdk.vivoglobal.com
 il-pnrt-stsdk.vivoglobal.com
@@ -9999,6 +9998,7 @@ jiejg.ifeng.com
 jiejiemimu.cn
 jieku.com
 jielou.net
+jietu212.oss-cn-hongkong.aliyuncs.com
 jiezoiq.cn
 jifen.2345.cn
 jifen.2345.com
@@ -11438,7 +11438,6 @@ lygnasa.cn
 lyjk.1391.com
 lylfj.cn
 lylog.1391.com
-lymxj.com
 lyraik.cn
 lyshengtu.cn
 lyslz.cn
@@ -14110,6 +14109,7 @@ ph-google.com.cn
 ph-miuilog.sms.intl.xiaomi.com
 ph5.ynuf.aliapp.org
 ph5t.adups.com
+pharmacy-tools-image.yxj.org.cn
 phjml.cn
 photo.0234408.cn
 photo.188kc.cn
@@ -16719,7 +16719,6 @@ sqtpks3.1391.com
 srbzw.cn
 src.duanxin520.com
 src.leju.com
-src1.minibai.com
 srd.simba.taobao.com
 sregfle.cn
 srfo.cn
