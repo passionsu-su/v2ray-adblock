@@ -1248,6 +1248,7 @@ access.open.uc.cn
 access.pangolin-sdk-toutiao-b.com
 access.toggle.qq.com
 accio.ai
+accoun.zifgnp.cn
 accscdn.m.taobao.com
 accwww9.53kf.com
 acfun-log-sdk.ksapisrv.com
@@ -9711,7 +9712,6 @@ invoice.netroam.mihome.xiaomi.net
 io-sm-log.tantanapp.com
 ioiksw.cn
 ionjkcj.cn
-ios-binance.cn
 ios-informationplatform.wps.cn
 ios-pclog.3u.com
 ios-pclog.i4.cn
@@ -10489,7 +10489,6 @@ knet.cn
 knicks.jd.com
 knliylh.cn
 knlk2md.cn
-knock.soul-whatsapp-8.com.cn
 knowsafe.cn
 knowsafe.com
 knuaxfv.cn
@@ -12878,6 +12877,7 @@ mtt.str.mdt.qq.com
 mtty.com
 mtvod.meituan.net
 mu-qishuimusic.com.cn
+muaw.downfa.cn
 mubite.cn
 mucfc.com
 muhnbc.cn
@@ -13698,7 +13698,6 @@ ott3.da.mgtv.com
 ottl7-l2.pandora.xiaomi.com
 ou15r.cn
 oubqzcg.cn
-ouegw.org.cn
 oul78c.cn
 oumax.oupeng.com
 oupeng.com
@@ -13908,7 +13907,6 @@ panda.kdnet.net
 pandora.mi.com
 pandora.xiaomi.com
 panel-cn.com
-panel.straw-whatsapp-8.com.cn
 pangle.cn
 pangolin-dsp-toutiao-b.com
 pangolin-dsp-toutiao.com
@@ -13956,7 +13954,6 @@ pay.ksapisrv.com
 pay.mobile.sina.cn
 pay.sboot.cn
 pay.youzu.com
-paybank.annovmc.cn
 payment.yodo1api.com
 paypay-card.gjqrczf.cn
 paypay-card.xbygjtd.cn
@@ -14113,7 +14110,6 @@ ph-google.com.cn
 ph-miuilog.sms.intl.xiaomi.com
 ph5.ynuf.aliapp.org
 ph5t.adups.com
-pharmacy-tools-image.yxj.org.cn
 phjml.cn
 photo.0234408.cn
 photo.188kc.cn
@@ -15017,7 +15013,6 @@ rbrbr88p.cn
 rbrv9.cn
 rbshc.cn
 rbtjkx.cn
-rbxmnbuzo.ksfmdqq.cn
 rbxunao.cn
 rbze.cn
 rc-topic-api.bz.mgtv.com
@@ -15068,7 +15063,6 @@ reader.meizu.com
 reader.res.meizu.com
 reader.sh.vip.qq.com
 readnos.com
-realistic-salmon-jcwrstgb.edgeone.app
 realmemobile.obs.cn-north-1.myhuaweicloud.com
 realtime.monitor.ppweb.com.cn
 rebootv5.adfuture.cn
@@ -16510,7 +16504,6 @@ sl.hpplay.cn
 sla-media.immomo.com
 slb-p2p.vcloud.ks-live.com
 slib.tvmao.cn
-slice.silk-whatsapp-8.com.cn
 slides.discovery.tom.com
 slivercommander.cn
 sliw.cn
@@ -16617,7 +16610,6 @@ so.tsscnw.cn
 so9l.com
 soa-vip-ssl.xunlei.com
 soagw.pw.xunlei.com
-soap.snow-whatsapp-8.com.cn
 soarfi.cn
 soarpower.com
 sobar.baidu.com
@@ -18145,7 +18137,6 @@ transplantation.org.cn
 tranyasy.com.cn
 travel-together.cn
 trcakingapp.trnox.com
-treat.hat-whatsapp-8.com.cn
 trends.mobile.sina.cn
 trk-cdpetl.emdlz.com.cn
 trk-esa-ob-sgp-gs-trickcal.bilibiligame.net
@@ -20174,7 +20165,6 @@ www.yuanchengxiezuo.com
 www.yuyue008.cn
 www.z8o.cn
 www.zamplus.com
-www.ze5.com
 www.zhaohainan.cn
 www.zhidian3g.cn
 www.zhongmin.cn
@@ -20846,7 +20836,6 @@ youdao-hl.hl.cn
 youdaofanyi.hl.cn
 youdaotranslate.com.cn
 youday.cn
-youdm.cn
 youhm.cn
 youhuiguan.com
 youkewangluo.cn
