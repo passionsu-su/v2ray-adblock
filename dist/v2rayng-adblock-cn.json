@@ -283,6 +283,7 @@
       "domain:201ttkj.cn",
       "domain:2021.dxsbb.com",
       "domain:202608.urldance.com",
+      "domain:2026gouji02.oss-cn-hongkong.aliyuncs.com",
       "domain:202m.com",
       "domain:2052.flash2-http.qq.com",
       "domain:20wx.com",
@@ -11749,7 +11750,6 @@
       "domain:m.ik20nd.cn",
       "domain:m.inqra.cn",
       "domain:m.io019p.cn",
-      "domain:m.ios-binance.cn",
       "domain:m.iqiyipic.com",
       "domain:m.irs01.com",
       "domain:m.ishangtong.com",
@@ -20879,7 +20879,6 @@
       "domain:yrnv.cn",
       "domain:yrqwnc.cn",
       "domain:yrrsckr.cn",
-      "domain:yrtzmbp.cn",
       "domain:yrwap.cn",
       "domain:yrzyks.cn",
       "domain:ys-log-upload-os.hoyoverse.com",
@@ -21354,6 +21353,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21349 domains)"
+    "remarks": "AdBlock 国内 (21348 domains)"
   }
 ]

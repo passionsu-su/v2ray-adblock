@@ -278,6 +278,7 @@
 201ttkj.cn
 2021.dxsbb.com
 202608.urldance.com
+2026gouji02.oss-cn-hongkong.aliyuncs.com
 202m.com
 2052.flash2-http.qq.com
 20wx.com
@@ -11744,7 +11745,6 @@ m.ienkdago.cn
 m.ik20nd.cn
 m.inqra.cn
 m.io019p.cn
-m.ios-binance.cn
 m.iqiyipic.com
 m.irs01.com
 m.ishangtong.com
@@ -20874,7 +20874,6 @@ yretx.cn
 yrnv.cn
 yrqwnc.cn
 yrrsckr.cn
-yrtzmbp.cn
 yrwap.cn
 yrzyks.cn
 ys-log-upload-os.hoyoverse.com
