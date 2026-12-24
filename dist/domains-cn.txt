@@ -1785,6 +1785,7 @@ admin.panda.bns.17kxgame.com
 admin5.com
 admin6.com
 adminer.com
+admob.google.cn
 admob.xiaomi.com
 admon.cn
 admonitor.thepaper.cn
@@ -2054,6 +2055,7 @@ adshow.58.com
 adshow.it168.com
 adshownew.it168.com
 adshows.21cn.com
+adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 adsimg.s3.cn-northwest-1.amazonaws.com.cn
 adsl-pool.sx.cn
 adslot.uc.cn
@@ -2189,6 +2191,7 @@ adweb.ximalaya.com
 adwep.com
 adwetec.com
 adwo.com
+adwords.google.cn
 adx-ad.smart-tv.cn
 adx-ads.realmemobile.com
 adx-api.hupu.com
@@ -2728,6 +2731,7 @@ api-c.sobot.com
 api-cfg.52qumao.com
 api-cloudfalcon.hismarttv.com
 api-cn.cdo.heytapmobi.com
+api-collect.yunjuhe.cn
 api-data-collection.insta360.cn
 api-dynhost.hismarttv.com
 api-es.doglobal.net
@@ -3257,6 +3261,7 @@ as1.m.hao123.com
 as1.wenku.baidu.com
 asa2.cn
 asap.ad7.com
+asd123456-1511914515.cos.ap-shanghai.myqcloud.com
 asdkd.tutuapp.com
 asdyui16.cn
 ase.aidcgroup.net
@@ -4184,6 +4189,7 @@ c.51y5.net
 c.acgshenshicha.cn
 c.adbxb.cn
 c.admaster.com.cn
+c.adx.2345.com
 c.agrant.cn
 c.agrantsem.com
 c.alimama.com
@@ -5270,7 +5276,6 @@ countly.growatt.com
 countly.haimawan.com
 countly.jspp.com
 countly.mail.163.com
-countly.ulanzistudio.com
 countpage.sznews.com
 countpvn.light.fang.com
 countubn.light.soufun.com
@@ -13743,7 +13748,6 @@ p.qlogo.cn
 p.raidmedia.com.cn
 p.s.360.cn
 p.sdu8cvc.com
-p.sec.miui.com
 p.ssp.qq.com
 p.store.qq.com
 p.sug.so.com
@@ -13846,6 +13850,7 @@ pacaio.match.qq.com
 package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pad.zhywyl.cn
+paddlewaver.com
 pae.baidu.com
 paflibnq.mamiyue.com.cn
 page.acm.dzwww.com
@@ -14799,6 +14804,7 @@ qoxyo.cn
 qpb.sohu.com
 qpb0.sohu.com
 qpb1.sohu.com
+qpb1.sohu.com.cname209.yjs-cdn.com
 qpcvlbp.cn
 qpeq.cn
 qq.com.5q69n.cn
@@ -18543,6 +18549,7 @@ unagi.amazon.cn
 unby6r.oss-cn-beijing.aliyuncs.com
 unconf.mobad.ijinshan.com
 unet.quark.cn
+uniad.dcloud.net.cn
 unidesk.alicdn.com
 unidict.cn
 unified-exc.hismarttv.com
@@ -20009,6 +20016,7 @@ www.keyshot.cc
 www.kingdeecn.cn
 www.kqjtj.com
 www.ksapisrv.com
+www.kxsu.cn
 www.laomaotao.net
 www.lehaitv.com
 www.linezing.com
@@ -20068,6 +20076,7 @@ www.sobot.com
 www.soperson.com
 www.soua.com
 www.souid.com
+www.sxk9m8x.cn
 www.talk99.cn
 www.talkingdata.com
 www.tao123.com
@@ -20075,6 +20084,7 @@ www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
 www.touclick.com
+www.trackingio.com
 www.ttyyuuoo.com
 www.ujian.cc
 www.umeng.com
@@ -20086,6 +20096,7 @@ www.uyunad.com
 www.v61.com
 www.v66v66.com
 www.vegaschina.cn
+www.vmyv.cn
 www.voiceads.cn
 www.vole22.cn
 www.vyk.admaster.com.cn
@@ -20111,6 +20122,7 @@ www.xtcdbb.cn
 www.xtwjx.cn
 www.xxeden.com
 www.xxxfeng.com
+www.yhcu.cn
 www.yhd.com
 www.yiqifa.com
 www.ynbojie.com

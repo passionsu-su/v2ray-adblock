@@ -284,6 +284,7 @@
       "domain:ctv-ads.api.leiniao.com",
       "domain:customerevents.dradis.netflix.com",
       "domain:d.email.forbes.com",
+      "domain:d2c.aws.amazon.com",
       "domain:d7d3cf2e81d293050033-3dfc0615b0fd7b49143049256703bfce.ssl.cf1.rackcdn.com",
       "domain:data-detect.nie.easebar.com",
       "domain:data-lake-api.internet.apps.samsung.com",
@@ -470,6 +471,7 @@
       "domain:log.recommend.nicovideo.jp",
       "domain:log.rmp.rakuten.co.jp",
       "domain:log.shortbread.aws.dev",
+      "domain:log.shortbread.console.api.aws",
       "domain:log.strm.yandex.ru",
       "domain:log.tbs.qq.com",
       "domain:log.tpns.gz2.tencent.com",
@@ -570,6 +572,7 @@
       "domain:p.data.cctv.com",
       "domain:p.stats.zerobinary.net",
       "domain:p3-ad-sign.byteimg.com.queniusy.com",
+      "domain:pa.cdn.uis.awsstatic.com",
       "domain:papi.look.360.cn",
       "domain:pasta.esfile.duapps.com",
       "domain:pathfinder.analytics.komoot.net",
@@ -786,6 +789,7 @@
       "domain:tmsc.sg.endowus.com",
       "domain:tmz.vo.llnwd.net",
       "domain:tns.simba.taobao.com",
+      "domain:tools.shortbread.panorama.console.api.aws",
       "domain:toy.log.nexon.io",
       "domain:tp2p.kg.qq.com",
       "domain:tr.api.fanbyte.com",
@@ -920,6 +924,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (915 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (919 domains)"
   }
 ]
