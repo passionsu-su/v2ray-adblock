@@ -278,7 +278,6 @@
 201ttkj.cn
 2021.dxsbb.com
 202608.urldance.com
-2026gouji02.oss-cn-hongkong.aliyuncs.com
 202m.com
 2052.flash2-http.qq.com
 20wx.com
@@ -2327,7 +2326,6 @@ agn.aty.snmsohu.aisee.tv
 agn.aty.sohu.com
 agoo-report.m.taobao.com
 agoodm.m.taobao.com
-agora-mp4-publish.oss-cn-beijing.aliyuncs.com
 agrant.cn
 agrantsem.com
 agstat.html5.qq.com
@@ -8202,6 +8200,7 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
+goto1.72.chat
 gotoip55.com
 gotonav.com
 gou-sogou.com.cn
@@ -19951,6 +19950,7 @@ www.funshion.net.cn
 www.fwtd.cn
 www.gaoshouyou.com
 www.gentags.com
+www.gexq.cn
 www.gome.com.cn
 www.gouzhibao.cn
 www.govchengdu.cn
