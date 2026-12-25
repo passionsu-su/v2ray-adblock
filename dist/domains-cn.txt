@@ -1426,6 +1426,7 @@ ad.dedecms.com
 ad.dev.360.cn
 ad.didi-food.com
 ad.docer.wps.cn
+ad.doit.com.cn
 ad.dongdong.madserving.com
 ad.doubanio.com
 ad.duoduo.link
@@ -2255,6 +2256,7 @@ adx.v2w.mojichina.com
 adx.whongtec.com
 adx.xiaodutv.com
 adx.yayaad.com
+adx.yhcplatform.com
 adx.yiche.com
 adx.yixin.im
 adx.ys7.com
@@ -2441,6 +2443,7 @@ ali-ad.a.yximgs.com
 ali-p2p-v2.pull.yximgs.com
 ali-p2p.pull.yximgs.com
 ali-stats.jpush.cn
+ali-vg-track.algogear.com
 ali-web-player-tracker.biliapi.net
 ali2.a.yximgs.com
 aliapp.org
@@ -2461,6 +2464,7 @@ alipansou.com
 alipay.dajiadou6.com
 alipaylog.com
 aliqqjd.cn
+alisg-agg-track.algogear.com
 alisgp-sentry.d.xiaomi.net
 alissl.ucdl.pp.uc.cn
 alistatic.cn
@@ -2869,6 +2873,7 @@ api.gi.igexin.com
 api.globalphone.hismarttv.com
 api.growingio.com
 api.gzxiongwa.cn
+api.haobird.site
 api.hdtv.letv.com
 api.hfyhjg.cn
 api.higame.hismarttv.com
@@ -3138,7 +3143,6 @@ app.storage.yunvm.com
 app.tanwan.com
 app.uc.cn
 app.uu.cc
-app.wap-bianance.cn
 app.waps.cn
 app.wapx.cn
 app.wpsmail.net
@@ -4393,6 +4397,7 @@ cbs.wondershare.com
 cbvjddh.23txt.com
 cby521.cn
 cc-35g-pg03u5i-9gh-1324992141.cos.ap-bangkok.myqcloud.com
+cc-binance.hl.cn
 cc-feishu.com.cn
 cc-googie.com.cn
 cc-google.com.cn
@@ -6676,6 +6681,7 @@ e9emh.cn
 eagb.cn
 eagle-tex.cn
 eagleasp.adsame.com
+eaglex-ads-api.iredwhale.com
 eagllwin.com
 eap.big5.enorth.com.cn
 eap.enorth.com.cn
@@ -7500,6 +7506,7 @@ fjshxzyyxgs.cn
 fjsytjs.cn
 fjtroip.cn
 fjzimaoqu.cn
+fk-track.algogear.com
 fkikij.cn
 fl.reg.163.com
 flare.bokecc.com
@@ -7884,6 +7891,7 @@ gccode.gongchang.com
 gcd.mmstat.com
 gclick.cn
 gcm.ksmobile.com
+gcpnl-track.algogear.com
 gcs1.cn
 gd-stats.jpush.cn
 gd.cnhange.cn
@@ -8205,7 +8213,6 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
-goto1.72.chat
 gotoip55.com
 gotonav.com
 gou-sogou.com.cn
@@ -8541,6 +8548,7 @@ hao123.xywy.com
 hao123union.baidu.com
 hao222.com
 hao61.net
+haobird.site
 haodongkeji.cn
 haoduoyi1688.cn
 haohuisheng555.cn
@@ -10122,6 +10130,7 @@ jrltdiu.cn
 jrs-huya.hl.cn
 js-1.pchome.net
 js-ad.a.yximgs.com
+js-binance.cn
 js.139y.com
 js.23yy.com
 js.263y.com
@@ -10683,6 +10692,7 @@ ladymetro.com
 lafontainedessenterue.cn
 lai-1451610695.cos.ap-guangzhou.myqcloud.com
 lanhouhou.cn
+lanmiaoai.cn
 lansha.tv
 laomaotao.com
 laomaotao.net
@@ -11730,6 +11740,7 @@ m.j06kc.cn
 m.j5s9b.cn
 m.jdhq188.cn
 m.jg59q.cn
+m.js-binance.cn
 m.juhuasuanguanwang.cn
 m.jyhwt.cn
 m.jyvlpg.cn
@@ -12608,6 +12619,7 @@ mobaders.oss-cn-beijing.aliyuncs.com
 mobads-logs.baidu.cn
 mobads-logs.baidu.com
 mobads-logs.bcebos.com
+mobads-logs.e.shifen.com
 mobads-pre-config.cdn.bcebos.com
 mobads.baidu.cn
 mobads.baidu.com
@@ -12643,7 +12655,6 @@ mobvoi-analytics-transfer.mobvoi.com
 mobwin.app.qq.com
 mobwsa.ximalaya.com
 mocast.ra.icast.cn
-modeel-dpuxqwbcglha.edgeone.app
 module.youku.com
 moka.inte.sogoucdn.com
 momsg.wps.cn
@@ -13558,6 +13569,7 @@ open.talk.igexin.com
 open.xueqiu.com
 open8.cn
 openadapi.fancydsp.com
+openai-ads.tec-do.cn
 openai.wf
 openapi-news.meizu.com
 openapi.guanjia.qq.com
@@ -13930,7 +13942,6 @@ pay.sboot.cn
 pay.youzu.com
 payment.yodo1api.com
 paypay-card.gjqrczf.cn
-paypay-card.xbygjtd.cn
 payrisk-tmx.didiglobal.com
 pb.bi.gitv.tv
 pb.hd.sohu.com
@@ -14561,7 +14572,6 @@ pvkc.cn
 pvlog.hd.baofeng.com
 pvlog.moviebox.baofeng.net
 pvm.zol.com.cn
-pvmqyu.cn
 pvmsite.zol.com.cn
 pvnapp.zol.com.cn
 pvnwap.zol.com.cn
@@ -15084,7 +15094,6 @@ render-web.11222.cn
 renwoxingcap.cn
 renzhen8.cn
 reply.lomark.cn
-repo.huaweicloud.com
 report-stats.ad.jiguang.cn
 report-uri.baidu.com
 report.adview.cn
@@ -17972,9 +17981,11 @@ track.pingstart.com
 track.pinxiaobao.cn
 track.ra.icast.cn
 track.readdsp.com
+track.ricefruit.cn
 track.sgdmobile.com
 track.sohu.com
 track.sohu.com.dsa.dnsv1.com.cn
+track.spin-view.com
 track.tom.com
 track.tomwx.net
 track.toutiao.com
@@ -19109,6 +19120,7 @@ vfnq.cn
 vfs.admaster.com.cn
 vfsb.cn
 vftq.cn
+vg-track.algogear.com
 vg.aty.sohu.com
 vgbp.mzran.com.cn
 vgfj.cn
@@ -19423,6 +19435,7 @@ wap.2f.com
 wap.casee.cn
 wap.cmgame.com
 wap.game.xiaomi.com
+wap.js-binance.cn
 wap.koudaitong.com
 wap.mpush.qq.com
 wap.tanwan.com
@@ -20368,6 +20381,7 @@ xingchenjia.com
 xinge3344.cccpan.com
 xinge3344.ys168.com
 xingmengxia.cn
+xingpingmaoyi.cn
 xingshenfang.cn
 xingsky.cn
 xingtaiju.cn
@@ -20791,6 +20805,7 @@ yoda.kwd.inkuai.com
 yodo1.com
 yofprpv.cn
 yoig.cn
+yomob.com
 yomob.com.cn
 yong.chazidian.com
 yooli.com
