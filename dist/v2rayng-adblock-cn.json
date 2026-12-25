@@ -8932,13 +8932,10 @@
       "domain:huabian.com",
       "domain:huafangzhou.com",
       "domain:huanbao110.com.cn",
-      "domain:huangguo-ai1.cn",
-      "domain:huangguo-go2.cn",
       "domain:huangguo-go9.cn",
       "domain:huangguo-hub7.cn",
       "domain:huangguo-max10.cn",
       "domain:huangguo-play1.cn",
-      "domain:huangguo-plus8.cn",
       "domain:huangguo-tv7.cn",
       "domain:huangji1.cn",
       "domain:huangye.miui.com",
@@ -15099,6 +15096,7 @@
       "domain:renwoxingcap.cn",
       "domain:renzhen8.cn",
       "domain:reply.lomark.cn",
+      "domain:repo.huaweicloud.com",
       "domain:report-stats.ad.jiguang.cn",
       "domain:report-uri.baidu.com",
       "domain:report.adview.cn",
@@ -21331,6 +21329,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21326 domains)"
+    "remarks": "AdBlock 国内 (21324 domains)"
   }
 ]

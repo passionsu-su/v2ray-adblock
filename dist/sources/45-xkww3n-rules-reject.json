@@ -20,6 +20,9 @@
       "domain:ad-bls-tracking.lemino.docomo.ne.jp",
       "domain:ad-ettoday.cdn.hinet.net",
       "domain:ad-evods.tianya.tv",
+      "domain:ad-host-backup-america.oss-us-west-1.aliyuncs.com",
+      "domain:ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com",
+      "domain:ad-host-backup-europe.oss-eu-central-1.aliyuncs.com",
       "domain:ad.api.3g.youku.com",
       "domain:ad.api.yyapi.net",
       "domain:ad.bench.utorrent.com",
@@ -924,6 +927,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (919 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (922 domains)"
   }
 ]

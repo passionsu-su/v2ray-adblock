@@ -8927,13 +8927,10 @@ hu.xbhy.com
 huabian.com
 huafangzhou.com
 huanbao110.com.cn
-huangguo-ai1.cn
-huangguo-go2.cn
 huangguo-go9.cn
 huangguo-hub7.cn
 huangguo-max10.cn
 huangguo-play1.cn
-huangguo-plus8.cn
 huangguo-tv7.cn
 huangji1.cn
 huangye.miui.com
@@ -15094,6 +15091,7 @@ render-web.11222.cn
 renwoxingcap.cn
 renzhen8.cn
 reply.lomark.cn
+repo.huaweicloud.com
 report-stats.ad.jiguang.cn
 report-uri.baidu.com
 report.adview.cn
