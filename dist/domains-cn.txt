@@ -3061,7 +3061,6 @@ apm-native.redbascket.com
 apm-native.xiaohongshu.com
 apm-ru.yun.hihonor.com
 apm-rum.inf.miui.com
-apm-sg.thefrodo.com
 apm-sg.yun.hihonor.com
 apm-track.xiaohongshu.com
 apm.gotokeep.com
@@ -3325,6 +3324,7 @@ assets.ps.easou.com
 assigned.cn
 assoc-amazon.cn
 assp.sohu.com
+assssqqqs222222233.tos-cn-beijing.volces.com
 astat-bugly-tgw4l.mig.tencent-cloud.net
 astat.bugly.qcloud.com
 astat.bugly.qq.com
@@ -3861,6 +3861,7 @@ binance-dns.com.cn
 binance-dv.hl.cn
 binance-kp.hl.cn
 binance-qy.hl.cn
+binance-zhweb.com.cn
 binancegs.hl.cn
 binancelv.hl.cn
 binancepk.hl.cn
@@ -5057,6 +5058,7 @@ cnzz.mmstat.com
 cnzz.net
 co-album-api.vivoglobal.com
 co-api-stsdk.vivoglobal.com
+co-code.cn
 co-cota.vivoglobal.com
 co-domaincfg.vivoglobal.com
 co-monitor-stsdk.vivoglobal.com
@@ -7421,6 +7423,7 @@ feishu-gw.com.cn
 feishu-pc.cn
 feishu-wbe.com.cn
 feishu-web.com.cn
+feishu01.tos-cn-beijing.volces.com
 feishuapps.com.cn
 feishuweb.com.cn
 feisia1.cn
@@ -8795,9 +8798,11 @@ holor0701.cn
 holor0804.cn
 holor857.cn
 home.edm.globalsources.com
+home.homezh-binance.com.cn
 home.jatxh.cn
 home.moboage.com
 home.youzu.com
+homezh-binance.com.cn
 hondajd.cn
 honeycomb.wps.cn
 honeycomb.wpscdn.cn
@@ -8927,11 +8932,6 @@ hu.xbhy.com
 huabian.com
 huafangzhou.com
 huanbao110.com.cn
-huangguo-go9.cn
-huangguo-hub7.cn
-huangguo-max10.cn
-huangguo-play1.cn
-huangguo-tv7.cn
 huangji1.cn
 huangye.miui.com
 huanqiucaijing.cn
@@ -10689,7 +10689,6 @@ ladymetro.com
 lafontainedessenterue.cn
 lai-1451610695.cos.ap-guangzhou.myqcloud.com
 lanhouhou.cn
-lanmiaoai.cn
 lansha.tv
 laomaotao.com
 laomaotao.net
@@ -10918,7 +10917,6 @@ lives1.ksapisrv.com
 lives2.ksapisrv.com
 livetech.shopee.co.id.cdn20.com
 livetech.shopee.co.id.txlivecdn.com
-livetech.shopee.co.th.cdn20.com
 livetech.shopee.co.th.tlivecdn.com
 livetech.shopee.co.th.txlivecdn.com
 livetech.shopee.com.br.cdn20.com

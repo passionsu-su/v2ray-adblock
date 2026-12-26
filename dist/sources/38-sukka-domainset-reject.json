@@ -519,7 +519,6 @@
       "domain:ggx02.miguvideo.com",
       "domain:ggx03.miguvideo.com",
       "domain:ggx10.miguvideo.com",
-      "domain:gif.7mmtv.sx",
       "domain:goblin.hupu.com",
       "domain:gorgon.youdao.com",
       "domain:gpm.samsungqbe.com",
@@ -1149,6 +1148,6 @@
       "domain:zuimeitianqi.inveno.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - Sukka domainset reject (1144 domains)"
+    "remarks": "AdBlock - Sukka domainset reject (1143 domains)"
   }
 ]
