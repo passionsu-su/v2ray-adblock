@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-26T17:50:07.531209+00:00",
+  "ads_domains": 459949,
+  "ads_cn_domains": 14604,
+  "ads_global_domains": 445345,
+  "sources": [
+    {
+      "tag": "217heidai",
+      "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt",
+      "status": "error",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "tag": "anti-ad",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt",
+      "status": "ok",
+      "domains": 104793
+    },
+    {
+      "tag": "adguard-dns",
+      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "status": "ok",
+      "domains": 208266
+    },
+    {
+      "tag": "adguard-chinese",
+      "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
+      "status": "ok",
+      "domains": 5663
+    },
+    {
+      "tag": "adguard-base",
+      "url": "https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt",
+      "status": "ok",
+      "domains": 14516
+    },
+    {
+      "tag": "blackmatrix7",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt",
+      "status": "ok",
+      "domains": 290184
+    },
+    {
+      "tag": "hagezi",
+      "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
+      "status": "ok",
+      "domains": 241440
+    }
+  ]
+}
