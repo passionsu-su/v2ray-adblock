@@ -2299,6 +2299,7 @@ afdconf.baidu.com
 affiliate.tantanapp.com
 affinitychina.cn
 afj.cc
+afkfolvy.cn
 aflink.com
 afm.pipi.cn
 afno.cn
@@ -3797,6 +3798,7 @@ beizi.biz
 bekd.cn
 bench.uc.cn
 bengbeng.com
+bengchivv.cn
 benniuluntai.cn
 bes-mtj.baidu.com
 besc.baidustatic.com
@@ -4313,6 +4315,7 @@ c2-binance.com.cn
 c2.gdt.qq.com
 c2.l.qq.com
 c3-bgp.pandora.xiaomi.com
+c3.gdt.qq.com
 c3.gostats.cn
 c3.moogos.com
 c3mini.pandora.xiaomi.com
@@ -6391,7 +6394,6 @@ duiba.com.cn
 duiwai.baidu.com
 dumeia.cn
 dun.mi.com
-duocpa2.cn
 duologinsupersdk.ewan.cn
 duomai.com
 duomeng.cn
@@ -15089,7 +15091,6 @@ render-web.11222.cn
 renwoxingcap.cn
 renzhen8.cn
 reply.lomark.cn
-repo.huaweicloud.com
 report-stats.ad.jiguang.cn
 report-uri.baidu.com
 report.adview.cn
@@ -15880,6 +15881,7 @@ sdgdtz.cn
 sdgreg.cn
 sdhuawen.cn
 sdk-ab-config.qquanquan.com
+sdk-adx.shanghailingye.cn
 sdk-cache.video.ptqy.gitv.tv
 sdk-config.tanx.com
 sdk-log-inter.youdao.com
@@ -15960,6 +15962,7 @@ sdkconfig.play.cp81.ott.cibntv.net
 sdkconfig.rus.xiaomi.com
 sdkconfig.video.qq.com
 sdkconfig.xiaomi.com
+sdkg.fancyapi.com
 sdkinit.taobao.com
 sdklog.cmgame.com
 sdklog.uu.cc
@@ -16194,6 +16197,7 @@ sf3-pitaya-tos.pstatp.com
 sf3-ttcdn-tos.pstatp.com
 sf6-be-pack.pglstatp-toutiao.com
 sf6-fe-pack.pglstatp-toutiao.com
+sf6-fe-tos.pglstatp-toutiao.com
 sfaf-api1.ksapisrv.com
 sfaf.ksapisrv.com
 sfaf1.ksapisrv.com
@@ -16953,6 +16957,7 @@ static.danmu.baofeng.com
 static.dianru.com
 static.diditaxi.com.cn
 static.duoshuo.com
+static.fancyapi.com
 static.fengkongcloud.com
 static.flv.uuzuonline.com
 static.fraudmetrix.cn
@@ -16999,7 +17004,6 @@ static.wooboo.com.cn
 static.youdm.cn
 static.youmi.net
 static.youzu.com
-static.zongheng.com
 static01.baomihua.com
 static1.baifendian.com
 static1.searchbox.baidu.com
@@ -17740,6 +17744,7 @@ tls.dxsvr.com
 tlsgq.cn
 tltyygb.cn
 tm.hl.cn
+tm.sigmob.cn
 tmea116.oss-cn-beijing.aliyuncs.com
 tmead.y.qq.com
 tmeadbak.y.qq.com
@@ -18137,6 +18142,7 @@ tsdk.vivo.com.cn
 tsearch.snssdk.com
 tsgyg.cn
 tsis.jpush.cn
+tstatic.66mobi.com
 tsuh.cn
 tt-wps.com.cn
 tt.agrantsem.com
@@ -18580,6 +18586,7 @@ union.dangdang.com
 union.dbba.cn
 union.discuz.qq.com
 union.duizhuang.com
+union.eff.qq.com
 union.gdtimg.com
 union.ijinshan.com
 union.jd.com
@@ -18949,6 +18956,7 @@ v3.img.360kuai.com
 v3.toolbar.soso.com
 v3iy0h.cn
 v3m.youzu.com
+v3mi.gdt.qq.com
 v4-ad.adukwai.com
 v4-lm.adukwai.com
 v4-tube.adukwai.com
@@ -19955,6 +19963,7 @@ www.ejynyf.cn
 www.emar.com.cn
 www.emarbox.com
 www.estrongs.com
+www.exwz.cn
 www.fanqianbb.com
 www.fastcache.com.cn
 www.fccxgjg.com
@@ -20085,7 +20094,6 @@ www.sobot.com
 www.soperson.com
 www.soua.com
 www.souid.com
-www.sxk9m8x.cn
 www.talk99.cn
 www.talkingdata.com
 www.tao123.com
@@ -20131,7 +20139,6 @@ www.xtcdbb.cn
 www.xtwjx.cn
 www.xxeden.com
 www.xxxfeng.com
-www.yhcu.cn
 www.yhd.com
 www.yiqifa.com
 www.ynbojie.com
