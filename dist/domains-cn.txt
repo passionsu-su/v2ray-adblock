@@ -1246,7 +1246,6 @@ access.open.uc.cn
 access.pangolin-sdk-toutiao-b.com
 access.toggle.qq.com
 accio.ai
-accoun.zifgnp.cn
 accscdn.m.taobao.com
 accwww9.53kf.com
 acfun-log-sdk.ksapisrv.com
@@ -3863,7 +3862,6 @@ binance-dns.com.cn
 binance-dv.hl.cn
 binance-kp.hl.cn
 binance-qy.hl.cn
-binance-zhweb.com.cn
 binancegs.hl.cn
 binancelv.hl.cn
 binancepk.hl.cn
@@ -4156,6 +4154,7 @@ bxmo.cn
 bxsnews.com
 bxtag.com
 bxwccii.cn
+by-binance.cn
 by.dm5.com
 by.dyq.cn
 by.mbai.cn
@@ -5061,7 +5060,6 @@ cnzz.mmstat.com
 cnzz.net
 co-album-api.vivoglobal.com
 co-api-stsdk.vivoglobal.com
-co-code.cn
 co-cota.vivoglobal.com
 co-domaincfg.vivoglobal.com
 co-monitor-stsdk.vivoglobal.com
@@ -10016,7 +10014,6 @@ jinhonghao.cn
 jinlanqiangyi.cn
 jinnf.cn
 jinrungroup.cn
-jinshan-wps.com.cn
 jinshanduba.org.cn
 jinshasi.cn
 jinshi123.oss-cn-beijing.aliyuncs.com
@@ -11619,6 +11616,7 @@ m.blfyquz.cn
 m.bogubogu.cn
 m.bs641.cn
 m.bugly.qq.com
+m.by-binance.cn
 m.by29s.cn
 m.cdfdfq.cn
 m.cdntlz.cn
@@ -12467,8 +12465,6 @@ mitsukiai-sentry.moondroplab.tech
 mitv.tracking.intl.miui.com
 mitv.tracking.miui.com
 miui-fxcse.avlyun.com
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.security.xiaomi.com
 miuilog.update.avlyun.com
 mivideo.g.mi.com
@@ -13938,6 +13934,7 @@ pay.mobile.sina.cn
 pay.sboot.cn
 pay.youzu.com
 payment.yodo1api.com
+paypalbusterguanwangrukou.com.cn
 paypay-card.gjqrczf.cn
 payrisk-tmx.didiglobal.com
 pb.bi.gitv.tv
@@ -14419,7 +14416,6 @@ protonap.com.cn
 protondm.com.cn
 protoned.com.cn
 protonin.com.cn
-protontuvpn.com.cn
 protonv.com.cn
 protostats.bigo.sg
 proxy-mob-cld.alicdn.com
@@ -16642,7 +16638,6 @@ soufy.cn
 sougou-browser.com.cn
 sougou-browsre-qq.hl.cn
 sougou-browsre.hl.cn
-sougou-shu.com.cn
 sougou-shurufa.hl.cn
 sougoubrowsre.hl.cn
 sougoubrowsre1.hl.cn
@@ -17004,6 +16999,7 @@ static.wooboo.com.cn
 static.youdm.cn
 static.youmi.net
 static.youzu.com
+static.zongheng.com
 static01.baomihua.com
 static1.baifendian.com
 static1.searchbox.baidu.com
@@ -17126,6 +17122,7 @@ stream.shuzilm.cn
 stream.snssdk.com
 strip.alicdn.com
 strip.taobaocdn.com
+strong-whatsapp.hk.cn
 stsdk.vivo.com.cn
 stsdk.vivoglobal.com
 studylabs.cn
@@ -17651,6 +17648,7 @@ tianshu.gtimg.cn
 tiantiansoft.com
 tiaosa.cn
 tiaoweiyou.cn
+ticket.sim.bysb.net
 tidy.intel.cn
 tiexing.com
 tikz.cn
@@ -19436,6 +19434,7 @@ wanyi.pw
 wanyol.obs.cn-north-1.myhuaweicloud.com
 wap-dl-v6.shouji.sogou.com
 wap.2f.com
+wap.by-binance.cn
 wap.casee.cn
 wap.cmgame.com
 wap.game.xiaomi.com
