@@ -723,7 +723,6 @@
       "domain:75ww.com",
       "domain:7631.com",
       "domain:7676.com",
-      "domain:76768hwj.cn",
       "domain:767drv.cn",
       "domain:77417.cn",
       "domain:7766.org",
@@ -1946,6 +1945,7 @@
       "domain:ads.realmemobile.com",
       "domain:ads.service.kugou.com",
       "domain:ads.sina.com",
+      "domain:ads.sinaimg.cn",
       "domain:ads.skktec.com",
       "domain:ads.sohu.com",
       "domain:ads.static.madserving.com",
@@ -7242,7 +7242,6 @@
       "domain:experiment.appadhoc.com",
       "domain:express-org.com.cn",
       "domain:expressevpn.com.cn",
-      "domain:expresvpn.com.cn",
       "domain:expzqk.cn",
       "domain:ext.baidu.com",
       "domain:extlog.snssdk.com",
@@ -9810,6 +9809,7 @@
       "domain:iubs-idea-1258344701.cos-website.ap-tianjin-dev.myqcloud.com",
       "domain:iutq.cn",
       "domain:iuvssgh.cn",
+      "domain:iv-datatracker.spx.shopee.cn",
       "domain:ivhv.cn",
       "domain:ivqtrjt.cn",
       "domain:ivvn.cn",
@@ -17867,6 +17867,7 @@
       "domain:toruk.tanx.com",
       "domain:tos.pstatp.com",
       "domain:total.xinmin.cn",
+      "domain:toto1.oss-cn-hongkong.aliyuncs.com",
       "domain:touch-moblie.com",
       "domain:touchxd.com",
       "domain:touclick.com",
@@ -17881,6 +17882,7 @@
       "domain:toutiaopage.com",
       "domain:tovbus.cn",
       "domain:tovppl.cn",
+      "domain:tp-prod-sdk-analytics-1366040349.cos.ap-jakarta.myqcloud.com",
       "domain:tp.domyjourney.cn",
       "domain:tp2p.kg.qq.com",
       "domain:tp4sul.jwzd.com.cn",
@@ -19979,7 +19981,6 @@
       "domain:www.fwtd.cn",
       "domain:www.gaoshouyou.com",
       "domain:www.gentags.com",
-      "domain:www.gexq.cn",
       "domain:www.gome.com.cn",
       "domain:www.gouzhibao.cn",
       "domain:www.govchengdu.cn",
@@ -21333,6 +21334,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21328 domains)"
+    "remarks": "AdBlock 国内 (21329 domains)"
   }
 ]

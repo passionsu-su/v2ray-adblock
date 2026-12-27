@@ -718,7 +718,6 @@
 75ww.com
 7631.com
 7676.com
-76768hwj.cn
 767drv.cn
 77417.cn
 7766.org
@@ -1941,6 +1940,7 @@ ads.reader.yueyouxs.com
 ads.realmemobile.com
 ads.service.kugou.com
 ads.sina.com
+ads.sinaimg.cn
 ads.skktec.com
 ads.sohu.com
 ads.static.madserving.com
@@ -7237,7 +7237,6 @@ expendablekmrcdnretry.kugou.com
 experiment.appadhoc.com
 express-org.com.cn
 expressevpn.com.cn
-expresvpn.com.cn
 expzqk.cn
 ext.baidu.com
 extlog.snssdk.com
@@ -9805,6 +9804,7 @@ iu.juzi.cn
 iubs-idea-1258344701.cos-website.ap-tianjin-dev.myqcloud.com
 iutq.cn
 iuvssgh.cn
+iv-datatracker.spx.shopee.cn
 ivhv.cn
 ivqtrjt.cn
 ivvn.cn
@@ -17862,6 +17862,7 @@ toruk.gds.tanx.com
 toruk.tanx.com
 tos.pstatp.com
 total.xinmin.cn
+toto1.oss-cn-hongkong.aliyuncs.com
 touch-moblie.com
 touchxd.com
 touclick.com
@@ -17876,6 +17877,7 @@ toutiao.xn--fiqs8s
 toutiaopage.com
 tovbus.cn
 tovppl.cn
+tp-prod-sdk-analytics-1366040349.cos.ap-jakarta.myqcloud.com
 tp.domyjourney.cn
 tp2p.kg.qq.com
 tp4sul.jwzd.com.cn
@@ -19974,7 +19976,6 @@ www.funshion.net.cn
 www.fwtd.cn
 www.gaoshouyou.com
 www.gentags.com
-www.gexq.cn
 www.gome.com.cn
 www.gouzhibao.cn
 www.govchengdu.cn
