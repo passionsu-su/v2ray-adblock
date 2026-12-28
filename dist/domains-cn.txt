@@ -304,6 +304,7 @@
 23kmm.com
 23l1b.cn
 23txt.com
+2431.vainews.cn
 2481e.com
 24klm.cn
 2529.com
@@ -1696,6 +1697,7 @@ adgeo.163.com
 adgeo.corp.163.com
 adget.cn
 adgomob.com
+adgw.alipay.com
 adh5.vivo.com.cn
 adhdsb.cn
 adhome.1fangchan.com
@@ -2412,6 +2414,7 @@ aiwanma99.com
 aiwei365.net
 aixintou.com.cn
 aixuntupian.oss-cn-hongkong.aliyuncs.com
+aiyangquans8.cn
 aizhan.com
 aizhantj.com
 aizhigu.com.cn
@@ -2501,9 +2504,12 @@ am.zdnet.com.cn
 ama.adwo.com
 amae.zjcapital.cn
 amap-aos-info-nogw.amap.com
+amdc-sibling-tb.alipay.com.cn
 amdc-sibling.alipay.com.cn
+amdc-tb.alipay.com.cn
 amdc-thirdparty.alipay.com
 amdc.alipay.com
+amdc.alipay.com.cn
 amdc.m.taobao.com
 amdc.m.youku.com
 amdcopen.m.taobao.com
@@ -2679,6 +2685,7 @@ aoooccc.lizhuizhui.cn
 aoqinglv.cn
 aorlpi.cn
 aovk.cn
+ap-dw-collect.ksord.com
 ap.adups.com
 ap.dongdianqiu.com
 ap.dongqiudi.com
@@ -2694,6 +2701,7 @@ apd-vodp2preport.teg.tencent-cloud.net
 apdfmhp.cn
 apf-wps.com.cn
 apfobmfr.cn
+api-1.data.meitu.com
 api-4know-em.hismarttv.com
 api-4know-eu.hismarttv.com
 api-access.pangolin-sdk-toutiao-b.com
@@ -2976,6 +2984,7 @@ api.xiaohuxi.cn
 api.xk.miui.com
 api.xmpush.global.xiaomi.com
 api.xmpush.xiaomi.com
+api.xn--zw0autp42d.cn
 api.yfanads.com
 api.yidaomobi.com
 api.youngle.site
@@ -3370,6 +3379,7 @@ atpm.cn
 atrace.chelaile.net.cn
 att.stargame.com
 attach.66rpg.com
+attr-asia.vivoglobal.com
 attr.union.ucweb.com
 attribuly.com
 aty.cp45.ott.cibntv.net
@@ -3618,6 +3628,7 @@ bckrono.cn
 bcqnbge.cn
 bcs.91.com
 bcuh.tinwong.cn
+bd-a-1.appmobile.cn
 bd-adaptive.pull.yximgs.com
 bd-china-1.appmobile.cn
 bd-js.baixing.net
@@ -5684,6 +5695,7 @@ data.ajo-dev.srv.smart.com
 data.ajo-stage.notifications.future.smart.com
 data.ajo-stage.srv.smart.com
 data.bilibili.com
+data.biliintl.com
 data.chsmarttv.com
 data.danmu.baofeng.com
 data.dbankcloud.cn
@@ -7155,6 +7167,7 @@ event-log-api-data-platform-data-lake-prod.gryphline.com
 event-log-api-ipv6.gryphline.com
 event-tracking-project.log-global.aliyuncs.com.w.cdngslb.com
 event.allnews.uodoo.com
+event.anycubic.com
 event.csdn.net
 event.dashisx.com
 event.ksosoft.com
@@ -7783,6 +7796,7 @@ galaxy.sogoucdn.com
 galileotelemetry.tencent.com
 gallery.cdn.pandora.xiaomi.com
 gallery.pandora.xiaomi.com
+game-attribute.biligame.com
 game-motivatead.aiclk.com
 game-res.meizu.com
 game.51yund.com
@@ -8215,6 +8229,7 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
+goto1.72.chat
 gotoip55.com
 gotonav.com
 gou-sogou.com.cn
@@ -8507,6 +8522,7 @@ h5.hpplay.com.cn
 h5.jiumaster.com
 h5.midonglab.com
 h5.mse.360.cn
+h5.oa-binance.cn
 h5.showapp.xunlei.com
 h5.tv.mi.com
 h5.vivo.com.cn
@@ -8797,11 +8813,9 @@ holor0701.cn
 holor0804.cn
 holor857.cn
 home.edm.globalsources.com
-home.homezh-binance.com.cn
 home.jatxh.cn
 home.moboage.com
 home.youzu.com
-homezh-binance.com.cn
 hondajd.cn
 honeycomb.wps.cn
 honeycomb.wpscdn.cn
@@ -8830,6 +8844,7 @@ hpd.baidu.cn
 hpd.baidu.com
 hpg786n.cn
 hpiekt.cn
+hpmweb.alipay.com
 hpplay.cdn.cibn.cc
 hpplay.cn
 hpplay.com.cn
@@ -8882,6 +8897,7 @@ httpdns-sdk.n.netease.com
 httpdns-v6.gslb.yy.com
 httpdns.alicdn.com
 httpdns.aliyuncs.com
+httpdns.apilocate.amap.com
 httpdns.baidu.com
 httpdns.baidubce.com
 httpdns.bcelive.com
@@ -9388,6 +9404,7 @@ imall.cntv.cn
 imanchu.cn
 imazingchina.com
 imc.l.qq.com
+imdap-sea.alipay.com
 imdns.hpplay.cn
 ime-ad-reporter.badambiz.com
 imedia.bokecc.com
@@ -9546,6 +9563,7 @@ imp.zdnet.com.cn
 imp.zol.com.cn
 impdsp.meituan.com
 import.globalsources.com
+impression.biligame.com
 impression.gridsumdissector.com
 improving.wuzhuiso.com
 impservice-test.dictapp.youdao.com
@@ -10126,7 +10144,6 @@ jrltdiu.cn
 jrs-huya.hl.cn
 js-1.pchome.net
 js-ad.a.yximgs.com
-js-binance.cn
 js.139y.com
 js.23yy.com
 js.263y.com
@@ -10204,6 +10221,7 @@ jsjs.jbzj.com
 jskang.cn
 jsm.39yst.com
 jsm.9939.com
+jsm.godloveme.cn
 jsmedia.adsame.com
 jsmxkj.com
 jsnp.golden1.sogou.com
@@ -10891,6 +10909,7 @@ liuyimin5.cn
 liuyuhuaa.cn
 live-api.immomo.com
 live-ifs.tanx.com
+live-player-log-service.bytedance.com
 live-redpackrain.ksapisrv.com
 live.126.net
 live.ksapisrv.com
@@ -11735,7 +11754,6 @@ m.j06kc.cn
 m.j5s9b.cn
 m.jdhq188.cn
 m.jg59q.cn
-m.js-binance.cn
 m.juhuasuanguanwang.cn
 m.jyhwt.cn
 m.jyvlpg.cn
@@ -11803,6 +11821,7 @@ m.nydjsm.cn
 m.o4hpc.cn
 m.o5vm6c.cn
 m.o89ia.cn
+m.oa-binance.cn
 m.oikqfwv.cn
 m.omztf.cn
 m.pc6.com
@@ -12188,6 +12207,7 @@ mcsafebox.com
 mcupdate.gstarcad.com
 md.tvzhe.com
 mdap.alipaylog.com
+mdap.mpaas.cn-hangzhou.aliyuncs.com
 mdc.meitustat.com
 mdevstat.qqlive.qq.com
 mdfull.com
@@ -13201,6 +13221,7 @@ nlmrjnew.oss-cn-shanghai.aliyuncs.com
 nlog.baidu.com
 nlog.droid4x.cn
 nls-kix.ksapisrv.com
+nls-log-gather.aliyuncs.com
 nlyuuy.cn
 nlzyp.cn
 nmgyllh.cn
@@ -13336,6 +13357,7 @@ o6uea.cn
 o7h.net
 o7xs6runw.bkt.clouddn.com
 o8.aus.cc
+oa-binance.cn
 oa-panther.data.aliyun.com
 oa.hl.cn
 oaclrst.cn
@@ -13574,6 +13596,7 @@ openclaw-zh.hl.cn
 openclawai.org.cn
 openclawbot.org.cn
 opencloud.wostore.cn
+opendc.alipay.com
 openedv.com
 openinstall.com
 openinstall.io
@@ -14250,6 +14273,7 @@ playstats.v.duowan.com
 plbslog.umeng.com
 pldsd.cn
 pleasecloud.oss-ap-southeast-7.aliyuncs.com
+pleasephone.oss-ap-northeast-1.aliyuncs.com
 ploy.baofeng.net
 plt.data.pplive.com
 plugin-check.egret.com
@@ -15431,6 +15455,7 @@ rz261.cn
 rzflhxn.cn
 rznscya.cn
 rzsgxmm.cn
+s-adashx.ut.taobao.com
 s-adashx.ut.uc.cn
 s-adashx.ut.youku.com
 s-ak.api.xiaoying.co
@@ -16744,6 +16769,7 @@ ssp.dmpdsp.com
 ssp.dzh.com.cn
 ssp.icast.cn
 ssp.indexmob.com
+ssp.iytcdn.com
 ssp.kdnet.net
 ssp.kss.ksyun.com
 ssp.kssws.ks-cdn.com
@@ -17080,6 +17106,7 @@ stdown.dinju.com
 stdst.cn
 stdz.ksapisrv.com
 stdznew.ksapisrv.com
+steam.gamesir-cdn.com
 steamcommunity.cn
 steamgift.site
 steamproxy.net
@@ -17648,7 +17675,6 @@ tianshu.gtimg.cn
 tiantiansoft.com
 tiaosa.cn
 tiaoweiyou.cn
-ticket.sim.bysb.net
 tidy.intel.cn
 tiexing.com
 tikz.cn
@@ -18073,6 +18099,7 @@ tracking.mkt.didiglobal.com
 tracking.nesox.com
 tracking.rus.miui.com
 tracking.shopee.cn
+tracking.ssab.cn
 tracking.t.mercedes-benz.com.cn
 tracking.tdk.cn
 tracking.tdk.com.cn
@@ -19440,7 +19467,6 @@ wap.by-binance.cn
 wap.casee.cn
 wap.cmgame.com
 wap.game.xiaomi.com
-wap.js-binance.cn
 wap.koudaitong.com
 wap.mpush.qq.com
 wap.tanwan.com

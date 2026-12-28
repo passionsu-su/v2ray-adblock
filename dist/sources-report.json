@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T18:03:04.519124+00:00",
-  "unique_domains": 1480089,
-  "cn_domains": 21329,
-  "global_domains": 1458760,
-  "source_success": 43,
+  "generated_at": "2026-12-28T06:18:46.507364+00:00",
+  "unique_domains": 1482333,
+  "cn_domains": 21355,
+  "global_domains": 1460978,
+  "source_success": 44,
   "source_total": 65,
   "allowlist_entries": 0,
   "custom_block_entries": 15,
@@ -45,7 +45,7 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 239274,
+      "domains": 239510,
       "json_file": "sources/05-hagezi-pro.json"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://big.oisd.nl",
       "format": "adguard",
       "status": "ok",
-      "domains": 218708,
+      "domains": 219339,
       "json_file": "sources/07-oisd-big.json"
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 208672,
+      "domains": 209339,
       "json_file": "sources/09-adguard-dns-filter.json"
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 5673,
+      "domains": 5676,
       "json_file": "sources/10-adguard-chinese-filter.json"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 14516,
+      "domains": 14709,
       "json_file": "sources/11-adguard-base-filter.json"
     },
     {
@@ -127,22 +127,23 @@
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 230781,
+      "domains": 231711,
       "json_file": "sources/16-cats-team-adrules-dns.json"
     },
     {
       "name": "Cats-Team AdRules ABP",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_plus.txt",
       "format": "adguard",
-      "status": "error",
-      "error": "ValueError: exceeds 30 MiB safety cap"
+      "status": "ok",
+      "domains": 223991,
+      "json_file": "sources/17-cats-team-adrules-abp.json"
     },
     {
       "name": "Cats-Team AdRules Surge",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
       "format": "surge",
       "status": "ok",
-      "domains": 230781,
+      "domains": 231711,
       "json_file": "sources/18-cats-team-adrules-surge.json"
     },
     {
@@ -188,7 +189,7 @@
       "url": "https://hblock.molinero.dev/hosts_adblock.txt",
       "format": "hosts",
       "status": "ok",
-      "domains": 506085,
+      "domains": 505897,
       "json_file": "sources/24-hblock-hosts.json"
     },
     {
@@ -212,7 +213,7 @@
       "url": "https://raw.githubusercontent.com/REIJI007/AdBlock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_DNS_Lite.txt",
       "format": "dns",
       "status": "ok",
-      "domains": 861486,
+      "domains": 861672,
       "json_file": "sources/27-reiji007-dns-lite.json"
     },
     {
@@ -220,7 +221,7 @@
       "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Clash/main/adblock_reject.yaml",
       "format": "clash",
       "status": "error",
-      "error": "ValueError: exceeds 30 MiB safety cap"
+      "error": "ValueError: only 0 compatible domains parsed"
     },
     {
       "name": "DandelionSprout Anti-Malware",
@@ -243,7 +244,7 @@
       "url": "https://easylist-downloads.adblockplus.org/easylistchina+easylist.txt",
       "format": "adguard",
       "status": "ok",
-      "domains": 58596,
+      "domains": 58793,
       "json_file": "sources/31-easylist-china-easylist.json"
     },
     {
@@ -274,7 +275,7 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
       "format": "plain",
       "status": "ok",
-      "domains": 218275,
+      "domains": 218685,
       "json_file": "sources/35-loyalsoldier-reject-list.json"
     },
     {
@@ -306,7 +307,7 @@
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf",
       "format": "plain",
       "status": "ok",
-      "domains": 152678,
+      "domains": 152850,
       "json_file": "sources/39-sukka-shadowrocket-domainset.json"
     },
     {
