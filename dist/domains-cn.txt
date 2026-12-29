@@ -1178,6 +1178,7 @@ aawwf.hkg.bcebos.com
 aazcio.cn
 ab.cnbanbao.com
 ab.dydab.com
+ab.hc23.com
 ab.ke.com
 ab.lianjia.com
 ab.meishiba.com.cn
@@ -1942,7 +1943,6 @@ ads.reader.yueyouxs.com
 ads.realmemobile.com
 ads.service.kugou.com
 ads.sina.com
-ads.sinaimg.cn
 ads.skktec.com
 ads.sohu.com
 ads.static.madserving.com
@@ -2356,7 +2356,6 @@ ai-deepseek.com.cn
 ai-deepseel.com.cn
 ai-kit.cn
 ai-openclaw.com.cn
-ai-youdao.com.cn
 ai.bioon.com
 ai.m.taobao.com
 ai.taobao.com
@@ -2740,7 +2739,6 @@ api-analytics-us.zepp.com
 api-analytics-us3.zepp.com
 api-analytics.huami.com
 api-analytics.zepp.com
-api-bos.hismarttv.com
 api-c.sobot.com
 api-cfg.52qumao.com
 api-cloudfalcon.hismarttv.com
@@ -3190,6 +3188,7 @@ apple.www.letv.com
 applink.mob.com
 applk.cn
 applog-bd-my.larkoffice.com
+applog-bd-sg.feishu.cn
 applog-bd-sg.larksuite.com
 applog-perf.uc.cn
 applog.camera360.com
@@ -3877,6 +3876,7 @@ bill.agent.v-56.com
 billionfocus.com
 biluzhang.cn
 bima.weathercn.com
+binance-cc.org.cn
 binance-dns.com.cn
 binance-dv.hl.cn
 binance-kp.hl.cn
@@ -5310,7 +5310,6 @@ countimages.cnool.net
 countly-rel-usa.haimacloud.com
 countly.growatt.com
 countly.haimawan.com
-countly.jspp.com
 countly.mail.163.com
 countpage.sznews.com
 countpvn.light.fang.com
@@ -8249,7 +8248,6 @@ guanjia.qq.com
 guanqinjie.cn
 guansenff.cn
 guanwang1688.oss-ap-southeast-1.aliyuncs.com
-guanwangxz.oss-ap-southeast-3.aliyuncs.com
 guaranty.com.cn
 guard.mob.com
 gubgonx.cn
@@ -10786,7 +10784,6 @@ linkfog.cn
 linkhaitao.com
 linkintec.cn
 linkjg.cn
-linklaw.com.cn
 linkpage.cn
 linksjg.cn
 linktech.cn
@@ -10993,7 +10990,6 @@ log.game.qcplay.com
 log.gds.mmstat.com
 log.geetest.com
 log.he2d.com
-log.himarket.hismarttv.com
 log.homestyler.com
 log.houyi.baofeng.net
 log.hunantv.com
@@ -11006,7 +11002,6 @@ log.intsig.net
 log.ireader.com
 log.iyunmai.com
 log.jd.com
-log.jieliapp.com
 log.jtexpress.com.cn
 log.kaayun.com
 log.kajicam.com
@@ -11137,6 +11132,7 @@ log3.qishui.com
 log5-applog-hl.fqnovel.com
 log5-applog-hl.zijieapi.com
 log5-applog-lf.zijieapi.com
+log5-applog-lq.novelfm.com
 log5-applog.fqnovel.com
 log5-misc-hl.amemv.com
 log5-misc-lf.amemv.com
@@ -16953,6 +16949,7 @@ static.wooboo.com.cn
 static.youdm.cn
 static.youmi.net
 static.youzu.com
+static.zongheng.com
 static01.baomihua.com
 static1.baifendian.com
 static1.searchbox.baidu.com
@@ -17034,7 +17031,6 @@ stdown.dinju.com
 stdst.cn
 stdz.ksapisrv.com
 stdznew.ksapisrv.com
-steam.gamesir-cdn.com
 steamcommunity.cn
 steamgift.site
 steamproxy.net
@@ -19868,6 +19864,7 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
+www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net
@@ -20055,6 +20052,7 @@ www.tao123.com
 www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
+www.tnze.cn
 www.touclick.com
 www.ttyyuuoo.com
 www.ujian.cc
