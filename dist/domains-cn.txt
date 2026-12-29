@@ -2476,6 +2476,7 @@ all.cnzz.com.danuoyi.tbcache.com
 all.rising.com.cn
 allcars.cn
 alldk.com
+allegro.qgisai.cn
 alliance-adreq-asia.vivoglobal.com
 alliance-adreq-in.vivoglobal.com
 allluck.cn
@@ -2518,6 +2519,7 @@ amoeba.fudata.cn
 amort.cn
 amps.yoyi.com.cn
 amradmin.5173.com
+ams-howl.api.intl.miui.com
 ams.fx678.com
 ams.lenovomm.com
 amsweb-cdn-gz-1258344696.file.myqcloud.com
@@ -3221,6 +3223,7 @@ apps2.outfit7.com
 appsad.cn
 appsdk.com.cn
 appsec-mobile.meituan.com
+appsflyer-cn.com
 appsflyer-report.honkaiimpact3.com
 appspromote.wostore.cn
 appstore-trace-h5sdk.vivo.com.cn
@@ -4139,6 +4142,7 @@ bugcreator.cn
 bugly.qcloud.com
 bugly.qq.com
 bugly.weplayer.cc
+buglypro.iot-tencent.com
 bugreport.xiaomi.net
 bugreportv2.qq.com
 bugtags.com
@@ -5019,6 +5023,7 @@ cn-com-binance.com.cn
 cn-feishu.com.cn
 cn-google-ch.com.cn
 cn-google-google-zh.hl.cn
+cn-hangzhou-b.dualstack.log.usd.alibabadns.com
 cn-hangzhou-c.dualstack.log.usd.alibabadns.com
 cn-hangzhou.dualstack.log.usd.alibabadns.com
 cn-qingdao.dualstack.log.usd.alibabadns.com
@@ -5377,6 +5382,7 @@ cr.tv.global.mi.com
 crab.baidu.com
 cralp.cn
 crash-reporting.duowan.com
+crash-reporting.yy.com
 crash.163.com
 crash.browser.qq.com
 crash.data.v2.mgtv.com
@@ -5769,6 +5775,8 @@ datareportapi.hbooker.com
 datas.tianqistatic.com
 datasink.geelark.cn
 datasink.ziniao.com
+datatools-gateway-overseas-prod.happyelements.com
+datatools-gateway-prod.happyelements.com
 datax.baidu.com
 datayi.cn
 date.ab.qq.com
@@ -6290,6 +6298,7 @@ downloadb.dewmobile.net
 downloadxml.changhong.upgrade2.huan.tv
 downmini.kugou.com
 downmobile.kugou.com
+dp-collect-silver.leyuansu.com
 dp.im.wei.cn
 dp.im.weibo.cn
 dp3.play.aiseet.atianqi.com
@@ -6980,6 +6989,7 @@ errnewlogos.umeng.com
 error-code.jftechws.com
 error.72.chat
 error.taobao.com.danuoyi.tbcache.com
+error.tmall.com.danuoyi.tbcache.com
 errorlog.sobot.com
 errors.aliyun.com
 errortracking.snapp.site
@@ -7006,6 +7016,7 @@ etl-xlmc-ssl.sandai.net
 etl-xlmc-ssl.xunlei.com
 etl.xlmc.sandai.net
 etl.xlmc.sec.miui.com
+etlog.leyuansu.com
 etoolads.cn
 etqu.cn
 etui8.cn
@@ -7122,6 +7133,7 @@ excfgfile-vivofs-asia.vivo.com.cn
 excsyrv.cn
 exevcl.cn
 exhibition.edm.globalsources.com
+exodus.org.cn
 exoh.cn
 exp.17wo.cn
 exp.360in.com
@@ -8112,7 +8124,6 @@ gotadd.cn
 goto.sogou.com
 goto.stnts.com
 goto.www.iciba.com
-goto1.72.chat
 gotoip55.com
 gotonav.com
 gou-sogou.com.cn
@@ -8403,6 +8414,7 @@ h5.analytics.126.net
 h5.eagllwin.com
 h5.gdt.qq.com
 h5.hpplay.com.cn
+h5.io-binance.cn
 h5.jiumaster.com
 h5.midonglab.com
 h5.mse.360.cn
@@ -9521,6 +9533,7 @@ inad.com
 inapp.1sapp.com
 inc2.igexin.com
 increased.cn
+ind-howl.api.intl.miui.com
 index.woai310.com
 index8.cn
 indexmob.com
@@ -9604,6 +9617,7 @@ intranet.snaptube.app
 intxt.cn
 inveno.com
 invoice.netroam.mihome.xiaomi.net
+io-binance.cn
 io-sm-log.tantanapp.com
 ioiksw.cn
 ionjkcj.cn
@@ -10979,6 +10993,7 @@ log.game.qcplay.com
 log.gds.mmstat.com
 log.geetest.com
 log.he2d.com
+log.himarket.hismarttv.com
 log.homestyler.com
 log.houyi.baofeng.net
 log.hunantv.com
@@ -10987,6 +11002,7 @@ log.iflytek.com
 log.igamecj.com
 log.ihuman.com
 log.interface003.com
+log.intsig.net
 log.ireader.com
 log.iyunmai.com
 log.jd.com
@@ -11640,6 +11656,7 @@ m.ienkdaged.cn
 m.ienkdago.cn
 m.ik20nd.cn
 m.inqra.cn
+m.io-binance.cn
 m.io019p.cn
 m.iqiyipic.com
 m.irs01.com
@@ -12611,6 +12628,7 @@ moon.ibytecdn.cn
 moonwish.com.cn
 moquanad.com
 moren-1252794300.file.myqcloud.com
+mos-howl.api.intl.miui.com
 mosflower.cn
 moshangflower.cn
 mosspf.cn
@@ -13854,7 +13872,6 @@ pay.sboot.cn
 pay.youzu.com
 payment.yodo1api.com
 paypalbusterguanwangrukou.com.cn
-paypay-card.gjqrczf.cn
 payrisk-tmx.didiglobal.com
 pb.bi.gitv.tv
 pb.hd.sohu.com
@@ -14256,6 +14273,7 @@ postreport.meituan.com
 postut.cn
 pottdu.cn
 povbdf.cn
+powerful-whatsapp.hk.cn
 poyang.cn
 poyang.com
 poyc.cn
@@ -15664,6 +15682,7 @@ safe.ucweb.com
 safe1.shouji.sogou.com
 safebrowsing.urlsec.qq.com
 safeguards-360.cn
+safepal.net.cn
 safeurl.maxthon.cn
 safew-go.com.cn
 sagou.com.cn
@@ -16172,6 +16191,7 @@ sgg.southcn.com
 sglyd.cn
 sgm-w.jd.com
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 sgp.o2o.api.xiaomi.com
 sgtm.darryring.com
 sgtm.dhgate.com.cdngtm.com
@@ -17053,6 +17073,7 @@ strack.concur.cn
 strategy.beacon.qq.com
 stratus.campaign-image.com.cn
 stream-sdk.feedcoopapi.com
+stream.feedcoopapi.com
 stream.shuzilm.cn
 stream.snssdk.com
 strip.alicdn.com
@@ -17334,6 +17355,7 @@ taboola.com.cn
 tac.aiclk.com
 tad.suning.com
 tag.admaster.com.cn
+tag.airasia.com
 tag.cdnmaster.cn
 tagging.europages.cn
 tagmanager.cn
@@ -17813,6 +17835,7 @@ toutiao.xn--fiqs8s
 toutiaopage.com
 tovbus.cn
 tovppl.cn
+tp-picture-hk.oss-cn-hongkong.aliyuncs.com
 tp-prod-sdk-analytics-1366040349.cos.ap-jakarta.myqcloud.com
 tp.domyjourney.cn
 tp2p.kg.qq.com
@@ -20485,6 +20508,7 @@ xwewwgk.cn
 xwma.cn
 xwuad.com
 xww.bucea.edu.cn
+xxcnb009.alibabacn.cn
 xxczdfb.cn
 xxdlg.cn
 xxeden.com
