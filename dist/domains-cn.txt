@@ -1435,6 +1435,7 @@ ad.dzwindows.com
 ad.dzwww.com
 ad.e.kuaishou.com
 ad.e.waimai.sankuai.com
+ad.eepw.com.cn
 ad.egou.com
 ad.etnetchina.cn
 ad.eu.xiaomi.com
@@ -1788,6 +1789,7 @@ admin.panda.bns.17kxgame.com
 admin5.com
 admin6.com
 adminer.com
+admob.google.cn
 admob.xiaomi.com
 admon.cn
 admonitor.thepaper.cn
@@ -2057,6 +2059,7 @@ adshow.58.com
 adshow.it168.com
 adshownew.it168.com
 adshows.21cn.com
+adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 adsimg.s3.cn-northwest-1.amazonaws.com.cn
 adsl-pool.sx.cn
 adslot.uc.cn
@@ -2192,6 +2195,7 @@ adweb.ximalaya.com
 adwep.com
 adwetec.com
 adwo.com
+adwords.google.cn
 adx-ad.smart-tv.cn
 adx-ads.realmemobile.com
 adx-api.hupu.com
@@ -3950,6 +3954,7 @@ bjs.faxingzhan.com
 bjsncykyjctsbjxzx.cn
 bjtel.cn
 bjtengda.cn
+bjuser.jpush.cn
 bjvvqu.cn
 bjwwfx001.org.cn
 bjzghd.com
@@ -4584,6 +4589,7 @@ cduy.cn
 cdxyb.cn
 ce.wlaoc.cn
 ce22d.cn
+ce3e75d5-ipv6.jpush.cn
 ce3e75d5.jpush.cn
 ceadx.agrantsem.com
 cee1.iteye.com
@@ -7102,6 +7108,7 @@ events.bczeducation.cn
 events.data.msn.cn
 events.jianshu.io
 events.miui.com
+events.op.hicloud.com
 events.pingan.com
 events.virtusize.com.cn
 eventv1.leidong.rayenergytech.com
@@ -14744,6 +14751,7 @@ qoxyo.cn
 qpb.sohu.com
 qpb0.sohu.com
 qpb1.sohu.com
+qpb1.sohu.com.cname209.yjs-cdn.com
 qpcvlbp.cn
 qpeq.cn
 qq.com.5q69n.cn
@@ -16372,6 +16380,7 @@ sinawap.com
 sinoclick.com
 sioq.cn
 siqc.cn
+sis-ipv6.jpush.cn
 sis.jpush.io
 sit.gentags.net
 sit.pagechoice.net
@@ -16681,6 +16690,8 @@ ssmuse1314.cn
 sso-cas.gridsumdissector.com
 ssp-adx.ads.heytapmobi.com
 ssp-partner.alibaba.com
+ssp-sdk-api.jiguang.cn
+ssp-sdk-status.jiguang.cn
 ssp.08160.cn
 ssp.1nmob.com
 ssp.1rtb.com
@@ -16986,6 +16997,7 @@ statistics.zbj.com
 statisticsv2.yinyuetai.com
 stats-api-we-01.tange365.com
 stats-fm.music.xiaomi.com
+stats-ipv6.jpush.cn
 stats-sdk.tange365.com
 stats.arrowos.net
 stats.autohome.com.cn
@@ -18691,6 +18703,7 @@ usejj.wangkl.com
 user-analysis.7moor.com
 user-event-log.aminer.cn
 user.360kuai.com
+user.jpush.cn
 user1.game.qq.com
 usercollection.chinadaily.com.cn
 userid.xiaomi.com
@@ -19984,7 +19997,6 @@ www.keyshot.cc
 www.kingdeecn.cn
 www.kqjtj.com
 www.ksapisrv.com
-www.kxsu.cn
 www.laomaotao.net
 www.lehaitv.com
 www.linezing.com
