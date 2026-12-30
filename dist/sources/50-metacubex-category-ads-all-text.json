@@ -13,6 +13,7 @@
       "domain:adblogger.vk.ru",
       "domain:adeventtracker.spotify.com",
       "domain:adfstat.yandex.ru",
+      "domain:ads-api.twitter.com",
       "domain:ads-gate.wildberries.ru",
       "domain:ads-img.mozilla.org",
       "domain:ads-integration.rustore.ru",
@@ -167,6 +168,6 @@
       "domain:xray.mail.ru"
     ],
     "enabled": true,
-    "remarks": "AdBlock - MetaCubeX category-ads-all text (162 domains)"
+    "remarks": "AdBlock - MetaCubeX category-ads-all text (163 domains)"
   }
 ]

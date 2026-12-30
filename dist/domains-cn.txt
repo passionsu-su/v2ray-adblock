@@ -3592,7 +3592,6 @@ bans-whatsapp.hl.cn
 baobaoshiye.com.cn
 baodaozhan.cn
 baofeng.m.cn.miaozhen.com
-baojingtextile.cn
 baolic.com
 baolongwes.oss-ap-southeast-1.aliyuncs.com
 baolutongwuye.cn
@@ -3876,7 +3875,6 @@ bill.agent.v-56.com
 billionfocus.com
 biluzhang.cn
 bima.weathercn.com
-binance-cc.org.cn
 binance-dns.com.cn
 binance-dv.hl.cn
 binance-kp.hl.cn
@@ -7132,7 +7130,6 @@ excfgfile-vivofs-asia.vivo.com.cn
 excsyrv.cn
 exevcl.cn
 exhibition.edm.globalsources.com
-exodus.org.cn
 exoh.cn
 exp.17wo.cn
 exp.360in.com
@@ -8872,6 +8869,7 @@ hubstat.sandai.net
 hudong.alicdn.com
 hudong.pl.youku.com
 hueekqx.cn
+huge-whatsapp.hk.cn
 hugelog.fcbox.com
 huhai.cdwz8.cn
 hui.sohu.com
@@ -11121,6 +11119,7 @@ log2.wanmei.com
 log2.zuimeitianqi.com
 log3-applog-hl.fqnovel.com
 log3-applog-lf.fqnovel.com
+log3-applog-lq.fqnovel.com
 log3-applog.fqnovel.com
 log3-misc-hl.amemv.com
 log3-misc-lf.amemv.com
@@ -15678,7 +15677,6 @@ safe.ucweb.com
 safe1.shouji.sogou.com
 safebrowsing.urlsec.qq.com
 safeguards-360.cn
-safepal.net.cn
 safeurl.maxthon.cn
 safew-go.com.cn
 sagou.com.cn
@@ -16122,6 +16120,7 @@ setqfx.cn
 setqre.cn
 setting.snswin.qq.com
 settings.ttwebview.com
+sew.draw-whatsapp-8.com.cn
 sf0.market.xiaomi.com
 sf01.fastapi.net
 sf1-be-pack.pglstatp-toutiao.com
@@ -19864,7 +19863,6 @@ www.abbyychina.com
 www.ad-survey.com
 www.ad7.com
 www.admaster.com.cn
-www.ads8.com
 www.adsage.cn
 www.adsame.com
 www.adsmogo.net
@@ -20052,7 +20050,6 @@ www.tao123.com
 www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
-www.tnze.cn
 www.touclick.com
 www.ttyyuuoo.com
 www.ujian.cc
