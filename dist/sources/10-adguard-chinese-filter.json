@@ -1624,6 +1624,7 @@
       "domain:cbjs.baidu.com",
       "domain:cboufsrelp.com",
       "domain:cbqh4uqmzm.com",
+      "domain:cbrbbe4dv.com",
       "domain:cbxp9xqbnh.com",
       "domain:cc.8181zx.com",
       "domain:cc.xiaodapei.com",
@@ -2809,6 +2810,7 @@
       "domain:i5rp73ne9h.com",
       "domain:i6nnwepgm.com",
       "domain:i7bqmgn87.com",
+      "domain:i7ehpuusw.com",
       "domain:i7kawpnwhb.com",
       "domain:i7xkqmhjw.com",
       "domain:i82jic36v.com",
@@ -3254,6 +3256,7 @@
       "domain:lel704cjev.com",
       "domain:lelzbtm2o.com",
       "domain:leotard54.com",
+      "domain:leqeitdrii.icu",
       "domain:letvdbrwhbnhrs.com",
       "domain:lezplamgzs.com",
       "domain:lftw3i7d5.com",
@@ -4121,6 +4124,7 @@
       "domain:qsjdi1vyq.com",
       "domain:qsne.cn",
       "domain:qt4wieces3.com",
+      "domain:qtcqacxq.cc",
       "domain:qtevriko.com",
       "domain:qttroiey.com",
       "domain:qty00vcqh8.com",
@@ -4420,6 +4424,7 @@
       "domain:slprwfs5k.com",
       "domain:slz99md2o.com",
       "domain:sm-cloud.yunsafe.top",
+      "domain:smartrecoedge.com",
       "domain:smashing64.com",
       "domain:smkqwa.icu",
       "domain:smqg05dab.com",
@@ -5258,6 +5263,7 @@
       "domain:x9flmz1gp.com",
       "domain:x9flqeptn.com",
       "domain:xajlxv.icu",
+      "domain:xb5lywbfg.com",
       "domain:xbam7box6.com",
       "domain:xbold171e.com",
       "domain:xbtw.com",
@@ -5617,6 +5623,7 @@
       "domain:zgcuq93h5s.com",
       "domain:zgisp.net",
       "domain:zgm1.com",
+      "domain:zgqqdllqu.cc",
       "domain:zgqsc3shr.com",
       "domain:zgttfnkcztzpjc.com",
       "domain:zgzxm.weathercn.com",
@@ -5716,6 +5723,6 @@
       "domain:zzuccikqt.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock - AdGuard Chinese filter (5711 domains)"
+    "remarks": "AdBlock - AdGuard Chinese filter (5718 domains)"
   }
 ]

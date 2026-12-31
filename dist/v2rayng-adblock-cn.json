@@ -12801,7 +12801,6 @@
       "domain:mtty.com",
       "domain:mtvod.meituan.net",
       "domain:mu-qishuimusic.com.cn",
-      "domain:muaw.downfa.cn",
       "domain:mubite.cn",
       "domain:mucfc.com",
       "domain:muhnbc.cn",
@@ -21301,6 +21300,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21296 domains)"
+    "remarks": "AdBlock 国内 (21295 domains)"
   }
 ]
