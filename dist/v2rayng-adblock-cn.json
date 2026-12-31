@@ -221,6 +221,7 @@
       "domain:188api.com",
       "domain:189zj.cn",
       "domain:192168.luyouwang.com",
+      "domain:193jq6xx.cn",
       "domain:19869.com",
       "domain:198game.com",
       "domain:19fzl.cn",
@@ -5044,6 +5045,7 @@
       "domain:cn.app.chat.xiaomi.net",
       "domain:cn.chroomee-google.hl.cn",
       "domain:cn.doubleeagle-group.com",
+      "domain:cn.ico-binance.com.cn",
       "domain:cn.obs.cn-north-1.myhuaweicloud.com",
       "domain:cn4-rum-openway.guance.com",
       "domain:cnaa123.com",
@@ -7069,6 +7071,8 @@
       "domain:event-tracking-project.log-global.aliyuncs.com.w.cdngslb.com",
       "domain:event.allnews.uodoo.com",
       "domain:event.anycubic.com",
+      "domain:event.bblmw.cn",
+      "domain:event.bblmw.cn.a1.initpp.com",
       "domain:event.csdn.net",
       "domain:event.dashisx.com",
       "domain:event.ksosoft.com",
@@ -11142,6 +11146,7 @@
       "domain:log3.qishui.com",
       "domain:log5-applog-hl.fqnovel.com",
       "domain:log5-applog-hl.zijieapi.com",
+      "domain:log5-applog-lf.novelfm.com",
       "domain:log5-applog-lf.zijieapi.com",
       "domain:log5-applog-lq.novelfm.com",
       "domain:log5-applog.fqnovel.com",
@@ -15771,6 +15776,7 @@
       "domain:sca-vcode-od.vivoglobal.com",
       "domain:sca-vcode-or.vivoglobal.com",
       "domain:scalpel-perf.zijieapi.com",
+      "domain:scan-whatsapp.com.cn",
       "domain:scc.0.0.0.0.cn",
       "domain:scc.bytedance.com",
       "domain:sccdn.f2zd.com",
@@ -16133,7 +16139,6 @@
       "domain:setqre.cn",
       "domain:setting.snswin.qq.com",
       "domain:settings.ttwebview.com",
-      "domain:sew.draw-whatsapp-8.com.cn",
       "domain:sf0.market.xiaomi.com",
       "domain:sf01.fastapi.net",
       "domain:sf1-be-pack.pglstatp-toutiao.com",
@@ -21296,6 +21301,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21291 domains)"
+    "remarks": "AdBlock 国内 (21296 domains)"
   }
 ]
