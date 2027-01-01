@@ -604,6 +604,7 @@
       "domain:player-analytics.mp.lura.live",
       "domain:player.stats.live-video.net",
       "domain:pls.prd.mz.internal.unity3d.com",
+      "domain:plugin.ai.partner-alphaintent.com",
       "domain:plugin.mobopay.baidu.com",
       "domain:pms.mb.qq.com",
       "domain:pn.ybp.yahoo.com",
@@ -942,6 +943,6 @@
       "domain:zml-apm-prd.dbv4.noncd.db.de"
     ],
     "enabled": true,
-    "remarks": "AdBlock - xkww3n Rules reject (937 domains)"
+    "remarks": "AdBlock - xkww3n Rules reject (938 domains)"
   }
 ]

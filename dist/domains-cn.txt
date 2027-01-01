@@ -417,7 +417,6 @@
 360shopping.com.cn
 360shuke.com
 360weishi-360.cn
-360weishi.com.cn
 36500.com
 36500.net
 365dmp.com
@@ -707,7 +706,6 @@
 70yst.cn
 71.am
 71360.com
-71717.cn
 71mxc6.cn
 71zrh.cn
 73.sinawap.com
@@ -1605,7 +1603,6 @@ ad5.sina.com.cn
 ad7.com
 ad7.tagphi.net
 ad77.com
-ad996.cn
 ada.baidu.com
 adabdapi.ldmnq.com
 adaccount.csdn.net
@@ -2394,17 +2391,13 @@ aiseet.aa.atianqi.com
 aiseet.atianqi.com
 aishake.cn
 aisi-is.com.cn
-aisi-ix.com.cn
 aisi-m.cn
 aisi-zhi.com.cn
 aisi-zhusho.com.cn
-aisi-zhushol.com.cn
 aisi-zhushor.com.cn
 aisi.hl.cn
 aisi.nx.cn
-aisiaine.com.cn
 aisiapp.com.cn
-aisishua.com.cn
 aisizhushouaisl.oss-cn-hongkong.aliyuncs.com
 aisizs-app.com.cn
 aisizzhushou.com.cn
@@ -3910,7 +3903,6 @@ birjkhm.cn
 bitbrowse.oss-cn-hongkong.aliyuncs.com
 bitbrowseri.net.cn
 bite.theta.sogoucdn.com
-biteliulanqi.cn
 bitget-ksw.hl.cn
 bitget-pxn.hl.cn
 bitget-txr.hl.cn
@@ -4377,7 +4369,6 @@ caclick.qq.com
 cactus.jd.com
 cad.youku.com
 caduka.cn
-caibouiyh.oss-cn-hongkong.aliyuncs.com
 caichenguang.cn
 cailawyer.cn
 caing.adsame.com
@@ -4641,7 +4632,6 @@ cgihh.cn
 cgtueid.cn
 cgzu.b0lc.cn
 ch-deepseek.com.cn
-ch-i4.com.cn
 ch-qishui-music.com.cn
 ch.tv.global.mi.com
 chabeihu.hl.cn
@@ -4728,7 +4718,6 @@ chraome-google.hl.cn
 chrlome-google.hl.cn
 chroame-google.hl.cn
 chrome-chrome-cn.hl.cn
-chrome.sungyun.cn
 chromegoogle.cn
 chromeqg.com.cn
 chromes-google.com.cn
@@ -5326,6 +5315,7 @@ countimages.cnool.net
 countly-rel-usa.haimacloud.com
 countly.growatt.com
 countly.haimawan.com
+countly.jspp.com
 countly.mail.163.com
 countpage.sznews.com
 countpvn.light.fang.com
@@ -6235,7 +6225,6 @@ domobcdn.com
 donchen501.cn
 doneed.cn
 dong.aeimmmj.cn
-dongfang-2026.oss-cn-hangzhou.aliyuncs.com
 dongmansoft.com
 dongtukj.oss-cn-hongkong.aliyuncs.com
 doowe.cn
@@ -6297,6 +6286,7 @@ download.fuyuncc.com
 download.grandcloud.cn
 download.haozip.com
 download.kaobeitu.com
+download.kuaimaxt.cn
 download.m.37.com
 download.pdf00.cn
 download.pdf00.com
@@ -7228,7 +7218,6 @@ fa.hl.cn
 fa.micstatic.com
 fac2.oadz.com
 facai383.oss-cn-guangzhou.aliyuncs.com
-facaishunli1.oss-cn-hongkong.aliyuncs.com
 facebookma.cn
 faceunity.com
 factorship.wcyrkdd.cn
@@ -7252,14 +7241,11 @@ fangdalaw.gd.cn
 fangjunj7788.kuaizhan.com
 fanglinad.com
 fanglinwang.cn
-fangr-youdao.com.cn
 fangyi.cn
 fangzhanla.cn
 fanjis.cn
 fanqianbb.com
-fanxa-youdao.com.cn
 fanxing.kugou.com
-fanyi-youdao.com.cn
 fanyi-youdaow.com.cn
 fanyi1.fanyi100.com.cn
 fanyi100.com.cn
@@ -7347,7 +7333,6 @@ feishu-fs.com.cn
 feishu-gw.com.cn
 feishu-pc.cn
 feishu-wbe.com.cn
-feishu-web.com.cn
 feishu01.tos-cn-beijing.volces.com
 feishuapps.com.cn
 feishuweb.com.cn
@@ -7444,7 +7429,6 @@ flash.cn
 flash.sec.intl.miui.com
 flash.sec.miui.com
 flash.xiaohongshu.com
-flashpdf.cn
 flashwing.net
 flipf.cn
 float.co.kankan.com
@@ -7566,7 +7550,6 @@ free-cdn.oss-cn-shanghai.aliyuncs.com
 freedrive.cn
 freeotp.cn
 freeotp.cn.pages.dnsoe4.com
-freeotp.cn.pages.dnsoe6.com
 frhopo.cn
 frjxdv.cn
 frog.yuanfudao.com
@@ -8058,7 +8041,6 @@ gnuoipb.cn
 go-todesk.com.cn
 go-todesk.hl.cn
 go-web-chrome.com.cn
-go-youdao.com.cn
 go.10086.cn
 go.5211game.com
 go.bigo.tv
@@ -8145,7 +8127,6 @@ goto.stnts.com
 goto.www.iciba.com
 gotoip55.com
 gotonav.com
-gou-sogou.com.cn
 gou.wps.cn
 goulanmeng.cn
 goupdate.3g.cn
@@ -8337,7 +8318,6 @@ gxssjz.com
 gxtvu.com.cn
 gxvf.cn
 gxwlzz.baiduspider1.cn
-gy8fe1.oss-cn-beijing.aliyuncs.com
 gyca9f.dahuangcheng.cn
 gyqpyr.utsource.net
 gyt168.com.cn
@@ -8530,6 +8510,7 @@ hcbmg.cn
 hcbmq.cn
 hccms.com.cn
 hccwwz.cn
+hcdword.39.net
 hcgbhq.com
 hchg89.cn
 hchuviq.cn
@@ -8660,7 +8641,6 @@ hkdyys.cn
 hkkeafj.cn
 hkrpg-log-upload-os.hoyoverse.com
 hkrpg-log-upload.mihoyo.com
-hl-feishu.com.cn
 hl-img.peco.uodoo.com
 hl.dyq.cn
 hl.kuzu.com
@@ -9075,8 +9055,6 @@ i36mf.cn
 i3z.cn
 i4-ab.com.cn
 i4-aisi.com.cn
-i4-pbb.com.cn
-i4-rb.com.cn
 i4-rg.com.cn
 i4-zhi.com.cn
 i4.org.cn
@@ -10266,7 +10244,6 @@ kadmimage.biz.weibo.com
 kaihutai.cn
 kaikai168.cn
 kaimaohong20.cn
-kainlian.com.cn
 kaixinjiehun.com
 kajicam.com
 kandel.cn
@@ -10364,7 +10341,6 @@ kjfoqi.cn
 kjkwqdq.cn
 kjlzt.cn
 kjwysxs.cn
-kk.hl.cn
 kkb-google.hl.cn
 kkbnzz.cn
 kkd-google.com.cn
@@ -10504,7 +10480,6 @@ kuailianlpc.hl.cn
 kuailiann.hl.cn
 kuailianxz.hl.cn
 kuaillian.hl.cn
-kuaimaxt.cn
 kuaiolian.hl.cn
 kuaipai666.cn
 kuaiqlian.hl.cn
@@ -11813,6 +11788,7 @@ m.tenh2.cn
 m.themee.cn
 m.to9g1f.cn
 m.trust-web3.cn
+m.tsgyg.cn
 m.tv12h.cn
 m.txtxr.com
 m.txwhds.com.cn
@@ -12132,7 +12108,6 @@ mconedh.cn
 mcore.vcgame.cn
 mcs.snssdk.com
 mcs.zijieapi.com
-mcsafebox.com
 mcupdate.gstarcad.com
 md.tvzhe.com
 mdap.alipaylog.com
@@ -13314,7 +13289,6 @@ obscj.com.cn
 obscj.net.cn
 obsproject.cn
 obsproject.com.cn
-obsstudio.net.cn
 obsworks.com
 obus-cn.dc.heytapmobi.com
 obus-conf-cn.heytapmobi.com
@@ -13524,7 +13498,6 @@ openapi.guanjia.qq.com
 openapi.vip.ptqy.gitv.tv
 openbox.mobilem.360.cn
 openclaw-ch.hl.cn
-openclaw-cn.hl.cn
 openclaw-zh.hl.cn
 openclawai.org.cn
 openclawbot.org.cn
@@ -13577,6 +13550,7 @@ orbit.jd.com
 orbk.cn
 orcaslicer.cn
 order.sm.cn
+originax.39.net
 oroqikj.cn
 orpy.cn
 orsoon.com
@@ -13945,7 +13919,6 @@ pclog.suishenyun.net
 pclog.thepaper.cn
 pcm-img.zhls.qq.com
 pcmactivity.chinacloudsites.cn
-pcmanage.cn
 pcmx.autohome.com.cn
 pco-sm-log.tantanapp.com
 pconf.f.360.cn
@@ -14374,11 +14347,8 @@ protect.dev.sec.intl.miui.com
 protect.dev.sec.miui.com
 protection.hnpolice.com
 proton-en.com.cn
-protonap.com.cn
 protondm.com.cn
-protoned.com.cn
 protonin.com.cn
-protonv.com.cn
 protostats.bigo.sg
 proxy-mob-cld.alicdn.com
 proxy.sec.miui.com
@@ -16011,7 +15981,6 @@ sellbuyads.cn
 sellfox.com
 send.microad.jp
 senlog.cmpassport.com
-sensorexpo.cn
 sensors-api.qiandao.cn
 sensors-log.allfootballapp.com
 sensors-log.dongqiudi.com
@@ -16631,7 +16600,6 @@ source.youxiaoad.com
 sourcescdn.xiaobingw.cn
 sousuo.xm.sjzhushou.com
 sowgou.com.cn
-sp-wps.com.cn
 sp.chemacid.cn
 sp.dnqc.com
 sp.hl.cn
@@ -19347,7 +19315,6 @@ vwhi.gou.sogou.com
 vwiy.cn
 vwkhdi.cn
 vwvj.cn
-vx-aisizhushou.com.cn
 vxcewh.cn
 vxhsj.cn
 vxky.cn
@@ -19664,7 +19631,6 @@ wiyun.com
 wj.jiancai365.cn
 wjdjcjcm444.cn
 wjgglm.com
-wjrdq5o.oss-ap-southeast-1.aliyuncs.com
 wjxcdn.com
 wjyljl.cn
 wjz-cdn.baidu.com
@@ -19737,7 +19703,6 @@ wows.360.cn
 woyvk.cn
 wozlx.cn
 wp-wps.hl.cn
-wp-youdao.com.cn
 wpad.www.tendawifi.com
 wpan.sc2yun.com
 wpeo.cn
@@ -19757,16 +19722,13 @@ wps-wp.hl.cn
 wps-wpsoffice.hl.cn
 wps-wsp.hl.cn
 wps.ac.cn
-wpsoffice-wpspdf.com.cn
 wpsofficecdn.com.cn
-wpsofficeksx.com.cn
 wpspcpcapp.com.cn
 wpss-office.hl.cn
 wpsweb-dc.wps.cn
 wpswpsofficess.com.cn
 wpswpsyyds.com.cn
 wpwpquse.cn
-wpyoudao.com.cn
 wq19w.cn
 wqhmzb.cn
 wqrv.cn
@@ -19847,9 +19809,7 @@ wwce.hellowortnm.cn
 wwp-wps.com.cn
 www-aisi.com.cn
 www-cn-google.org.cn
-www-google-chrome-chrome.hl.cn
 www-google.com.cn
-www-i4.net.cn
 www-qishiu.com.cn
 www-wps.org.cn
 www.00772229.com
@@ -19963,7 +19923,6 @@ www.ejynyf.cn
 www.emar.com.cn
 www.emarbox.com
 www.estrongs.com
-www.exwz.cn
 www.fanqianbb.com
 www.fastcache.com.cn
 www.fccxgjg.com
@@ -20048,7 +20007,6 @@ www.mairuanwang.com
 www.makeding.com
 www.mathtype.cn
 www.mbai.cn
-www.mcge.cn
 www.mediav.com
 www.meipian7.cn
 www.menwww.com
@@ -20100,6 +20058,7 @@ www.targetedmedia.com.cn
 www.tbk-app.com
 www.thztv.net
 www.touclick.com
+www.trackingio.com
 www.ttyyuuoo.com
 www.ujian.cc
 www.umeng.com
@@ -20811,7 +20770,6 @@ yomob.com.cn
 yong.chazidian.com
 yooli.com
 yorkenglish.cn
-youdao-hl.hl.cn
 youdaofanyi.hl.cn
 youdaotranslate.com.cn
 youday.cn
@@ -20835,7 +20793,6 @@ youxi.xunlei.com
 youxiaoad.com
 youxicool.net
 youyoukou.cn
-youzdao.com.cn
 youzu.com
 yoxus.cn
 yoyi.com.cn
