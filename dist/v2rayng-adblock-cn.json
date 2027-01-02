@@ -1460,6 +1460,7 @@
       "domain:ad.ganji.com",
       "domain:ad.glinkmedia.com",
       "domain:ad.gmw.cn",
+      "domain:ad.gplayspace.com",
       "domain:ad.gw.com.cn",
       "domain:ad.hefei.cc",
       "domain:ad.hori-gz.com",
@@ -4624,6 +4625,7 @@
       "domain:ceshi127722.obs.cn-north-4.myhuaweicloud.com",
       "domain:cex8jw.cn",
       "domain:cf.k053f0.cn",
+      "domain:cf.premiumcut.cn",
       "domain:cf.zaiyunli.cn",
       "domain:cf1p.nvshengjie.cn",
       "domain:cfdac.8g0ymk.cn",
@@ -14318,6 +14320,7 @@
       "domain:poro.58.com",
       "domain:port.sec.intl.miui.com",
       "domain:port.sec.miui.com",
+      "domain:portal.alpha-ouyi.com.cn",
       "domain:pos.baidu.com",
       "domain:pos68.cn",
       "domain:post.ra.icast.cn",
@@ -17018,7 +17021,6 @@
       "domain:static.youdm.cn",
       "domain:static.youmi.net",
       "domain:static.youzu.com",
-      "domain:static.zongheng.com",
       "domain:static01.baomihua.com",
       "domain:static1.baifendian.com",
       "domain:static1.searchbox.baidu.com",
@@ -20877,7 +20879,6 @@
       "domain:yomob.com.cn",
       "domain:yong.chazidian.com",
       "domain:yooli.com",
-      "domain:yorkenglish.cn",
       "domain:youdaofanyi.hl.cn",
       "domain:youdaotranslate.com.cn",
       "domain:youday.cn",
@@ -21393,6 +21394,6 @@
       "domain:zzz-log-upload.mihoyo.com"
     ],
     "enabled": true,
-    "remarks": "AdBlock 国内 (21388 domains)"
+    "remarks": "AdBlock 国内 (21389 domains)"
   }
 ]

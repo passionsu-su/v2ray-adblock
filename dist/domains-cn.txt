@@ -1455,6 +1455,7 @@ ad.gameley.com
 ad.ganji.com
 ad.glinkmedia.com
 ad.gmw.cn
+ad.gplayspace.com
 ad.gw.com.cn
 ad.hefei.cc
 ad.hori-gz.com
@@ -4619,6 +4620,7 @@ cert.org.cn
 ceshi127722.obs.cn-north-4.myhuaweicloud.com
 cex8jw.cn
 cf.k053f0.cn
+cf.premiumcut.cn
 cf.zaiyunli.cn
 cf1p.nvshengjie.cn
 cfdac.8g0ymk.cn
@@ -14313,6 +14315,7 @@ porjjhu.cn
 poro.58.com
 port.sec.intl.miui.com
 port.sec.miui.com
+portal.alpha-ouyi.com.cn
 pos.baidu.com
 pos68.cn
 post.ra.icast.cn
@@ -17013,7 +17016,6 @@ static.wooboo.com.cn
 static.youdm.cn
 static.youmi.net
 static.youzu.com
-static.zongheng.com
 static01.baomihua.com
 static1.baifendian.com
 static1.searchbox.baidu.com
@@ -20872,7 +20874,6 @@ yomob.com
 yomob.com.cn
 yong.chazidian.com
 yooli.com
-yorkenglish.cn
 youdaofanyi.hl.cn
 youdaotranslate.com.cn
 youday.cn
